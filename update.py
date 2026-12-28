@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
-"""每日掃 33 台主機 + 45 主機 txt，生成整理版 m3u。
+"""每日掃 33 台主機 + 45 主機 txt + 45 主機 8880，生成整理版 m3u。
 
 規則（用戶既定）：大組下各主機小組、小組內細分 CCTV 等組；
 去掉體育比賽場次、各地風景/慢直播、熊貓、公告、成人條目；URL 去重。
 主機當天抓不到時保留上一版該主機條目，不因一次逾時刪台。
+45 主機 8880（/live.m3u）另去掉斗魚直播間、網絡電台、體育回放、
+女團/歌曲/舞曲、電影輪播等非電視直播組；該主機清單會波動成子集
+（2026-12-28 實測 4,651 條與 1,042 條交替），抓到條數不到上一版
+六成時視為子集/限流，保留上一版，不刪台。
 """
 import concurrent.futures
 import datetime
@@ -21,6 +25,9 @@ LOCAL = set("四川 江苏 浙江 广东 福建 内蒙古 山西 湖南 河南 �
             "宁夏 地方台 地方 地方频道 吉林地方台".split())
 DROP_GROUP_PREFIX = ("体育-今天", "体育-明天", "体育-昨天")
 DROP_WORDS = ("景观", "风景", "慢直播", "公告", "更新时间", "欢迎使用", "成年", "成人")
+# 45 主機 8880 非電視直播組（斗魚直播間/電台/女團/歌曲/舞曲/輪播）
+DROP_8880_GROUP_WORDS = ("斗鱼", "斗魚", "电台", "電台", "女团", "女團",
+                         "轮播", "輪播", "热门歌曲", "熱門歌曲", "舞曲")
 
 
 def fetch(url, timeout=20):
@@ -159,6 +166,40 @@ def scan_45(url, prev_path):
     return kept, f"抓到 {len(entries)} 條，保留 {len(kept)} 條"
 
 
+def scan_45_8880(url, prev_path):
+    prev = []
+    if prev_path.exists():
+        prev = [{"line": e["line"], "url": e["url"]}
+                for e in parse_m3u(prev_path.read_text(errors="ignore"))]
+    entries, last_exc = None, None
+    for _ in range(2):  # 主機不穩，失敗重試一次
+        try:
+            entries = parse_m3u(fetch(url, timeout=30))
+            if len(entries) < 100:
+                raise ValueError(f"only {len(entries)} entries")
+            break
+        except Exception as exc:
+            entries, last_exc = None, exc
+    if entries is None:
+        return prev, f"抓取失敗（{type(last_exc).__name__}），保留上一版 {len(prev)} 條"
+    kept, seen = [], set()
+    for e in entries:
+        orig = e["group"]
+        if e["url"] in seen or not keep(orig, e["name"], e["url"]):
+            continue
+        if any(w in orig for w in DROP_8880_GROUP_WORDS):
+            continue
+        if orig.startswith("体育122"):  # 體育1226/1227 回放組
+            continue
+        seen.add(e["url"])
+        kept.append({"line": retitle(e, f"45主機8880-{orig or '其他'}"),
+                     "url": e["url"]})
+    if prev and len(kept) < len(prev) * 0.6:
+        return prev, (f"抓到 {len(entries)} 條，保留 {len(kept)} 條，"
+                      f"不到上一版 {len(prev)} 條六成，疑子集/限流，保留上一版")
+    return kept, f"抓到 {len(entries)} 條，保留 {len(kept)} 條"
+
+
 def write_playlist(path, entries):
     seen, out = set(), ["#EXTM3U"]
     for e in entries:
@@ -175,6 +216,7 @@ def main():
     pl = ROOT / "playlists"
     pl.mkdir(exist_ok=True)
     p33, p45 = pl / "33主機.m3u", pl / "45主機.m3u"
+    p8880 = pl / "45主機8880.m3u"
 
     results = {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
@@ -186,17 +228,20 @@ def main():
     for h in cfg["hosts33"]:  # 按 hosts.json 順序輸出
         entries33 += results[h["name"]][0]
     entries45, note45 = scan_45(cfg["host45_txt"], p45)
+    entries8880, note8880 = scan_45_8880(cfg["host45_8880"], p8880)
 
     n33 = write_playlist(p33, entries33)
     n45 = write_playlist(p45, entries45)
-    nall = write_playlist(pl / "合併.m3u", entries33 + entries45)
+    n8880 = write_playlist(p8880, entries8880)
+    nall = write_playlist(pl / "合併.m3u", entries33 + entries45 + entries8880)
 
     now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8)))
     lines = [f"# 更新狀態", "", f"最後更新：{now:%Y-%m-%d %H:%M}（台北時間）", "",
              f"- 33主機.m3u：{n33} 條", f"- 45主機.m3u：{n45} 條",
+             f"- 45主機8880.m3u：{n8880} 條",
              f"- 合併.m3u：{nall} 條", "", "## 各主機", ""]
     lines += [f"- {h['name']}：{results[h['name']][1]}" for h in cfg["hosts33"]]
-    lines += [f"- 45主機 txt：{note45}", ""]
+    lines += [f"- 45主機 txt：{note45}", f"- 45主機 8880：{note8880}", ""]
     (ROOT / "狀態.md").write_text("\n".join(lines), encoding="utf-8")
     print("\n".join(lines))
 
