@@ -18,6 +18,27 @@ import urllib.request
 
 ROOT = pathlib.Path(__file__).parent
 UA = {"User-Agent": "AptvPlayer/1.0"}
+# EPG（XMLTV）：大陸台用 epg.112114.xyz，港澳台新馬/國際用 epg1.168.us.kg
+# 9 個新鮮檔（2026-12-29 查證皆更新到 1 月初；過期檔 astro/viutv/nba/
+# lotus/starhub 殼已排除）。表頭 x-tvg-url 逗號串多檔，播放器支援度待真機驗。
+EPG_URLS = [
+    "https://epg.112114.xyz/pp.xml",
+    "https://epg1.168.us.kg/nowplayer.now.com.xml",
+    "https://epg1.168.us.kg/mytvsuper.com.xml",
+    "https://epg1.168.us.kg/singtel.com.xml",
+    "https://epg1.168.us.kg/eltaott.xml",
+    "https://epg1.168.us.kg/hoy.tv.xml",
+    "https://epg1.168.us.kg/rthk.hk.xml",
+    "https://epg1.168.us.kg/era_news_epg.xml",
+    "https://epg1.168.us.kg/celestial_epg.xml",
+    "https://epg1.168.us.kg/lstime_epg.xml",
+]
+# 台名（正規化後）-> [tvg-id, tvg-name]；來源：112114 頻道表 +
+# 2026-12-25 嚴格匹配審核過的港澳台對照（跨檔 id 衝突 12 個已排除不賦）。
+EPG_MAP = {}
+_epg_path = ROOT / "epg.json"
+if _epg_path.exists():
+    EPG_MAP = json.loads(_epg_path.read_text(encoding="utf-8"))
 CAT_ORDER = ["CCTV", "衛視", "地方台", "港澳台新馬", "國際", "影視娛樂",
              "體育", "少兒教育", "紀錄文旅", "廣播", "網絡直播", "其他"]
 LOCAL = set("四川 江苏 浙江 广东 福建 内蒙古 山西 湖南 河南 山东 陕西 海南 湖北 贵州 江西 "
@@ -200,15 +221,55 @@ def scan_45_8880(url, prev_path):
     return kept, f"抓到 {len(entries)} 條，保留 {len(kept)} 條"
 
 
+def _epg_norm(s):
+    s = re.sub(r"【[^】]*】$", "", (s or "").strip())
+    return re.sub(r"[\s\-_·]", "", s)
+
+
+def _epg_lookup(name, tvg_id):
+    for cand in (name, tvg_id):
+        n = _epg_norm(cand)
+        if n in EPG_MAP:
+            return EPG_MAP[n]
+        m = re.match(r"^(CCTV\d+\+?|CCTV4K)", n)  # CCTV1综合 -> CCTV1
+        if m and m.group(1) in EPG_MAP:
+            return EPG_MAP[m.group(1)]
+    return None
+
+
+def apply_epg(line):
+    """嚴格台名匹配才賦 tvg-id/tvg-name，匹配不到保留原屬性不猜。"""
+    name = line.rsplit(",", 1)[-1].strip()
+    m = re.search(r'tvg-id="([^"]*)"', line)
+    hit = _epg_lookup(name, m.group(1) if m else "")
+    if not hit:
+        return line, False
+    tid, tname = hit
+    if 'tvg-id="' in line:
+        line = re.sub(r'tvg-id="[^"]*"', f'tvg-id="{tid}"', line, count=1)
+    else:
+        line = line.replace("#EXTINF:-1", f'#EXTINF:-1 tvg-id="{tid}"', 1)
+    if 'tvg-name="' in line:
+        line = re.sub(r'tvg-name="[^"]*"', f'tvg-name="{tname}"', line, count=1)
+    else:
+        line = line.replace(f'tvg-id="{tid}"',
+                            f'tvg-id="{tid}" tvg-name="{tname}"', 1)
+    return line, True
+
+
 def write_playlist(path, entries):
-    seen, out = set(), ["#EXTM3U"]
+    seen = set()
+    out = ['#EXTM3U x-tvg-url="' + ",".join(EPG_URLS) + '"']
+    matched = 0
     for e in entries:
         if e["url"] in seen:
             continue
         seen.add(e["url"])
-        out += [e["line"], e["url"]]
+        line, hit = apply_epg(e["line"])
+        matched += hit
+        out += [line, e["url"]]
     path.write_text("\n".join(out) + "\n", encoding="utf-8")
-    return len(seen)
+    return len(seen), matched
 
 
 def main():
@@ -230,16 +291,17 @@ def main():
     entries45, note45 = scan_45(cfg["host45_txt"], p45)
     entries8880, note8880 = scan_45_8880(cfg["host45_8880"], p8880)
 
-    n33 = write_playlist(p33, entries33)
-    n45 = write_playlist(p45, entries45)
-    n8880 = write_playlist(p8880, entries8880)
-    nall = write_playlist(pl / "合併.m3u", entries33 + entries45 + entries8880)
+    n33, e33 = write_playlist(p33, entries33)
+    n45, e45 = write_playlist(p45, entries45)
+    n8880, e8880 = write_playlist(p8880, entries8880)
+    nall, eall = write_playlist(pl / "合併.m3u", entries33 + entries45 + entries8880)
 
     now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8)))
     lines = [f"# 更新狀態", "", f"最後更新：{now:%Y-%m-%d %H:%M}（台北時間）", "",
-             f"- 33主機.m3u：{n33} 條", f"- 45主機.m3u：{n45} 條",
-             f"- 45主機8880.m3u：{n8880} 條",
-             f"- 合併.m3u：{nall} 條", "", "## 各主機", ""]
+             f"- 33主機.m3u：{n33} 條（EPG 匹配 {e33}）",
+             f"- 45主機.m3u：{n45} 條（EPG 匹配 {e45}）",
+             f"- 45主機8880.m3u：{n8880} 條（EPG 匹配 {e8880}）",
+             f"- 合併.m3u：{nall} 條（EPG 匹配 {eall}）", "", "## 各主機", ""]
     lines += [f"- {h['name']}：{results[h['name']][1]}" for h in cfg["hosts33"]]
     lines += [f"- 45主機 txt：{note45}", f"- 45主機 8880：{note8880}", ""]
     (ROOT / "狀態.md").write_text("\n".join(lines), encoding="utf-8")
