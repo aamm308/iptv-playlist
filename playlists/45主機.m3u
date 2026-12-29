@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://epg.112114.xyz/pp.xml,https://epg1.168.us.kg/nowplayer.now.com.xml,https://epg1.168.us.kg/mytvsuper.com.xml,https://epg1.168.us.kg/singtel.com.xml,https://epg1.168.us.kg/eltaott.xml,https://epg1.168.us.kg/hoy.tv.xml,https://epg1.168.us.kg/rthk.hk.xml,https://epg1.168.us.kg/era_news_epg.xml,https://epg1.168.us.kg/celestial_epg.xml,https://epg1.168.us.kg/lstime_epg.xml"
+#EXTM3U x-tvg-url="https://epg.112114.xyz/pp.xml,https://epg1.168.us.kg/nowplayer.now.com.xml,https://epg1.168.us.kg/mytvsuper.com.xml,https://epg1.168.us.kg/singtel.com.xml,https://epg1.168.us.kg/eltaott.xml,https://epg1.168.us.kg/hoy.tv.xml,https://epg1.168.us.kg/rthk.hk.xml,https://epg1.168.us.kg/era_news_epg.xml,https://epg1.168.us.kg/celestial_epg.xml,https://epg1.168.us.kg/lstime_epg.xml,https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/e.xml"
 #EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-湖北武汉",CCTV1
 http://111.4.82.49:8008/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" group-title="45主機-湖北武汉",CCTV2
@@ -135,13 +135,13 @@ http://219.139.230.63:7777/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=
 http://219.139.230.63:7777/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="45主機-湖北武汉",黑龙江卫视
 http://219.139.230.63:7777/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-湖北武汉",CGTN
+#EXTINF:-1 tvg-id="20" tvg-name="CGTN" group-title="45主機-湖北武汉",CGTN
 http://219.139.230.63:7777/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-湖北武汉",湖北公共
 http://219.139.230.63:7777/tsfile/live/0132_2.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-湖北武汉",湖北经视
 http://219.139.230.63:7777/tsfile/live/0132_3.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-湖北武汉",湖北综合
+#EXTINF:-1 tvg-id="1079" tvg-name="湖北综合" group-title="45主機-湖北武汉",湖北综合
 http://219.139.230.63:7777/tsfile/live/0132_4.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-湖北武汉",CCTV1
 http://219.140.4.76:7777/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -215,13 +215,13 @@ http://219.140.4.76:7777/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
 http://219.140.4.76:7777/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="45主機-湖北武汉",黑龙江卫视
 http://219.140.4.76:7777/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-湖北武汉",CGTN
+#EXTINF:-1 tvg-id="20" tvg-name="CGTN" group-title="45主機-湖北武汉",CGTN
 http://219.140.4.76:7777/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-湖北武汉",湖北公共
 http://219.140.4.76:7777/tsfile/live/0132_2.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-湖北武汉",湖北经视
 http://219.140.4.76:7777/tsfile/live/0132_3.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-湖北武汉",湖北综合
+#EXTINF:-1 tvg-id="1079" tvg-name="湖北综合" group-title="45主機-湖北武汉",湖北综合
 http://219.140.4.76:7777/tsfile/live/0132_4.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-广东东莞",CCTV1
 http://125.93.74.27:9002/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -313,7 +313,7 @@ http://125.93.74.27:9002/tsfile/live/0136_2.m3u8?key=txiptv&playlive=1&authid=0
 http://125.93.74.27:9002/tsfile/live/0140_2.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="45主機-广东东莞",黑龙江卫视
 http://125.93.74.27:9002/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-广东东莞",卡酷动画
+#EXTINF:-1 tvg-id="67" tvg-name="卡酷动画" group-title="45主機-广东东莞",卡酷动画
 http://125.93.74.27:9002/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" group-title="45主機-广东东莞",广东体育
 http://125.93.74.27:9002/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -321,7 +321,7 @@ http://125.93.74.27:9002/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0
 http://125.93.74.27:9002/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="广东新闻" tvg-name="广东新闻" group-title="45主機-广东东莞",广东新闻
 http://125.93.74.27:9002/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-广东东莞",金鹰卡通
+#EXTINF:-1 tvg-id="69" tvg-name="金鹰卡通" group-title="45主機-广东东莞",金鹰卡通
 http://125.93.74.27:9002/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-湖南长沙",CCTV1
 http://cssbyd.imwork.net:8082/hls/1/index.m3u8
@@ -551,7 +551,7 @@ http://118.122.144.115:8888/newlive/live/hls/30/live.m3u8
 http://118.122.144.115:8888/newlive/live/hls/39/live.m3u8
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="45主機-四川绵阳",黑龙江卫视
 http://118.122.144.115:8888/newlive/live/hls/38/live.m3u8
-#EXTINF:-1 group-title="45主機-四川绵阳",CGTN
+#EXTINF:-1 tvg-id="20" tvg-name="CGTN" group-title="45主機-四川绵阳",CGTN
 http://118.122.144.115:8888/newlive/live/hls/18/live.m3u8
 #EXTINF:-1 group-title="45主機-四川绵阳",福建乡村振兴
 http://118.122.144.115:8888/newlive/live/hls/21/live.m3u8
@@ -559,7 +559,7 @@ http://118.122.144.115:8888/newlive/live/hls/21/live.m3u8
 http://118.122.144.115:8888/newlive/live/hls/26/live.m3u8
 #EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" group-title="45主機-四川绵阳",福建新闻
 http://118.122.144.115:8888/newlive/live/hls/22/live.m3u8
-#EXTINF:-1 group-title="45主機-四川绵阳",福建旅游
+#EXTINF:-1 tvg-id="2024" tvg-name="福建旅游" group-title="45主機-四川绵阳",福建旅游
 http://118.122.144.115:8888/newlive/live/hls/24/live.m3u8
 #EXTINF:-1 group-title="45主機-四川绵阳",福建电视剧
 http://118.122.144.115:8888/newlive/live/hls/23/live.m3u8
@@ -631,7 +631,7 @@ http://110.241.189.123:808/hls/25/index.m3u8
 http://110.241.189.123:808/hls/35/index.m3u8
 #EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" group-title="45主機-河北邢台",新疆卫视
 http://110.241.189.123:808/hls/43/index.m3u8
-#EXTINF:-1 group-title="45主機-河北邢台",旅游卫视
+#EXTINF:-1 tvg-id="37" tvg-name="旅游卫视" group-title="45主機-河北邢台",旅游卫视
 http://110.241.189.123:808/hls/45/index.m3u8
 #EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="45主機-河北邢台",江苏卫视
 http://110.241.189.123:808/hls/20/index.m3u8
@@ -665,13 +665,13 @@ http://110.241.189.123:808/hls/40/index.m3u8
 http://110.241.189.123:808/hls/27/index.m3u8
 #EXTINF:-1 tvg-id="卡酷少儿" tvg-name="卡酷少儿" group-title="45主機-河北邢台",卡酷少儿
 http://110.241.189.123:808/hls/46/index.m3u8
-#EXTINF:-1 group-title="45主機-河北邢台",怀旧剧场
+#EXTINF:-1 tvg-id="1651" tvg-name="怀旧剧场" group-title="45主機-河北邢台",怀旧剧场
 http://110.241.189.123:808/hls/56/index.m3u8
 #EXTINF:-1 group-title="45主機-河北邢台",河北公共
 http://110.241.189.123:808/hls/62/index.m3u8
 #EXTINF:-1 tvg-id="河北农民" tvg-name="河北农民" group-title="45主機-河北邢台",河北农民
 http://110.241.189.123:808/hls/63/index.m3u8
-#EXTINF:-1 group-title="45主機-河北邢台",河北少儿
+#EXTINF:-1 tvg-id="567" tvg-name="河北少儿" group-title="45主機-河北邢台",河北少儿
 http://110.241.189.123:808/hls/61/index.m3u8
 #EXTINF:-1 tvg-id="河北影视" tvg-name="河北影视" group-title="45主機-河北邢台",河北影视
 http://110.241.189.123:808/hls/60/index.m3u8
@@ -681,9 +681,9 @@ http://110.241.189.123:808/hls/58/index.m3u8
 http://110.241.189.123:808/hls/59/index.m3u8
 #EXTINF:-1 group-title="45主機-河北邢台",足球
 http://110.241.189.123:808/hls/55/index.m3u8
-#EXTINF:-1 group-title="45主機-河北邢台",金鹰卡通
+#EXTINF:-1 tvg-id="69" tvg-name="金鹰卡通" group-title="45主機-河北邢台",金鹰卡通
 http://110.241.189.123:808/hls/50/index.m3u8
-#EXTINF:-1 group-title="45主機-河北邢台",风云剧场
+#EXTINF:-1 tvg-id="1648" tvg-name="风云剧场" group-title="45主機-河北邢台",风云剧场
 http://110.241.189.123:808/hls/57/index.m3u8
 #EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-河北邢台",CCTV1
 http://110.241.188.197:808/hls/1/index.m3u8
@@ -749,7 +749,7 @@ http://110.241.188.197:808/hls/25/index.m3u8
 http://110.241.188.197:808/hls/35/index.m3u8
 #EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" group-title="45主機-河北邢台",新疆卫视
 http://110.241.188.197:808/hls/43/index.m3u8
-#EXTINF:-1 group-title="45主機-河北邢台",旅游卫视
+#EXTINF:-1 tvg-id="37" tvg-name="旅游卫视" group-title="45主機-河北邢台",旅游卫视
 http://110.241.188.197:808/hls/45/index.m3u8
 #EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="45主機-河北邢台",江苏卫视
 http://110.241.188.197:808/hls/20/index.m3u8
@@ -783,13 +783,13 @@ http://110.241.188.197:808/hls/40/index.m3u8
 http://110.241.188.197:808/hls/27/index.m3u8
 #EXTINF:-1 tvg-id="卡酷少儿" tvg-name="卡酷少儿" group-title="45主機-河北邢台",卡酷少儿
 http://110.241.188.197:808/hls/46/index.m3u8
-#EXTINF:-1 group-title="45主機-河北邢台",怀旧剧场
+#EXTINF:-1 tvg-id="1651" tvg-name="怀旧剧场" group-title="45主機-河北邢台",怀旧剧场
 http://110.241.188.197:808/hls/56/index.m3u8
 #EXTINF:-1 group-title="45主機-河北邢台",河北公共
 http://110.241.188.197:808/hls/62/index.m3u8
 #EXTINF:-1 tvg-id="河北农民" tvg-name="河北农民" group-title="45主機-河北邢台",河北农民
 http://110.241.188.197:808/hls/63/index.m3u8
-#EXTINF:-1 group-title="45主機-河北邢台",河北少儿
+#EXTINF:-1 tvg-id="567" tvg-name="河北少儿" group-title="45主機-河北邢台",河北少儿
 http://110.241.188.197:808/hls/61/index.m3u8
 #EXTINF:-1 tvg-id="河北影视" tvg-name="河北影视" group-title="45主機-河北邢台",河北影视
 http://110.241.188.197:808/hls/60/index.m3u8
@@ -799,9 +799,9 @@ http://110.241.188.197:808/hls/58/index.m3u8
 http://110.241.188.197:808/hls/59/index.m3u8
 #EXTINF:-1 group-title="45主機-河北邢台",足球
 http://110.241.188.197:808/hls/55/index.m3u8
-#EXTINF:-1 group-title="45主機-河北邢台",金鹰卡通
+#EXTINF:-1 tvg-id="69" tvg-name="金鹰卡通" group-title="45主機-河北邢台",金鹰卡通
 http://110.241.188.197:808/hls/50/index.m3u8
-#EXTINF:-1 group-title="45主機-河北邢台",风云剧场
+#EXTINF:-1 tvg-id="1648" tvg-name="风云剧场" group-title="45主機-河北邢台",风云剧场
 http://110.241.188.197:808/hls/57/index.m3u8
 #EXTINF:-1 group-title="45主機-安徽宣城",CETV1
 http://112.27.5.218:9901/tsfile/live/faacts/1050_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -809,7 +809,7 @@ http://112.27.5.218:9901/tsfile/live/faacts/1050_1.m3u8?key=txiptv&playlive=1&au
 http://112.27.5.218:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-安徽宣城",CHC电影
 http://112.27.5.218:9901/tsfile/live/faacts/1038_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-安徽宣城",东方财经
+#EXTINF:-1 tvg-id="1258" tvg-name="东方财经" group-title="45主機-安徽宣城",东方财经
 http://112.27.5.218:9901/tsfile/live/faacts/1044_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="卡酷少儿" tvg-name="卡酷少儿" group-title="45主機-安徽宣城",卡酷少儿
 http://112.27.5.218:9901/tsfile/live/faacts/1035_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -841,7 +841,7 @@ http://112.27.5.218:9901/tsfile/live/faacts/1020_1.m3u8?key=txiptv&playlive=1&au
 http://112.27.5.218:9901/tsfile/live/faacts/1048_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-安徽宣城",快乐购
 http://112.27.5.218:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-安徽宣城",新视觉
+#EXTINF:-1 tvg-id="1263" tvg-name="新视觉" group-title="45主機-安徽宣城",新视觉
 http://112.27.5.218:9901/tsfile/live/faacts/1043_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-安徽宣城",时尚购物
 http://112.27.5.218:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -857,9 +857,9 @@ http://112.27.5.218:9901/tsfile/live/faacts/1042_1.m3u8?key=txiptv&playlive=1&au
 http://112.27.5.218:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="金色学堂" tvg-name="金色学堂" group-title="45主機-安徽宣城",金色学堂
 http://112.27.5.218:9901/tsfile/live/faacts/1051_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-安徽宣城",金鹰卡通
+#EXTINF:-1 tvg-id="69" tvg-name="金鹰卡通" group-title="45主機-安徽宣城",金鹰卡通
 http://112.27.5.218:9901/tsfile/live/faacts/1011_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-安徽宣城",金鹰卡通
+#EXTINF:-1 tvg-id="69" tvg-name="金鹰卡通" group-title="45主機-安徽宣城",金鹰卡通
 http://112.27.5.218:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-安徽宣城",预留节目1
 http://112.27.5.218:9901/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -983,7 +983,7 @@ http://124.90.45.52:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
 http://124.90.45.52:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="浙江经视" tvg-name="浙江经视" group-title="45主機-浙江杭州",浙江经视
 http://124.90.45.52:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-浙江杭州",金鹰卡通
+#EXTINF:-1 tvg-id="69" tvg-name="金鹰卡通" group-title="45主機-浙江杭州",金鹰卡通
 http://124.90.45.52:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="钱江" tvg-name="钱江" group-title="45主機-浙江杭州",钱江
 http://124.90.45.52:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1075,7 +1075,7 @@ http://183.250.156.180:9999/newlive/live/hls/21/live.m3u8
 http://183.250.156.180:9999/newlive/live/hls/26/live.m3u8
 #EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" group-title="45主機-福建厦门",福建新闻
 http://183.250.156.180:9999/newlive/live/hls/22/live.m3u8
-#EXTINF:-1 group-title="45主機-福建厦门",福建旅游
+#EXTINF:-1 tvg-id="2024" tvg-name="福建旅游" group-title="45主機-福建厦门",福建旅游
 http://183.250.156.180:9999/newlive/live/hls/24/live.m3u8
 #EXTINF:-1 group-title="45主機-福建厦门",福建电视剧
 http://183.250.156.180:9999/newlive/live/hls/23/live.m3u8
@@ -1147,7 +1147,7 @@ http://183.250.156.180:9999/newlive/live/hls/15/live.m3u8
 http://183.250.156.180:9999/newlive/live/hls/16/live.m3u8
 #EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" group-title="45主機-福建厦门",CCTV16
 http://183.250.156.180:9999/newlive/live/hls/17/live.m3u8
-#EXTINF:-1 group-title="45主機-福建厦门",CGTN
+#EXTINF:-1 tvg-id="20" tvg-name="CGTN" group-title="45主機-福建厦门",CGTN
 http://183.250.156.180:9999/newlive/live/hls/18/live.m3u8
 #EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="45主機-北京北京",东方卫视
 http://123.123.204.71:9998/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1347,7 +1347,7 @@ http://221.221.137.78:8000/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=
 http://221.221.137.78:8000/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="45主機-北京北京",山东卫视
 http://221.221.137.78:8000/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-北京北京",旅游卫视
+#EXTINF:-1 tvg-id="37" tvg-name="旅游卫视" group-title="45主機-北京北京",旅游卫视
 http://221.221.137.78:8000/tsfile/live/0114_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="45主機-北京北京",江苏卫视
 http://221.221.137.78:8000/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1389,7 +1389,7 @@ http://221.221.137.78:9000/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=
 http://221.221.137.78:9000/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="45主機-北京北京",山东卫视
 http://221.221.137.78:9000/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-北京北京",旅游卫视
+#EXTINF:-1 tvg-id="37" tvg-name="旅游卫视" group-title="45主機-北京北京",旅游卫视
 http://221.221.137.78:9000/tsfile/live/0114_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="45主機-北京北京",江苏卫视
 http://221.221.137.78:9000/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1509,9 +1509,9 @@ http://183.239.248.218:8181/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid
 http://183.239.248.218:8181/tsfile/live/1057_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-广东湛江",中国教育1
 http://183.239.248.218:8181/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-广东湛江",凤凰中文
+#EXTINF:-1 tvg-id="141" tvg-name="凤凰中文" group-title="45主機-广东湛江",凤凰中文
 http://183.239.248.218:8181/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-广东湛江",凤凰中文
+#EXTINF:-1 tvg-id="141" tvg-name="凤凰中文" group-title="45主機-广东湛江",凤凰中文
 http://183.239.248.218:8181/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="Phoenix InfoNews Channel" tvg-name="鳳凰衛視資訊台" group-title="45主機-广东湛江",凤凰资讯
 http://183.239.248.218:8181/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1529,7 +1529,7 @@ http://183.239.248.218:8181/tsfile/live/1051_1.m3u8?key=txiptv&playlive=1&authid
 http://183.239.248.218:8181/tsfile/live/1052_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-广东湛江",南方5
 http://183.239.248.218:8181/tsfile/live/1053_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-广东湛江",嘉佳卡通
+#EXTINF:-1 tvg-id="1434" tvg-name="嘉佳卡通" group-title="45主機-广东湛江",嘉佳卡通
 http://183.239.248.218:8181/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" group-title="45主機-广东湛江",广东体育
 http://183.239.248.218:8181/tsfile/live/1041_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1557,7 +1557,7 @@ http://183.239.248.218:8181/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&authid
 http://183.239.248.218:8181/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" group-title="45主機-广东湛江",翡翠台
 http://183.239.248.218:8181/tsfile/live/1049_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-广东湛江",金鹰卡通
+#EXTINF:-1 tvg-id="69" tvg-name="金鹰卡通" group-title="45主機-广东湛江",金鹰卡通
 http://183.239.248.218:8181/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-广东湛江",预留2
 http://183.239.248.218:8181/tsfile/live/1069_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1637,7 +1637,7 @@ http://120.198.86.186:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=
 http://120.198.86.186:9901/tsfile/live/1082_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" group-title="45主機-广东梅州",新疆卫视
 http://120.198.86.186:9901/tsfile/live/1090_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-广东梅州",旅游卫视
+#EXTINF:-1 tvg-id="37" tvg-name="旅游卫视" group-title="45主機-广东梅州",旅游卫视
 http://120.198.86.186:9901/tsfile/live/1087_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-广东梅州",星空卫视
 http://120.198.86.186:9901/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1677,7 +1677,7 @@ http://120.198.86.186:9901/tsfile/live/1070_1.m3u8?key=txiptv&playlive=1&authid=
 http://120.198.86.186:9901/tsfile/live/1125_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" group-title="45主機-广东梅州",CHC动作电影
 http://120.198.86.186:9901/tsfile/live/1047_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-广东梅州",CHC家庭电影
+#EXTINF:-1 tvg-id="1644" tvg-name="CHC家庭电影" group-title="45主機-广东梅州",CHC家庭电影
 http://120.198.86.186:9901/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-广东梅州",CHC电影
 http://120.198.86.186:9901/tsfile/live/1126_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1687,7 +1687,7 @@ http://120.198.86.186:9901/tsfile/live/1101_1.m3u8?key=txiptv&playlive=1&authid=
 http://120.198.86.186:9901/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-广东梅州",上海纪实
 http://120.198.86.186:9901/tsfile/live/1080_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-广东梅州",中国交通
+#EXTINF:-1 tvg-id="1293" tvg-name="中国交通频道" group-title="45主機-广东梅州",中国交通
 http://120.198.86.186:9901/tsfile/live/1104_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-广东梅州",中国教育
 http://120.198.86.186:9901/tsfile/live/1077_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1697,7 +1697,7 @@ http://120.198.86.186:9901/tsfile/live/1100_1.m3u8?key=txiptv&playlive=1&authid=
 http://120.198.86.186:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-广东梅州",冬奧纪实
 http://120.198.86.186:9901/tsfile/live/1103_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-广东梅州",凤凰中文
+#EXTINF:-1 tvg-id="141" tvg-name="凤凰中文" group-title="45主機-广东梅州",凤凰中文
 http://120.198.86.186:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="卡酷少儿" tvg-name="卡酷少儿" group-title="45主機-广东梅州",卡酷少儿
 http://120.198.86.186:9901/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1733,7 +1733,7 @@ http://120.198.86.186:9901/tsfile/live/1114_1.m3u8?key=txiptv&playlive=1&authid=
 http://120.198.86.186:9901/tsfile/live/1110_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-广东梅州",收视指南
 http://120.198.86.186:9901/tsfile/live/1122_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-广东梅州",新视觉
+#EXTINF:-1 tvg-id="1263" tvg-name="新视觉" group-title="45主機-广东梅州",新视觉
 http://120.198.86.186:9901/tsfile/live/1105_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="P" tvg-name="明珠台" group-title="45主機-广东梅州",明珠台
 http://120.198.86.186:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1765,15 +1765,15 @@ http://120.198.86.186:9901/tsfile/live/1056_1.m3u8?key=txiptv&playlive=1&authid=
 http://120.198.86.186:9901/tsfile/live/1124_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-广东梅州",现代教育
 http://120.198.86.186:9901/tsfile/live/1112_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-广东梅州",珠江
+#EXTINF:-1 tvg-id="1759" tvg-name="珠江频道" group-title="45主機-广东梅州",珠江
 http://120.198.86.186:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" group-title="45主機-广东梅州",翡翠台
 http://120.198.86.186:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="都市剧场" tvg-name="都市剧场" group-title="45主機-广东梅州",都市剧场
 http://120.198.86.186:9901/tsfile/live/1107_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-广东梅州",金鹰卡通
+#EXTINF:-1 tvg-id="69" tvg-name="金鹰卡通" group-title="45主機-广东梅州",金鹰卡通
 http://120.198.86.186:9901/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-广东梅州",金鹰纪实
+#EXTINF:-1 tvg-id="1324" tvg-name="金鹰纪实" group-title="45主機-广东梅州",金鹰纪实
 http://120.198.86.186:9901/tsfile/live/1078_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-广东梅州",魅力时尚
 http://120.198.86.186:9901/tsfile/live/1123_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1845,7 +1845,7 @@ http://110.72.85.118:808/hls/42/index.m3u8
 http://110.72.85.118:808/hls/11/index.m3u8
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" group-title="45主機-广西贵港",广西卫视
 http://110.72.85.118:808/hls/9/index.m3u8
-#EXTINF:-1 group-title="45主機-广西贵港",旅游卫视
+#EXTINF:-1 tvg-id="37" tvg-name="旅游卫视" group-title="45主機-广西贵港",旅游卫视
 http://110.72.85.118:808/hls/1/index.m3u8
 #EXTINF:-1 group-title="45主機-广西贵港",星空卫视
 http://110.72.85.118:808/hls/226879611/index.m3u8
@@ -1907,9 +1907,9 @@ http://110.72.85.118:808/hls/129/index.m3u8
 http://110.72.85.118:808/hls/61/index.m3u8
 #EXTINF:-1 group-title="45主機-广西贵港",中国电影2
 http://110.72.85.118:808/hls/65/index.m3u8
-#EXTINF:-1 group-title="45主機-广西贵港",优漫卡通
+#EXTINF:-1 tvg-id="348" tvg-name="优漫卡通" group-title="45主機-广西贵港",优漫卡通
 http://110.72.85.118:808/hls/31/index.m3u8
-#EXTINF:-1 group-title="45主機-广西贵港",凤凰中文
+#EXTINF:-1 tvg-id="141" tvg-name="凤凰中文" group-title="45主機-广西贵港",凤凰中文
 http://110.72.85.118:808/hls/234575323/index.m3u8
 #EXTINF:-1 tvg-id="Phoenix InfoNews Channel" tvg-name="鳳凰衛視資訊台" group-title="45主機-广西贵港",凤凰资讯
 http://110.72.85.118:808/hls/261263452/index.m3u8
@@ -1947,7 +1947,7 @@ http://110.72.85.118:808/hls/202/index.m3u8
 http://110.72.85.118:808/hls/201/index.m3u8
 #EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" group-title="45主機-广西贵港",广西新闻
 http://110.72.85.118:808/hls/206/index.m3u8
-#EXTINF:-1 group-title="45主機-广西贵港",广西综艺
+#EXTINF:-1 tvg-id="892" tvg-name="广西综艺" group-title="45主機-广西贵港",广西综艺
 http://110.72.85.118:808/hls/334/index.m3u8
 #EXTINF:-1 tvg-id="广西都市" tvg-name="广西都市" group-title="45主機-广西贵港",广西都市
 http://110.72.85.118:808/hls/204/index.m3u8
@@ -1981,9 +1981,9 @@ http://110.72.85.118:808/hls/1025/index.m3u8
 http://110.72.85.118:808/hls/1024/index.m3u8
 #EXTINF:-1 group-title="45主機-广西贵港",贵港新闻综合
 http://110.72.85.118:808/hls/7/index.m3u8
-#EXTINF:-1 group-title="45主機-广西贵港",金色
+#EXTINF:-1 tvg-id="1274" tvg-name="金色" group-title="45主機-广西贵港",金色
 http://110.72.85.118:808/hls/1021/index.m3u8
-#EXTINF:-1 group-title="45主機-广西贵港",金鹰卡通
+#EXTINF:-1 tvg-id="69" tvg-name="金鹰卡通" group-title="45主機-广西贵港",金鹰卡通
 http://110.72.85.118:808/hls/26/index.m3u8
 #EXTINF:-1 group-title="45主機-广西贵港",香港音乐
 http://110.72.85.118:808/hls/229291699/index.m3u8
@@ -2067,7 +2067,7 @@ http://110.72.58.126:8181/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
 http://110.72.58.126:8181/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" group-title="45主機-广西贵港",广西卫视
 http://110.72.58.126:8181/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-广西贵港",旅游卫视
+#EXTINF:-1 tvg-id="37" tvg-name="旅游卫视" group-title="45主機-广西贵港",旅游卫视
 http://110.72.58.126:8181/tsfile/live/0114_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="45主機-广西贵港",江苏卫视
 http://110.72.58.126:8181/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -2127,7 +2127,7 @@ http://110.72.58.126:8181/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
 http://110.72.58.126:8181/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-广西贵港",卡酷动漫
 http://110.72.58.126:8181/tsfile/live/1064_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-广西贵港",嘉佳卡通
+#EXTINF:-1 tvg-id="1434" tvg-name="嘉佳卡通" group-title="45主機-广西贵港",嘉佳卡通
 http://110.72.58.126:8181/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-广西贵港",家庭影院
 http://110.72.58.126:8181/tsfile/live/1078_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -2175,9 +2175,9 @@ http://110.72.58.126:8181/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
 http://110.72.58.126:8181/tsfile/live/1080_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-广西贵港",精彩影视
 http://110.72.58.126:8181/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-广西贵港",金鹰卡通
+#EXTINF:-1 tvg-id="69" tvg-name="金鹰卡通" group-title="45主機-广西贵港",金鹰卡通
 http://110.72.58.126:8181/tsfile/live/1063_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-广西贵港",金鹰纪实
+#EXTINF:-1 tvg-id="1324" tvg-name="金鹰纪实" group-title="45主機-广西贵港",金鹰纪实
 http://110.72.58.126:8181/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-福建福州",CCTV1
 http://120.40.39.246:352/newlive/live/hls/1/live.m3u8
@@ -2243,7 +2243,7 @@ http://120.40.39.246:352/newlive/live/hls/30/live.m3u8
 http://120.40.39.246:352/newlive/live/hls/39/live.m3u8
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="45主機-福建福州",黑龙江卫视
 http://120.40.39.246:352/newlive/live/hls/38/live.m3u8
-#EXTINF:-1 group-title="45主機-福建福州",CGTN
+#EXTINF:-1 tvg-id="20" tvg-name="CGTN" group-title="45主機-福建福州",CGTN
 http://120.40.39.246:352/newlive/live/hls/18/live.m3u8
 #EXTINF:-1 group-title="45主機-福建福州",福建乡村振兴
 http://120.40.39.246:352/newlive/live/hls/21/live.m3u8
@@ -2251,7 +2251,7 @@ http://120.40.39.246:352/newlive/live/hls/21/live.m3u8
 http://120.40.39.246:352/newlive/live/hls/26/live.m3u8
 #EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" group-title="45主機-福建福州",福建新闻
 http://120.40.39.246:352/newlive/live/hls/22/live.m3u8
-#EXTINF:-1 group-title="45主機-福建福州",福建旅游
+#EXTINF:-1 tvg-id="2024" tvg-name="福建旅游" group-title="45主機-福建福州",福建旅游
 http://120.40.39.246:352/newlive/live/hls/24/live.m3u8
 #EXTINF:-1 group-title="45主機-福建福州",福建电视剧
 http://120.40.39.246:352/newlive/live/hls/23/live.m3u8
@@ -2267,7 +2267,7 @@ http://221.212.193.93:9003/hls/9029/index.m3u8
 http://218.13.139.26:9901/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-广东佛山",凤凰中文台
 http://218.13.139.26:9901/tsfile/live/1080_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-广东佛山",嘉佳卡通
+#EXTINF:-1 tvg-id="1434" tvg-name="嘉佳卡通" group-title="45主機-广东佛山",嘉佳卡通
 http://218.13.139.26:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" group-title="45主機-广东佛山",广东体育
 http://218.13.139.26:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -2355,7 +2355,7 @@ http://218.13.139.26:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
 http://218.13.139.26:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" group-title="45主機-广东佛山",CCTV17
 http://218.13.139.26:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-广东佛山",湖南卫视4K
+#EXTINF:-1 tvg-id="27" tvg-name="湖南卫视" group-title="45主機-广东佛山",湖南卫视4K
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-吉林松原",CCTV1
 http://122.141.60.94:8888/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -2485,17 +2485,17 @@ http://122.141.60.94:8888/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
 http://122.141.60.94:8888/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-吉林松原",上海纪实
 http://122.141.60.94:8888/tsfile/live/1040_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-吉林松原",中国交通
+#EXTINF:-1 tvg-id="1293" tvg-name="中国交通频道" group-title="45主機-吉林松原",中国交通
 http://122.141.60.94:8888/tsfile/live/1038_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="乐游" tvg-name="乐游" group-title="45主機-吉林松原",乐游
 http://122.141.60.94:8888/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-吉林松原",兵器科技
+#EXTINF:-1 tvg-id="1652" tvg-name="兵器科技" group-title="45主機-吉林松原",兵器科技
 http://122.141.60.94:8888/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="动漫秀场" tvg-name="动漫秀场" group-title="45主機-吉林松原",动漫秀场
 http://122.141.60.94:8888/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-吉林松原",卡酷动画
+#EXTINF:-1 tvg-id="67" tvg-name="卡酷动画" group-title="45主機-吉林松原",卡酷动画
 http://122.141.60.94:8888/tsfile/live/1043_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-吉林松原",发现之旅
+#EXTINF:-1 tvg-id="1677" tvg-name="发现之旅" group-title="45主機-吉林松原",发现之旅
 http://122.141.60.94:8888/tsfile/live/1057_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="吉林乡村" tvg-name="吉林乡村" group-title="45主機-吉林松原",吉林乡村
 http://122.141.60.94:8888/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -2509,19 +2509,19 @@ http://122.141.60.94:8888/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
 http://122.141.60.94:8888/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="吉林都市" tvg-name="吉林都市" group-title="45主機-吉林松原",吉林都市
 http://122.141.60.94:8888/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-吉林松原",哈哈炫动
+#EXTINF:-1 tvg-id="62" tvg-name="哈哈炫动" group-title="45主機-吉林松原",哈哈炫动
 http://122.141.60.94:8888/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-吉林松原",嘉佳卡通
+#EXTINF:-1 tvg-id="1434" tvg-name="嘉佳卡通" group-title="45主機-吉林松原",嘉佳卡通
 http://122.141.60.94:8888/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="国学" tvg-name="国学" group-title="45主機-吉林松原",国学
 http://122.141.60.94:8888/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-吉林松原",地理世界
 http://122.141.60.94:8888/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-吉林松原",女性时尚
+#EXTINF:-1 tvg-id="1653" tvg-name="女性时尚" group-title="45主機-吉林松原",女性时尚
 http://122.141.60.94:8888/tsfile/live/1031_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" group-title="45主機-吉林松原",快乐垂钓
 http://122.141.60.94:8888/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-吉林松原",怀旧剧场
+#EXTINF:-1 tvg-id="1651" tvg-name="怀旧剧场" group-title="45主機-吉林松原",怀旧剧场
 http://122.141.60.94:8888/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="文物宝库" tvg-name="文物宝库" group-title="45主機-吉林松原",文物宝库
 http://122.141.60.94:8888/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -2539,7 +2539,7 @@ http://122.141.60.94:8888/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 http://122.141.60.94:8888/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="游戏风云" tvg-name="游戏风云" group-title="45主機-吉林松原",游戏风云
 http://122.141.60.94:8888/tsfile/live/1044_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-吉林松原",环球奇观
+#EXTINF:-1 tvg-id="1678" tvg-name="环球奇观" group-title="45主機-吉林松原",环球奇观
 http://122.141.60.94:8888/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="生活时尚" tvg-name="生活时尚" group-title="45主機-吉林松原",生活时尚
 http://122.141.60.94:8888/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -2555,9 +2555,9 @@ http://122.141.60.94:8888/tsfile/live/1049_1.m3u8?key=txiptv&playlive=1&authid=0
 http://122.141.60.94:8888/tsfile/live/1050_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-吉林松原",睛彩羽毛球
 http://122.141.60.94:8888/tsfile/live/1065_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-吉林松原",第一剧场
+#EXTINF:-1 tvg-id="1647" tvg-name="第一剧场" group-title="45主機-吉林松原",第一剧场
 http://122.141.60.94:8888/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-吉林松原",老故事
+#EXTINF:-1 tvg-id="1683" tvg-name="老故事" group-title="45主機-吉林松原",老故事
 http://122.141.60.94:8888/tsfile/live/1047_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-吉林松原",茶
 http://122.141.60.94:8888/tsfile/live/1056_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -2565,15 +2565,15 @@ http://122.141.60.94:8888/tsfile/live/1056_1.m3u8?key=txiptv&playlive=1&authid=0
 http://122.141.60.94:8888/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="金色学堂" tvg-name="金色学堂" group-title="45主機-吉林松原",金色学堂
 http://122.141.60.94:8888/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-吉林松原",金鹰纪实
+#EXTINF:-1 tvg-id="1324" tvg-name="金鹰纪实" group-title="45主機-吉林松原",金鹰纪实
 http://122.141.60.94:8888/tsfile/live/1041_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-吉林松原",长影
 http://122.141.60.94:8888/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-吉林松原",风云剧场
+#EXTINF:-1 tvg-id="1648" tvg-name="风云剧场" group-title="45主機-吉林松原",风云剧场
 http://122.141.60.94:8888/tsfile/live/1034_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-吉林松原",风云足球
+#EXTINF:-1 tvg-id="1424" tvg-name="风云足球" group-title="45主機-吉林松原",风云足球
 http://122.141.60.94:8888/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-吉林松原",风云音乐
+#EXTINF:-1 tvg-id="1646" tvg-name="风云音乐" group-title="45主機-吉林松原",风云音乐
 http://122.141.60.94:8888/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-吉林松原",高尔夫
 http://122.141.60.94:8888/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -2637,7 +2637,7 @@ http://221.8.209.226:9003/hls/21/index.m3u8
 http://221.8.209.226:9003/hls/32/index.m3u8
 #EXTINF:-1 group-title="45主機-吉林延边",内蒙古NNTV
 http://221.8.209.226:9003/hls/22/index.m3u8
-#EXTINF:-1 group-title="45主機-吉林延边",嘉佳卡通
+#EXTINF:-1 tvg-id="1434" tvg-name="嘉佳卡通" group-title="45主機-吉林延边",嘉佳卡通
 http://221.8.209.226:9003/hls/30/index.m3u8
 #EXTINF:-1 group-title="45主機-吉林延边",长影
 http://221.8.209.226:9003/hls/31/index.m3u8
@@ -2705,9 +2705,9 @@ http://218.1.138.153:9003/hls/38/index.m3u8
 http://218.1.138.153:9003/hls/40/index.m3u8
 #EXTINF:-1 group-title="45主機-上海上海",上海新闻
 http://218.1.138.153:9003/hls/18/index.m3u8
-#EXTINF:-1 group-title="45主機-上海上海",东方财经
+#EXTINF:-1 tvg-id="1258" tvg-name="东方财经" group-title="45主機-上海上海",东方财经
 http://218.1.138.153:9003/hls/17/index.m3u8
-#EXTINF:-1 group-title="45主機-上海上海",五星体育
+#EXTINF:-1 tvg-id="1287" tvg-name="五星体育频道" group-title="45主機-上海上海",五星体育
 http://218.1.138.153:9003/hls/16/index.m3u8
 #EXTINF:-1 tvg-id="法治天地" tvg-name="法治天地" group-title="45主機-上海上海",法治天地
 http://218.1.138.153:9003/hls/19/index.m3u8
@@ -2811,17 +2811,17 @@ http://1.28.111.135:9901/tsfile/live/1061_1.m3u8?key=txiptv&playlive=1&authid=0
 http://1.28.111.135:9901/tsfile/live/1049_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-内蒙古呼和浩特",IPTV野外
 http://1.28.111.135:9901/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-内蒙古呼和浩特",东方财经
+#EXTINF:-1 tvg-id="1258" tvg-name="东方财经" group-title="45主機-内蒙古呼和浩特",东方财经
 http://1.28.111.135:9901/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-内蒙古呼和浩特",全实记
 http://1.28.111.135:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-内蒙古呼和浩特",内蒙古经济生活
 http://1.28.111.135:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-内蒙古呼和浩特",内蒙新闻综合
+#EXTINF:-1 tvg-id="1186" tvg-name="内蒙新闻综合" group-title="45主機-内蒙古呼和浩特",内蒙新闻综合
 http://1.28.111.135:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-内蒙古呼和浩特",动作影院
 http://1.28.111.135:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-内蒙古呼和浩特",卡酷动画
+#EXTINF:-1 tvg-id="67" tvg-name="卡酷动画" group-title="45主機-内蒙古呼和浩特",卡酷动画
 http://1.28.111.135:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-内蒙古呼和浩特",呼和浩特影视娱乐
 http://1.28.111.135:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -2849,7 +2849,7 @@ http://1.28.111.135:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 http://1.28.111.135:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-内蒙古呼和浩特",经典电影
 http://1.28.111.135:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-内蒙古呼和浩特",金鹰卡通
+#EXTINF:-1 tvg-id="69" tvg-name="金鹰卡通" group-title="45主機-内蒙古呼和浩特",金鹰卡通
 http://1.28.111.135:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-山东青岛",CCTV1
 http://124.129.78.63:9901/tsfile/live/0002_2.m3u8?key=txiptv&playlive=1&authid=0
@@ -2925,7 +2925,7 @@ http://124.129.78.63:9901/tsfile/live/0002_34.m3u8?key=txiptv&playlive=1&authid=
 http://124.129.78.63:9901/tsfile/live/0002_26.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" group-title="45主機-山东青岛",新疆卫视
 http://124.129.78.63:9901/tsfile/live/0002_42.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-山东青岛",旅游卫视
+#EXTINF:-1 tvg-id="37" tvg-name="旅游卫视" group-title="45主機-山东青岛",旅游卫视
 http://124.129.78.63:9901/tsfile/live/0002_36.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="45主機-山东青岛",江苏卫视
 http://124.129.78.63:9901/tsfile/live/0002_21.m3u8?key=txiptv&playlive=1&authid=0
@@ -2981,11 +2981,11 @@ http://124.129.78.63:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 http://124.129.78.63:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-山东青岛",中学生
 http://124.129.78.63:9901/tsfile/live/0002_66.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-山东青岛",发现之旅
+#EXTINF:-1 tvg-id="1677" tvg-name="发现之旅" group-title="45主機-山东青岛",发现之旅
 http://124.129.78.63:9901/tsfile/live/0002_63.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-山东青岛",山东农科
 http://124.129.78.63:9901/tsfile/live/0002_55.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-山东青岛",山东少儿
+#EXTINF:-1 tvg-id="732" tvg-name="山东少儿" group-title="45主機-山东青岛",山东少儿
 http://124.129.78.63:9901/tsfile/live/0002_54.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-山东青岛",山东居家购物
 http://124.129.78.63:9901/tsfile/live/0002_52.m3u8?key=txiptv&playlive=1&authid=0
@@ -3241,17 +3241,17 @@ http://61.138.99.166:1080/udp://239.3.3.134:10001
 http://61.138.99.166:1080/hls/132/index.m3u8
 #EXTINF:-1 group-title="45主機-内蒙古包头",IPTV魅力时尚
 http://61.138.99.166:1080/udp://239.3.3.132:10001
-#EXTINF:-1 group-title="45主機-内蒙古包头",东方财经
+#EXTINF:-1 tvg-id="1258" tvg-name="东方财经" group-title="45主機-内蒙古包头",东方财经
 http://61.138.99.166:1080/hls/67/index.m3u8
-#EXTINF:-1 group-title="45主機-内蒙古包头",东方财经
+#EXTINF:-1 tvg-id="1258" tvg-name="东方财经" group-title="45主機-内蒙古包头",东方财经
 http://61.138.99.166:1080/udp://239.3.3.67:10001
 #EXTINF:-1 group-title="45主機-内蒙古包头",光影
 http://61.138.99.166:1080/hls/101/index.m3u8
 #EXTINF:-1 group-title="45主機-内蒙古包头",光影
 http://61.138.99.166:1080/udp://239.3.3.101:10001
-#EXTINF:-1 group-title="45主機-内蒙古包头",全纪实
+#EXTINF:-1 tvg-id="1276" tvg-name="全纪实" group-title="45主機-内蒙古包头",全纪实
 http://61.138.99.166:1080/hls/118/index.m3u8
-#EXTINF:-1 group-title="45主機-内蒙古包头",全纪实
+#EXTINF:-1 tvg-id="1276" tvg-name="全纪实" group-title="45主機-内蒙古包头",全纪实
 http://61.138.99.166:1080/udp://239.3.3.118:10001
 #EXTINF:-1 tvg-id="内蒙古农牧" tvg-name="内蒙古农牧" group-title="45主機-内蒙古包头",内蒙古农牧
 http://61.138.99.166:1080/hls/35/index.m3u8
@@ -3297,9 +3297,9 @@ http://61.138.99.166:1080/udp://239.3.3.27:10001
 http://61.138.99.166:1080/hls/28/index.m3u8
 #EXTINF:-1 group-title="45主機-内蒙古包头",包头经济生活
 http://61.138.99.166:1080/udp://239.3.3.28:10001
-#EXTINF:-1 group-title="45主機-内蒙古包头",卡酷动画
+#EXTINF:-1 tvg-id="67" tvg-name="卡酷动画" group-title="45主機-内蒙古包头",卡酷动画
 http://61.138.99.166:1080/hls/50/index.m3u8
-#EXTINF:-1 group-title="45主機-内蒙古包头",卡酷动画
+#EXTINF:-1 tvg-id="67" tvg-name="卡酷动画" group-title="45主機-内蒙古包头",卡酷动画
 http://61.138.99.166:1080/udp://239.3.3.50:10001
 #EXTINF:-1 group-title="45主機-内蒙古包头",喜剧影院
 http://61.138.99.166:1080/hls/115/index.m3u8
@@ -3343,9 +3343,9 @@ http://61.138.99.166:1080/udp://239.3.3.122:10001
 http://61.138.99.166:1080/hls/123/index.m3u8
 #EXTINF:-1 group-title="45主機-内蒙古包头",精选
 http://61.138.99.166:1080/udp://239.3.3.123:10001
-#EXTINF:-1 group-title="45主機-内蒙古包头",金鹰卡通
+#EXTINF:-1 tvg-id="69" tvg-name="金鹰卡通" group-title="45主機-内蒙古包头",金鹰卡通
 http://61.138.99.166:1080/hls/51/index.m3u8
-#EXTINF:-1 group-title="45主機-内蒙古包头",金鹰卡通
+#EXTINF:-1 tvg-id="69" tvg-name="金鹰卡通" group-title="45主機-内蒙古包头",金鹰卡通
 http://61.138.99.166:1080/udp://239.3.3.51:10001
 #EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-未知地区",CCTV1
 http://111.59.24.227:8181/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -3425,7 +3425,7 @@ http://111.59.24.227:8181/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
 http://111.59.24.227:8181/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" group-title="45主機-未知地区",广西卫视
 http://111.59.24.227:8181/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-未知地区",旅游卫视
+#EXTINF:-1 tvg-id="37" tvg-name="旅游卫视" group-title="45主機-未知地区",旅游卫视
 http://111.59.24.227:8181/tsfile/live/0114_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="45主機-未知地区",江苏卫视
 http://111.59.24.227:8181/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -3485,7 +3485,7 @@ http://111.59.24.227:8181/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
 http://111.59.24.227:8181/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-未知地区",卡酷动漫
 http://111.59.24.227:8181/tsfile/live/1064_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-未知地区",嘉佳卡通
+#EXTINF:-1 tvg-id="1434" tvg-name="嘉佳卡通" group-title="45主機-未知地区",嘉佳卡通
 http://111.59.24.227:8181/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-未知地区",家庭影院
 http://111.59.24.227:8181/tsfile/live/1078_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -3533,13 +3533,13 @@ http://111.59.24.227:8181/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
 http://111.59.24.227:8181/tsfile/live/1080_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-未知地区",精彩影视
 http://111.59.24.227:8181/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-未知地区",金鹰卡通
+#EXTINF:-1 tvg-id="69" tvg-name="金鹰卡通" group-title="45主機-未知地区",金鹰卡通
 http://111.59.24.227:8181/tsfile/live/1063_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-未知地区",金鹰纪实
+#EXTINF:-1 tvg-id="1324" tvg-name="金鹰纪实" group-title="45主機-未知地区",金鹰纪实
 http://111.59.24.227:8181/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-未知地区",纬来体育
 https://hlsz.yjjcfw.com/live/vl.m3u8?expire=1786948372&sign=2e4a56b89fe644db147552011f972714
-#EXTINF:-1 group-title="45主機-未知地区",CNN
+#EXTINF:-1 tvg-id="1446" tvg-name="CNN" group-title="45主機-未知地区",CNN
 https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
 #EXTINF:-1 group-title="45主機-未知地区",RT News
 https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8
@@ -3559,17 +3559,17 @@ https://cdn6.cc.cd/163189/ylxw
 https://cdn6.cc.cd/163189/tvb1
 #EXTINF:-1 group-title="45主機-未知地区",无线新闻台
 https://cdn6.cc.cd/163189/wxxwt
-#EXTINF:-1 group-title="45主機-未知地区",龙华电影
+#EXTINF:-1 tvg-id="1762" tvg-name="龙华电影" group-title="45主機-未知地区",龙华电影
 https://cdn.qd.je/163189/lhdy
-#EXTINF:-1 group-title="45主機-未知地区",龙华经典
+#EXTINF:-1 tvg-id="1764" tvg-name="龙华经典" group-title="45主機-未知地区",龙华经典
 https://cdn.qd.je/163189/lhjd
-#EXTINF:-1 group-title="45主機-未知地区",龙华偶像
+#EXTINF:-1 tvg-id="1760" tvg-name="龙华偶像" group-title="45主機-未知地区",龙华偶像
 https://cdn.qd.je/163189/lhox
 #EXTINF:-1 group-title="45主機-未知地区",龙华日韩
 https://cdn.qd.je/163189/lhrh
-#EXTINF:-1 group-title="45主機-未知地区",龙华戏剧
+#EXTINF:-1 tvg-id="1761" tvg-name="龙华戏剧" group-title="45主機-未知地区",龙华戏剧
 https://cdn.qd.je/163189/lhxj
-#EXTINF:-1 group-title="45主機-未知地区",龙华洋片
+#EXTINF:-1 tvg-id="1766" tvg-name="龙华洋片" group-title="45主機-未知地区",龙华洋片
 https://cdn.qd.je/163189/lhyp
 #EXTINF:-1 group-title="45主機-未知地区",龙华卡通
 https://cdn.qd.je/163189/lhkt
@@ -3663,7 +3663,7 @@ http://120.33.232.246:5000/641886773
 http://120.33.232.246:5000/646596895
 #EXTINF:-1 group-title="45主機-福建莆田",体坛名栏汇
 http://120.33.232.246:5000/629943305
-#EXTINF:-1 group-title="45主機-福建莆田",四海钓鱼
+#EXTINF:-1 tvg-id="1695" tvg-name="四海钓鱼" group-title="45主機-福建莆田",四海钓鱼
 http://120.33.232.246:5000/637444975
 #EXTINF:-1 group-title="45主機-福建莆田",24小时城市联赛轮播台
 http://120.33.232.246:5000/915512915
@@ -3691,7 +3691,7 @@ http://120.33.232.246:5000/relay/shaanxi-sports-leisure.m3u8
 http://120.33.232.246:5000/proxy/tianjin-sports.m3u8
 #EXTINF:-1 group-title="45主機-福建莆田",新疆体育健康
 http://120.33.232.246:5000/relay/xjtv-7.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",五星体育
+#EXTINF:-1 tvg-id="1287" tvg-name="五星体育频道" group-title="45主機-福建莆田",五星体育
 http://120.33.232.246:5000/proxy/kankanews-10.m3u8
 #EXTINF:-1 group-title="45主機-福建莆田",World Poker Tour
 http://120.33.232.246:5000/relay/cp-0ba1041eefc642cf.m3u8
@@ -4177,11 +4177,11 @@ http://120.33.232.246:5000/609006450
 http://120.33.232.246:5000/609006476
 #EXTINF:-1 tvg-id="CGTN俄语" tvg-name="CGTN俄语" group-title="45主機-福建莆田",CGTN俄语
 http://120.33.232.246:5000/609006446
-#EXTINF:-1 group-title="45主機-福建莆田",老故事
+#EXTINF:-1 tvg-id="1683" tvg-name="老故事" group-title="45主機-福建莆田",老故事
 http://120.33.232.246:5000/884121956
-#EXTINF:-1 group-title="45主機-福建莆田",发现之旅
+#EXTINF:-1 tvg-id="1677" tvg-name="发现之旅" group-title="45主機-福建莆田",发现之旅
 http://120.33.232.246:5000/624878970
-#EXTINF:-1 group-title="45主機-福建莆田",CGTN
+#EXTINF:-1 tvg-id="20" tvg-name="CGTN" group-title="45主機-福建莆田",CGTN
 http://120.33.232.246:5000/609017205
 #EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="45主機-福建莆田",东方卫视
 http://120.33.232.246:5000/651632648
@@ -4261,7 +4261,7 @@ http://120.33.232.246:5000/relay/ysp-cctv14.m3u8
 http://120.33.232.246:5000/relay/ysp-cctv15.m3u8
 #EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" group-title="45主機-福建莆田",CCTV16奥林匹克
 http://120.33.232.246:5000/relay/ysp-cctv16.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",CCTV16 4K
+#EXTINF:-1 tvg-id="1864" tvg-name="CCTV16" group-title="45主機-福建莆田",CCTV16 4K
 http://120.33.232.246:5000/relay/ysp-cctv164k.m3u8
 #EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" group-title="45主機-福建莆田",CCTV17农业农村
 http://120.33.232.246:5000/relay/ysp-cctv17.m3u8
@@ -4269,7 +4269,7 @@ http://120.33.232.246:5000/relay/ysp-cctv17.m3u8
 http://120.33.232.246:5000/relay/ysp-cctv4k.m3u8
 #EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" group-title="45主機-福建莆田",CCTV8K超高清
 http://120.33.232.246:5000/relay/ysp-cctv8k.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",CGTN
+#EXTINF:-1 tvg-id="20" tvg-name="CGTN" group-title="45主機-福建莆田",CGTN
 http://120.33.232.246:5000/relay/ysp-cgtn.m3u8
 #EXTINF:-1 tvg-id="CGTN法语" tvg-name="CGTN法语" group-title="45主機-福建莆田",CGTN法语
 http://120.33.232.246:5000/relay/ysp-cgtnfy.m3u8
@@ -4349,25 +4349,25 @@ http://120.33.232.246:5000/relay/ysp-qhws.m3u8
 http://120.33.232.246:5000/relay/ysp-xzws.m3u8
 #EXTINF:-1 group-title="45主機-福建莆田",CETV1
 http://120.33.232.246:5000/relay/ysp-cetv1.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",国学频道
+#EXTINF:-1 tvg-id="1679" tvg-name="国学" group-title="45主機-福建莆田",国学频道
 http://120.33.232.246:5000/relay/ysp-gxpd.m3u8
 #EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" group-title="45主機-福建莆田",新疆卫视
 http://120.33.232.246:5000/relay/ysp-xjws.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",CCTV世界地理
+#EXTINF:-1 tvg-id="1649" tvg-name="世界地理" group-title="45主機-福建莆田",CCTV世界地理
 http://120.33.232.246:5000/relay/ysp-vip-cctvsjdl.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",CCTV风云音乐
+#EXTINF:-1 tvg-id="1646" tvg-name="风云音乐" group-title="45主機-福建莆田",CCTV风云音乐
 http://120.33.232.246:5000/relay/ysp-vip-cctvfyyl.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",CCTV兵器科技
+#EXTINF:-1 tvg-id="1652" tvg-name="兵器科技" group-title="45主機-福建莆田",CCTV兵器科技
 http://120.33.232.246:5000/relay/ysp-vip-cctvbqkj.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",CCTV风云足球
+#EXTINF:-1 tvg-id="1424" tvg-name="风云足球" group-title="45主機-福建莆田",CCTV风云足球
 http://120.33.232.246:5000/relay/ysp-vip-cctvfyzq.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",CCTV高尔夫·网球
+#EXTINF:-1 tvg-id="1657" tvg-name="高尔夫网球" group-title="45主機-福建莆田",CCTV高尔夫·网球
 http://120.33.232.246:5000/relay/ysp-vip-cctvgfew.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",CCTV女性时尚
+#EXTINF:-1 tvg-id="1653" tvg-name="女性时尚" group-title="45主機-福建莆田",CCTV女性时尚
 http://120.33.232.246:5000/relay/ysp-vip-cctvnxss.m3u8
 #EXTINF:-1 group-title="45主機-福建莆田",CCTV央视文化精品
 http://120.33.232.246:5000/relay/ysp-vip-cctvwhjp.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",CCTV央视台球
+#EXTINF:-1 tvg-id="1673" tvg-name="央视台球" group-title="45主機-福建莆田",CCTV央视台球
 http://120.33.232.246:5000/relay/ysp-vip-cctvtq.m3u8
 #EXTINF:-1 group-title="45主機-福建莆田",CCTV电视指南
 http://120.33.232.246:5000/relay/ysp-vip-cctvdszn.m3u8
@@ -4385,7 +4385,7 @@ http://120.33.232.246:5000/713600957
 http://120.33.232.246:5000/625703337
 #EXTINF:-1 tvg-id="新片放映厅" tvg-name="新片放映厅" group-title="45主機-福建莆田",新片放映厅
 http://120.33.232.246:5000/619495952
-#EXTINF:-1 group-title="45主機-福建莆田",CHC影迷电影
+#EXTINF:-1 tvg-id="1969" tvg-name="CHC影迷电影" group-title="45主機-福建莆田",CHC影迷电影
 http://120.33.232.246:5000/952383261
 #EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" group-title="45主機-福建莆田",CHC动作电影
 http://120.33.232.246:5000/644368714
@@ -4397,7 +4397,7 @@ http://120.33.232.246:5000/713591450
 http://120.33.232.246:5000/614961829
 #EXTINF:-1 group-title="45主機-福建莆田",经典动画大集合
 http://120.33.232.246:5000/629942219
-#EXTINF:-1 group-title="45主機-福建莆田",优漫卡通
+#EXTINF:-1 tvg-id="348" tvg-name="优漫卡通" group-title="45主機-福建莆田",优漫卡通
 http://120.33.232.246:5000/proxy/jstv-667.m3u8
 #EXTINF:-1 group-title="45主機-福建莆田",成都少儿
 http://120.33.232.246:5000/chengdu-cdtv6
@@ -4405,7 +4405,7 @@ http://120.33.232.246:5000/chengdu-cdtv6
 http://120.33.232.246:5000/relay/gansu-4.m3u8
 #EXTINF:-1 tvg-id="广东少儿" tvg-name="广东少儿" group-title="45主機-福建莆田",广东少儿
 http://120.33.232.246:5000/proxy/gdtv-54.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",嘉佳卡通
+#EXTINF:-1 tvg-id="1434" tvg-name="嘉佳卡通" group-title="45主機-福建莆田",嘉佳卡通
 http://120.33.232.246:5000/proxy/gdtv-66.m3u8
 #EXTINF:-1 tvg-id="深圳少儿" tvg-name="深圳少儿" group-title="45主機-福建莆田",深圳少儿
 http://120.33.232.246:5000/proxy/sztv-7881.m3u8
@@ -4417,19 +4417,19 @@ http://120.33.232.246:5000/proxy/jxntv-kids.m3u8
 http://120.33.232.246:5000/relay/hebtv-10516511.m3u8
 #EXTINF:-1 tvg-id="黑龙江少儿" tvg-name="黑龙江少儿" group-title="45主機-福建莆田",黑龙江少儿
 http://120.33.232.246:5000/proxy/heilongjiang-hljse_hd.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",海南少儿
+#EXTINF:-1 tvg-id="1992" tvg-name="海南少儿" group-title="45主機-福建莆田",海南少儿
 http://120.33.232.246:5000/hnntv-7
 #EXTINF:-1 tvg-id="浙江少儿" tvg-name="浙江少儿" group-title="45主機-福建莆田",浙江少儿
 http://120.33.232.246:5000/relay/cztv-108.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",山东少儿
+#EXTINF:-1 tvg-id="732" tvg-name="山东少儿" group-title="45主機-福建莆田",山东少儿
 http://120.33.232.246:5000/iqilu-sepd
 #EXTINF:-1 tvg-id="内蒙古少儿" tvg-name="内蒙古少儿" group-title="45主機-福建莆田",内蒙古少儿
 http://120.33.232.246:5000/proxy/nmtv-kids.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",新疆少儿
+#EXTINF:-1 tvg-id="1945" tvg-name="新疆少儿" group-title="45主機-福建莆田",新疆少儿
 http://120.33.232.246:5000/relay/xjtv-8.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",哈哈炫动
+#EXTINF:-1 tvg-id="62" tvg-name="哈哈炫动" group-title="45主機-福建莆田",哈哈炫动
 http://120.33.232.246:5000/proxy/kankanews-9.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",金鹰卡通
+#EXTINF:-1 tvg-id="69" tvg-name="金鹰卡通" group-title="45主機-福建莆田",金鹰卡通
 http://120.33.232.246:5000/proxy/mgtv-287.m3u8
 #EXTINF:-1 group-title="45主機-福建莆田",CETV1
 http://120.33.232.246:5000/923287154
@@ -4439,7 +4439,7 @@ http://120.33.232.246:5000/923287211
 http://120.33.232.246:5000/923287339
 #EXTINF:-1 tvg-id="山东教育" tvg-name="山东教育" group-title="45主機-福建莆田",山东教育
 http://120.33.232.246:5000/609154353
-#EXTINF:-1 group-title="45主機-福建莆田",书画频道
+#EXTINF:-1 tvg-id="1685" tvg-name="书画频道" group-title="45主機-福建莆田",书画频道
 http://120.33.232.246:5000/968663920
 #EXTINF:-1 group-title="45主機-福建莆田",江苏教育
 http://120.33.232.246:5000/proxy/jstv-666.m3u8
@@ -4449,7 +4449,7 @@ http://120.33.232.246:5000/proxy/anhui-nykjtv.m3u8
 http://120.33.232.246:5000/relay/sichuan-cities-lztv3.m3u8
 #EXTINF:-1 group-title="45主機-福建莆田",宜宾科教文旅
 http://120.33.232.246:5000/relay/sichuan-cities-ybtv2.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",甘肃科教
+#EXTINF:-1 tvg-id="1957" tvg-name="甘肃科教" group-title="45主機-福建莆田",甘肃科教
 http://120.33.232.246:5000/relay/gansu-5.m3u8
 #EXTINF:-1 tvg-id="贵州科教健康" tvg-name="贵州科教健康" group-title="45主機-福建莆田",贵州科教健康
 http://120.33.232.246:5000/proxy/gzstv-science-health.m3u8
@@ -4465,7 +4465,7 @@ http://120.33.232.246:5000/proxy/tianjin-education.m3u8
 http://120.33.232.246:5000/629942228
 #EXTINF:-1 tvg-id="中华特产" tvg-name="中华特产" group-title="45主機-福建莆田",中华特产
 http://120.33.232.246:5000/959986618
-#EXTINF:-1 group-title="45主機-福建莆田",环球旅游
+#EXTINF:-1 tvg-id="1697" tvg-name="环球旅游" group-title="45主機-福建莆田",环球旅游
 http://120.33.232.246:5000/958475356
 #EXTINF:-1 group-title="45主機-福建莆田",成都基地 24小时
 http://120.33.232.246:5000/proxy/ipanda-chengdu.m3u8
@@ -4503,27 +4503,27 @@ http://120.33.232.246:5000/relay/huya-333003.m3u8
 http://120.33.232.246:5000/douyu-4549169
 #EXTINF:-1 group-title="45主機-福建莆田",YTN News
 http://120.33.232.246:5000/proxy/asian-live-ytn.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",NHK World
+#EXTINF:-1 tvg-id="157" tvg-name="NHKWorld" group-title="45主機-福建莆田",NHK World
 http://120.33.232.246:5000/proxy/asian-live-nhk-world.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",财富天下
+#EXTINF:-1 tvg-id="1712" tvg-name="财富天下" group-title="45主機-福建莆田",财富天下
 http://120.33.232.246:5000/956923159
 #EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="45主機-福建莆田",江苏卫视
 http://120.33.232.246:5000/proxy/jstv-670.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",江苏卫视4K
+#EXTINF:-1 tvg-id="29" tvg-name="江苏卫视" group-title="45主機-福建莆田",江苏卫视4K
 http://120.33.232.246:5000/proxy/jstv-676.m3u8
 #EXTINF:-1 tvg-id="江苏城市" tvg-name="江苏城市" group-title="45主機-福建莆田",江苏城市
 http://120.33.232.246:5000/proxy/jstv-669.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",江苏城市频道
+#EXTINF:-1 tvg-id="344" tvg-name="江苏城市" group-title="45主機-福建莆田",江苏城市频道
 http://120.33.232.246:5000/626064714
 #EXTINF:-1 tvg-id="江苏综艺" tvg-name="江苏综艺" group-title="45主機-福建莆田",江苏综艺
 http://120.33.232.246:5000/proxy/jstv-663.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",江苏综艺频道
+#EXTINF:-1 tvg-id="351" tvg-name="江苏综艺" group-title="45主機-福建莆田",江苏综艺频道
 http://120.33.232.246:5000/626065193
 #EXTINF:-1 tvg-id="江苏影视" tvg-name="江苏影视" group-title="45主機-福建莆田",江苏影视
 http://120.33.232.246:5000/proxy/jstv-664.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",江苏影视频道
+#EXTINF:-1 tvg-id="345" tvg-name="江苏影视" group-title="45主機-福建莆田",江苏影视频道
 http://120.33.232.246:5000/626064697
-#EXTINF:-1 group-title="45主機-福建莆田",江苏新闻
+#EXTINF:-1 tvg-id="349" tvg-name="江苏新闻" group-title="45主機-福建莆田",江苏新闻
 http://120.33.232.246:5000/proxy/jstv-668.m3u8
 #EXTINF:-1 group-title="45主機-福建莆田",公共新闻频道
 http://120.33.232.246:5000/626064693
@@ -4531,7 +4531,7 @@ http://120.33.232.246:5000/626064693
 http://120.33.232.246:5000/628008321
 #EXTINF:-1 group-title="45主機-福建莆田",体育休闲频道
 http://120.33.232.246:5000/626064707
-#EXTINF:-1 group-title="45主機-福建莆田",优漫卡通频道
+#EXTINF:-1 tvg-id="348" tvg-name="优漫卡通" group-title="45主機-福建莆田",优漫卡通频道
 http://120.33.232.246:5000/626064703
 #EXTINF:-1 tvg-id="江苏国际" tvg-name="江苏国际" group-title="45主機-福建莆田",江苏国际
 http://120.33.232.246:5000/proxy/jstv-671.m3u8
@@ -4585,7 +4585,7 @@ http://120.33.232.246:5000/639737327
 http://120.33.232.246:5000/639731783
 #EXTINF:-1 tvg-id="Phoenix InfoNews Channel" tvg-name="鳳凰衛視資訊台" group-title="45主機-福建莆田",凤凰资讯
 http://120.33.232.246:5000/fengshows-info.flv
-#EXTINF:-1 group-title="45主機-福建莆田",凤凰中文
+#EXTINF:-1 tvg-id="141" tvg-name="凤凰中文" group-title="45主機-福建莆田",凤凰中文
 http://120.33.232.246:5000/fengshows-chinese.flv
 #EXTINF:-1 group-title="45主機-福建莆田",凤凰香港
 http://120.33.232.246:5000/fengshows-hongkong.flv
@@ -4703,7 +4703,7 @@ http://120.33.232.246:5000/proxy/dalian-7.m3u8
 http://120.33.232.246:5000/proxy/dalian-8.m3u8
 #EXTINF:-1 group-title="45主機-福建莆田",大连文体
 http://120.33.232.246:5000/proxy/dalian-9.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",辽宁生活
+#EXTINF:-1 tvg-id="1428" tvg-name="辽宁生活" group-title="45主機-福建莆田",辽宁生活
 http://120.33.232.246:5000/proxy/liaoning-078ce87dcf5384d51e4655cb962fda18.m3u8
 #EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" group-title="45主機-福建莆田",甘肃卫视
 http://120.33.232.246:5000/relay/gansu-1.m3u8
@@ -4731,7 +4731,7 @@ http://120.33.232.246:5000/proxy/gdtv-46.m3u8
 http://120.33.232.246:5000/proxy/gdtv-53.m3u8
 #EXTINF:-1 group-title="45主機-福建莆田",广东4K超高清
 http://120.33.232.246:5000/proxy/gdtv-16.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",嘉佳卡通
+#EXTINF:-1 tvg-id="1434" tvg-name="嘉佳卡通" group-title="45主機-福建莆田",嘉佳卡通
 http://120.33.232.246:5000/614952364
 #EXTINF:-1 group-title="45主機-福建莆田",岭南戏曲
 http://120.33.232.246:5000/proxy/gdtv-15.m3u8
@@ -4875,7 +4875,7 @@ http://120.33.232.246:5000/relay/hebtv-10524916.m3u8
 http://120.33.232.246:5000/relay/hebtv-10516507.m3u8
 #EXTINF:-1 tvg-id="河北都市" tvg-name="河北都市" group-title="45主機-福建莆田",河北都市
 http://120.33.232.246:5000/relay/hebtv-10516509.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",河北三农
+#EXTINF:-1 tvg-id="2043" tvg-name="河北三农" group-title="45主機-福建莆田",河北三农
 http://120.33.232.246:5000/relay/hebtv-10516508.m3u8
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="45主機-福建莆田",黑龙江卫视
 http://120.33.232.246:5000/proxy/heilongjiang-hljws_own.m3u8
@@ -4895,7 +4895,7 @@ http://120.33.232.246:5000/hnntv-5
 http://120.33.232.246:5000/hnntv-1
 #EXTINF:-1 group-title="45主機-福建莆田",海南广播电视总台自贸频道
 http://120.33.232.246:5000/962045226
-#EXTINF:-1 group-title="45主機-福建莆田",海南新闻
+#EXTINF:-1 tvg-id="1129" tvg-name="海南新闻" group-title="45主機-福建莆田",海南新闻
 http://120.33.232.246:5000/hnntv-3
 #EXTINF:-1 group-title="45主機-福建莆田",海南广播电视总台新闻频道
 http://120.33.232.246:5000/962067517
@@ -4903,7 +4903,7 @@ http://120.33.232.246:5000/962067517
 http://120.33.232.246:5000/hnntv-4
 #EXTINF:-1 group-title="45主機-福建莆田",海南广播电视总台社会与法频道
 http://120.33.232.246:5000/962045223
-#EXTINF:-1 group-title="45主機-福建莆田",海南文旅
+#EXTINF:-1 tvg-id="1991" tvg-name="海南文旅" group-title="45主機-福建莆田",海南文旅
 http://120.33.232.246:5000/hnntv-6
 #EXTINF:-1 group-title="45主機-福建莆田",海南广播电视总台文旅频道
 http://120.33.232.246:5000/962067526
@@ -4925,15 +4925,15 @@ http://120.33.232.246:5000/hntv-151
 http://120.33.232.246:5000/hntv-152
 #EXTINF:-1 tvg-id="河南电视剧" tvg-name="河南电视剧" group-title="45主機-福建莆田",河南电视剧
 http://120.33.232.246:5000/hntv-148
-#EXTINF:-1 group-title="45主機-福建莆田",梨园频道
+#EXTINF:-1 tvg-id="1645" tvg-name="梨园" group-title="45主機-福建莆田",梨园频道
 http://120.33.232.246:5000/hntv-154
-#EXTINF:-1 group-title="45主機-福建莆田",梨园频道
+#EXTINF:-1 tvg-id="1645" tvg-name="梨园" group-title="45主機-福建莆田",梨园频道
 http://120.33.232.246:5000/961930369
 #EXTINF:-1 tvg-id="文物宝库" tvg-name="文物宝库" group-title="45主機-福建莆田",文物宝库
 http://120.33.232.246:5000/hntv-155
 #EXTINF:-1 tvg-id="武术世界" tvg-name="武术世界" group-title="45主機-福建莆田",武术世界
 http://120.33.232.246:5000/958475359
-#EXTINF:-1 group-title="45主機-福建莆田",国学频道
+#EXTINF:-1 tvg-id="1679" tvg-name="国学" group-title="45主機-福建莆田",国学频道
 http://120.33.232.246:5000/hntv-194
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="45主機-福建莆田",浙江卫视
 http://120.33.232.246:5000/relay/cztv-101.m3u8
@@ -5049,13 +5049,13 @@ http://120.33.232.246:5000/proxy/nmtv-alxa.m3u8
 http://120.33.232.246:5000/relay/shanxi-satellite.m3u8
 #EXTINF:-1 group-title="45主機-福建莆田",黄河电视台
 http://120.33.232.246:5000/relay/shanxi-huanghe.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",山西经济与科技
+#EXTINF:-1 tvg-id="2046" tvg-name="山西经济与科技" group-title="45主機-福建莆田",山西经济与科技
 http://120.33.232.246:5000/relay/shanxi-economy-tech.m3u8
 #EXTINF:-1 tvg-id="山西影视" tvg-name="山西影视" group-title="45主機-福建莆田",山西影视
 http://120.33.232.246:5000/relay/shanxi-film.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",山西社会与法治
+#EXTINF:-1 tvg-id="2048" tvg-name="山西社会与法治" group-title="45主機-福建莆田",山西社会与法治
 http://120.33.232.246:5000/relay/shanxi-society-law.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",山西文体生活
+#EXTINF:-1 tvg-id="2049" tvg-name="山西文体生活" group-title="45主機-福建莆田",山西文体生活
 http://120.33.232.246:5000/relay/shanxi-culture-sports-life.m3u8
 #EXTINF:-1 group-title="45主機-福建莆田",太原-1
 http://120.33.232.246:5000/relay/shanxi-taiyuan-1.m3u8
@@ -5087,13 +5087,13 @@ http://120.33.232.246:5000/956909289
 http://120.33.232.246:5000/relay/shaanxi-urban-youth.m3u8
 #EXTINF:-1 group-title="45主機-福建莆田",陕西都市青春频道
 http://120.33.232.246:5000/956909358
-#EXTINF:-1 group-title="45主機-福建莆田",陕西银龄频道
+#EXTINF:-1 tvg-id="1962" tvg-name="陕西银龄" group-title="45主機-福建莆田",陕西银龄频道
 http://120.33.232.246:5000/relay/shaanxi-silver-age.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",陕西银龄频道
+#EXTINF:-1 tvg-id="1962" tvg-name="陕西银龄" group-title="45主機-福建莆田",陕西银龄频道
 http://120.33.232.246:5000/956909362
-#EXTINF:-1 group-title="45主機-福建莆田",陕西秦腔频道
+#EXTINF:-1 tvg-id="1963" tvg-name="陕西秦腔" group-title="45主機-福建莆田",陕西秦腔频道
 http://120.33.232.246:5000/relay/shaanxi-qinqiang.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",陕西秦腔频道
+#EXTINF:-1 tvg-id="1963" tvg-name="陕西秦腔" group-title="45主機-福建莆田",陕西秦腔频道
 http://120.33.232.246:5000/956909303
 #EXTINF:-1 group-title="45主機-福建莆田",陕西体育休闲频道
 http://120.33.232.246:5000/956909356
@@ -5137,7 +5137,7 @@ http://120.33.232.246:5000/relay/xizang-tibetan.m3u8
 http://120.33.232.246:5000/relay/xizang-film-culture.m3u8
 #EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" group-title="45主機-福建莆田",云南卫视
 http://120.33.232.246:5000/proxy/yunnan-satellite.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",云南都市
+#EXTINF:-1 tvg-id="933" tvg-name="云南都市" group-title="45主機-福建莆田",云南都市
 http://120.33.232.246:5000/proxy/yunnan-urban.m3u8
 #EXTINF:-1 tvg-id="云南康旅" tvg-name="云南康旅" group-title="45主機-福建莆田",云南康旅
 http://120.33.232.246:5000/proxy/yunnan-travel.m3u8
@@ -5177,7 +5177,7 @@ http://120.33.232.246:5000/proxy/mgtv-221.m3u8
 http://120.33.232.246:5000/proxy/mgtv-346.m3u8
 #EXTINF:-1 tvg-id="湖南电视剧" tvg-name="湖南电视剧" group-title="45主機-福建莆田",湖南电视剧
 http://120.33.232.246:5000/proxy/mgtv-484.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",金鹰纪实
+#EXTINF:-1 tvg-id="1324" tvg-name="金鹰纪实" group-title="45主機-福建莆田",金鹰纪实
 http://120.33.232.246:5000/proxy/mgtv-316.m3u8
 #EXTINF:-1 tvg-id="湖南爱晚" tvg-name="湖南爱晚" group-title="45主機-福建莆田",湖南爱晚
 http://120.33.232.246:5000/proxy/mgtv-261.m3u8
@@ -5255,7 +5255,7 @@ https://live.lytv.com.cn/live/LYTV2.m3u8
 https://live.lytv.com.cn/live/LYTV1.m3u8
 #EXTINF:-1 group-title="45主機-河南洛阳",洛阳文旅
 https://live.lytv.com.cn/live/LYTV3.m3u8
-#EXTINF:-1 group-title="45主機-江苏徐州",CGTN Documentary
+#EXTINF:-1 tvg-id="296" tvg-name="CGTNDocumentary" group-title="45主機-江苏徐州",CGTN Documentary
 https://english-livebkali.cgtn.com/live/doccgtn.m3u8
 #EXTINF:-1 group-title="45主機-江苏徐州",石狮新闻综合
 https://live-new.chinashishi.net/SSTV/sd/live.m3u8
@@ -5337,11 +5337,11 @@ https://hls.nxhhy.cn/live/nxws1M.m3u8
 https://hls.nxhhy.cn/live/nxgg1M.m3u8
 #EXTINF:-1 group-title="45主機-四川成都",宁夏文旅
 https://hls.nxhhy.cn/live/nxwl1M.m3u8
-#EXTINF:-1 group-title="45主機-台湾台中",大立电视台
+#EXTINF:-1 tvg-id="1555" tvg-name="大立电视台" group-title="45主機-台湾台中",大立电视台
 http://www.dalitv.com.tw:4568/live/dali/index.m3u8
-#EXTINF:-1 group-title="45主機-台湾台北",公視
+#EXTINF:-1 tvg-id="1454" tvg-name="公视" group-title="45主機-台湾台北",公視
 http://211.72.174.95:8116/0.ts
-#EXTINF:-1 group-title="45主機-台湾台北",民視
+#EXTINF:-1 tvg-id="1769" tvg-name="民视" group-title="45主機-台湾台北",民視
 http://211.72.174.95:8115/0.ts
-#EXTINF:-1 group-title="45主機-台湾台北",台視
+#EXTINF:-1 tvg-id="1449" tvg-name="台视" group-title="45主機-台湾台北",台視
 http://211.72.174.95:8112/0.ts

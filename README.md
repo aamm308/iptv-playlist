@@ -16,9 +16,11 @@
 
 ## EPG 節目表
 
-每份清單表頭帶 `x-tvg-url`，串 10 個 XMLTV 節目表：大陸台
+每份清單表頭帶 `x-tvg-url`，串 11 個 XMLTV 節目表：大陸台
 `epg.112114.xyz/pp.xml`，港澳台新馬／國際 `epg1.168.us.kg` 的
-Now／myTV SUPER／Singtel／愛爾達／HOY／港台／年代／天映／LSTime。
+Now／myTV SUPER／Singtel／愛爾達／HOY／港台／年代／天映／LSTime，
+再加 CCSH/IPTV 的 `e.xml` 補大陸專門台／台灣台（單日表、更新滯後
+約一天，補充台上午可能空白）。合併清單 EPG 覆蓋約五成。
 `update.py` 按台名嚴格匹配給條目賦 `tvg-id`／`tvg-name`（對照表 `epg.json`），
 匹配不到的不猜、不賦。大陸地方台多數沒有節目表源，覆蓋以央視／衛視／
 港澳台為主。播放器是否支援多 url 表頭以真機實測為準。
