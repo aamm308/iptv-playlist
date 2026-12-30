@@ -25,7 +25,7 @@ Now／myTV SUPER／Singtel／愛爾達／HOY／港台／年代／天映／LSTime
 （`epg.aptv.app/pp.xml.gz` 的直連，.gz 在 APTV 支援、映匣未真機驗），
 最後加 ionull/epg 的 `parts/cn.xml.gz` 多日表補浙江新聞／錢江都市／
 之江紀錄／深圳移動電視／廣州綜合等地方台（GitHub raw 自動更新）。
-合併清單 EPG 覆蓋約五成。
+合併清單 EPG 覆蓋約五成四（2026-12-30 別名補覆蓋後約 54%）。
 `update.py` 按台名嚴格匹配給條目賦 `tvg-id`／`tvg-name`（對照表 `epg.json`），
 匹配不到的不猜、不賦。大陸地方台多數沒有節目表源，覆蓋以央視／衛視／
 港澳台為主。多 url 表頭已真機確認節目表可出。
