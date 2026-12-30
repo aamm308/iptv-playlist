@@ -24,8 +24,11 @@ UA = {"User-Agent": "AptvPlayer/1.0"}
 # （單日表、更新滯後約一天，補充台上午可能空白；用未壓縮版，
 # .gz 播放器支援未驗），再加 APTV pp（epg.zsdc.eu.org/t.xml.gz，
 # epg.aptv.app/pp.xml.gz 的直連，多日表補 CETV/安多/成都等台；
-# aptv.app 域名預設 UA 被 Cloudflare 403，故用直連排最後，
-# .gz 在 APTV 本家支援、映匣未真機驗）。表頭 x-tvg-url 逗號串多檔，
+# aptv.app 域名預設 UA 被 Cloudflare 403，故用直連，
+# .gz 在 APTV 本家支援、映匣未真機驗），最後加 ionull/epg cn.xml.gz
+# 多日表補浙江新聞/錢江都市/之江紀錄/深圳移動電視/廣州綜合等地方台
+# （122 台、GitHub raw 自動更新、無未壓縮版；福建 8 台是 2026-03 舊表，
+# 排最後讓現行源優先，不受影響）。表頭 x-tvg-url 逗號串多檔，
 # 2026-12-30 用戶真機確認節目表出來，多 url 表頭定案。
 EPG_URLS = [
     "https://epg.112114.xyz/pp.xml",
@@ -40,6 +43,7 @@ EPG_URLS = [
     "https://epg1.168.us.kg/lstime_epg.xml",
     "https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/e.xml",
     "https://epg.zsdc.eu.org/t.xml.gz",
+    "https://raw.githubusercontent.com/ionull/epg/refs/heads/main/parts/cn.xml.gz",
 ]
 # 台名（正規化後）-> [tvg-id, tvg-name]；來源：112114 頻道表 +
 # 2026-12-25 嚴格匹配審核過的港澳台對照（跨檔 id 衝突 12 個已排除不賦）+
@@ -47,7 +51,10 @@ EPG_URLS = [
 # 223/31/32/321 舊映射已移除防串台，現行清單 0 條在用）+
 # 2026-12-30 APTV pp 獨有台名（CETV1/2、安多衛視、四川鄉村、中國天氣、
 # 北京紀實科教、CGTN英語/紀錄、峨眉電影、成都 CDTV1-6，逐項審核；
-# 熱播劇場/精選等通用名歧義未賦，SCTV 編號對應說法不一未賦）。
+# 熱播劇場/精選等通用名歧義未賦，SCTV 編號對應說法不一未賦）+
+# 2026-12-30 ionull cn 補映射（漳州新聞綜合->漳州新聞、浙江新聞、
+# 廣州綜合、廣東體育台->廣東體育、東方衛視4K->東方衛視，逐項審核；
+# 與現行 12 檔重疊 81 個 id 全是同台，無串台風險）。
 EPG_MAP = {}
 _epg_path = ROOT / "epg.json"
 if _epg_path.exists():
