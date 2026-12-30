@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://epg.112114.xyz/pp.xml,https://epg1.168.us.kg/nowplayer.now.com.xml,https://epg1.168.us.kg/mytvsuper.com.xml,https://epg1.168.us.kg/singtel.com.xml,https://epg1.168.us.kg/eltaott.xml,https://epg1.168.us.kg/hoy.tv.xml,https://epg1.168.us.kg/rthk.hk.xml,https://epg1.168.us.kg/era_news_epg.xml,https://epg1.168.us.kg/celestial_epg.xml,https://epg1.168.us.kg/lstime_epg.xml,https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/e.xml"
+#EXTM3U x-tvg-url="https://epg.112114.xyz/pp.xml,https://epg1.168.us.kg/nowplayer.now.com.xml,https://epg1.168.us.kg/mytvsuper.com.xml,https://epg1.168.us.kg/singtel.com.xml,https://epg1.168.us.kg/eltaott.xml,https://epg1.168.us.kg/hoy.tv.xml,https://epg1.168.us.kg/rthk.hk.xml,https://epg1.168.us.kg/era_news_epg.xml,https://epg1.168.us.kg/celestial_epg.xml,https://epg1.168.us.kg/lstime_epg.xml,https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/e.xml,https://epg.zsdc.eu.org/t.xml.gz"
 #EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機8880-央卫频道",CCTV1综合
 http://45.192.97.170:8880/play/350207.m3u8
 #EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" group-title="45主機8880-央卫频道",CCTV2财经
@@ -461,11 +461,11 @@ http://45.192.97.170:8880/play/1631.m3u8
 http://45.192.97.170:8880/play/1632.m3u8
 #EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" group-title="45主機8880-四川酒店",深圳卫视
 http://45.192.97.170:8880/play/1633.m3u8
-#EXTINF:-1 group-title="45主機8880-四川酒店",峨眉电影
+#EXTINF:-1 tvg-id="峨眉电影" tvg-name="峨眉电影" group-title="45主機8880-四川酒店",峨眉电影
 http://45.192.97.170:8880/play/1634.m3u8
 #EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" group-title="45主機8880-四川酒店",贵州卫视
 http://45.192.97.170:8880/play/1635.m3u8
-#EXTINF:-1 group-title="45主機8880-四川酒店",四川乡村
+#EXTINF:-1 tvg-id="四川乡村" tvg-name="四川乡村" group-title="45主機8880-四川酒店",四川乡村
 http://45.192.97.170:8880/play/1636.m3u8
 #EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" group-title="45主機8880-四川酒店",河南卫视
 http://45.192.97.170:8880/play/1637.m3u8
@@ -853,9 +853,9 @@ http://45.192.97.170:8880/play/1846.m3u8
 http://45.192.97.170:8880/play/1847.m3u8
 #EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" group-title="45主機8880-央视卫视",CCTV17
 http://45.192.97.170:8880/play/1848.m3u8
-#EXTINF:-1 group-title="45主機8880-央视卫视",CGTN英语
+#EXTINF:-1 tvg-id="CGTN英语" tvg-name="CGTN英语" group-title="45主機8880-央视卫视",CGTN英语
 http://45.192.97.170:8880/play/1849.m3u8
-#EXTINF:-1 group-title="45主機8880-央视卫视",CGTN记录
+#EXTINF:-1 tvg-id="CGTN纪录" tvg-name="CGTN纪录" group-title="45主機8880-央视卫视",CGTN记录
 http://45.192.97.170:8880/play/1850.m3u8
 #EXTINF:-1 tvg-id="CGTN俄语" tvg-name="CGTN俄语" group-title="45主機8880-央视卫视",CGTN俄语
 http://45.192.97.170:8880/play/1851.m3u8
@@ -1411,7 +1411,7 @@ http://45.192.97.170:8880/play/3697.m3u8
 http://45.192.97.170:8880/play/3698.m3u8
 #EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" group-title="45主機8880-上海移动",CCTV-16 奥林匹克 4K
 http://45.192.97.170:8880/play/3699.m3u8
-#EXTINF:-1 group-title="45主機8880-上海移动",CGTN英语
+#EXTINF:-1 tvg-id="CGTN英语" tvg-name="CGTN英语" group-title="45主機8880-上海移动",CGTN英语
 http://45.192.97.170:8880/play/3700.m3u8
 #EXTINF:-1 tvg-id="30" tvg-name="北京卫视" group-title="45主機8880-上海移动",北京卫视4K
 http://45.192.97.170:8880/play/3701.m3u8
@@ -1485,9 +1485,9 @@ http://45.192.97.170:8880/play/3734.m3u8
 http://45.192.97.170:8880/play/3735.m3u8
 #EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" group-title="45主機8880-上海移动",延边卫视
 http://45.192.97.170:8880/play/3736.m3u8
-#EXTINF:-1 group-title="45主機8880-上海移动",CETV-1
+#EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" group-title="45主機8880-上海移动",CETV-1
 http://45.192.97.170:8880/play/3737.m3u8
-#EXTINF:-1 group-title="45主機8880-上海移动",CETV-2
+#EXTINF:-1 tvg-id="CETV2" tvg-name="CETV2" group-title="45主機8880-上海移动",CETV-2
 http://45.192.97.170:8880/play/3738.m3u8
 #EXTINF:-1 group-title="45主機8880-上海移动",CETV-4
 http://45.192.97.170:8880/play/3739.m3u8
@@ -1525,7 +1525,7 @@ http://45.192.97.170:8880/play/3754.m3u8
 http://45.192.97.170:8880/play/3755.m3u8
 #EXTINF:-1 tvg-id="1712" tvg-name="财富天下" group-title="45主機8880-上海移动",财富天下
 http://45.192.97.170:8880/play/3756.m3u8
-#EXTINF:-1 group-title="45主機8880-上海移动",中国天气
+#EXTINF:-1 tvg-id="中国天气" tvg-name="中国天气" group-title="45主機8880-上海移动",中国天气
 http://45.192.97.170:8880/play/3757.m3u8
 #EXTINF:-1 group-title="45主機8880-上海移动",上海新闻
 http://45.192.97.170:8880/play/3758.m3u8
@@ -1599,7 +1599,7 @@ http://45.192.97.170:8880/play/3791.m3u8
 http://45.192.97.170:8880/play/3792.m3u8
 #EXTINF:-1 tvg-id="CGTN纪录" tvg-name="CGTN纪录" group-title="45主機8880-湖南移动",CGTN纪录
 http://45.192.97.170:8880/play/3793.m3u8
-#EXTINF:-1 group-title="45主機8880-湖南移动",CETV-1
+#EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" group-title="45主機8880-湖南移动",CETV-1
 http://45.192.97.170:8880/play/3794.m3u8
 #EXTINF:-1 group-title="45主機8880-湖南移动",CCTV16 4k(试看)
 http://45.192.97.170:8880/play/3795.m3u8
@@ -1691,7 +1691,7 @@ http://45.192.97.170:8880/play/3837.m3u8
 http://45.192.97.170:8880/play/3838.m3u8
 #EXTINF:-1 tvg-id="1434" tvg-name="嘉佳卡通" group-title="45主機8880-湖南移动",嘉佳卡通
 http://45.192.97.170:8880/play/3839.m3u8
-#EXTINF:-1 group-title="45主機8880-湖南移动",CETV-2
+#EXTINF:-1 tvg-id="CETV2" tvg-name="CETV2" group-title="45主機8880-湖南移动",CETV-2
 http://45.192.97.170:8880/play/3840.m3u8
 #EXTINF:-1 group-title="45主機8880-湖南移动",CETV-4
 http://45.192.97.170:8880/play/3841.m3u8
@@ -1779,7 +1779,7 @@ http://45.192.97.170:8880/play/3882.m3u8
 http://45.192.97.170:8880/play/3883.m3u8
 #EXTINF:-1 group-title="45主機8880-湖南移动",茶频道
 http://45.192.97.170:8880/play/3884.m3u8
-#EXTINF:-1 group-title="45主機8880-湖南移动",中国天气
+#EXTINF:-1 tvg-id="中国天气" tvg-name="中国天气" group-title="45主機8880-湖南移动",中国天气
 http://45.192.97.170:8880/play/3885.m3u8
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="45主機8880-湖南移动",湖南卫视
 http://45.192.97.170:8880/play/3886.m3u8
@@ -2091,7 +2091,7 @@ http://45.192.97.170:8880/play/4045.m3u8
 http://45.192.97.170:8880/play/4046.m3u8
 #EXTINF:-1 tvg-id="北京财经" tvg-name="北京财经" group-title="45主機8880-北京移动",北京财经
 http://45.192.97.170:8880/play/4047.m3u8
-#EXTINF:-1 group-title="45主機8880-北京移动",北京纪实科教
+#EXTINF:-1 tvg-id="北京纪实科教" tvg-name="北京纪实科教" group-title="45主機8880-北京移动",北京纪实科教
 http://45.192.97.170:8880/play/4048.m3u8
 #EXTINF:-1 group-title="45主機8880-北京移动",北京IPTV 淘电影
 http://45.192.97.170:8880/play/4049.m3u8
@@ -2531,11 +2531,11 @@ http://45.192.97.170:8880/play/4468.m3u8
 http://45.192.97.170:8880/play/4469.m3u8
 #EXTINF:-1 tvg-id="20" tvg-name="CGTN" group-title="45主機8880-广东移动",CGTN
 http://45.192.97.170:8880/play/4470.m3u8
-#EXTINF:-1 group-title="45主機8880-广东移动",CETV1
+#EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" group-title="45主機8880-广东移动",CETV1
 http://45.192.97.170:8880/play/4471.m3u8
-#EXTINF:-1 group-title="45主機8880-广东移动",CETV1
+#EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" group-title="45主機8880-广东移动",CETV1
 http://45.192.97.170:8880/play/4472.m3u8
-#EXTINF:-1 group-title="45主機8880-广东移动",CETV2
+#EXTINF:-1 tvg-id="CETV2" tvg-name="CETV2" group-title="45主機8880-广东移动",CETV2
 http://45.192.97.170:8880/play/4473.m3u8
 #EXTINF:-1 group-title="45主機8880-广东移动",CETV3
 http://45.192.97.170:8880/play/4474.m3u8
@@ -2551,11 +2551,11 @@ http://45.192.97.170:8880/play/4478.m3u8
 http://45.192.97.170:8880/play/4479.m3u8
 #EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" group-title="45主機8880-广东移动",北京卫视
 http://45.192.97.170:8880/play/4480.m3u8
-#EXTINF:-1 group-title="45主機8880-广东移动",北京纪实科教
+#EXTINF:-1 tvg-id="北京纪实科教" tvg-name="北京纪实科教" group-title="45主機8880-广东移动",北京纪实科教
 http://45.192.97.170:8880/play/4481.m3u8
-#EXTINF:-1 group-title="45主機8880-广东移动",北京纪实科教
+#EXTINF:-1 tvg-id="北京纪实科教" tvg-name="北京纪实科教" group-title="45主機8880-广东移动",北京纪实科教
 http://45.192.97.170:8880/play/4482.m3u8
-#EXTINF:-1 group-title="45主機8880-广东移动",北京纪实科教
+#EXTINF:-1 tvg-id="北京纪实科教" tvg-name="北京纪实科教" group-title="45主機8880-广东移动",北京纪实科教
 http://45.192.97.170:8880/play/4483.m3u8
 #EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" group-title="45主機8880-广东移动",四川卫视
 http://45.192.97.170:8880/play/4484.m3u8
@@ -2761,7 +2761,7 @@ http://45.192.97.170:8880/play/4583.m3u8
 http://45.192.97.170:8880/play/4584.m3u8
 #EXTINF:-1 tvg-id="20" tvg-name="CGTN" group-title="45主機8880-河南移动",CGTN
 http://45.192.97.170:8880/play/4585.m3u8
-#EXTINF:-1 group-title="45主機8880-河南移动",CGTN记录
+#EXTINF:-1 tvg-id="CGTN纪录" tvg-name="CGTN纪录" group-title="45主機8880-河南移动",CGTN记录
 http://45.192.97.170:8880/play/4586.m3u8
 #EXTINF:-1 tvg-id="CGTN俄语" tvg-name="CGTN俄语" group-title="45主機8880-河南移动",CGTN俄语
 http://45.192.97.170:8880/play/4587.m3u8
@@ -2843,7 +2843,7 @@ http://45.192.97.170:8880/play/4624.m3u8
 http://45.192.97.170:8880/play/4625.m3u8
 #EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" group-title="45主機8880-河南移动",陕西卫视
 http://45.192.97.170:8880/play/4626.m3u8
-#EXTINF:-1 group-title="45主機8880-河南移动",安多卫视
+#EXTINF:-1 tvg-id="安多卫视" tvg-name="安多卫视" group-title="45主機8880-河南移动",安多卫视
 http://45.192.97.170:8880/play/4627.m3u8
 #EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" group-title="45主機8880-河南移动",贵州卫视
 http://45.192.97.170:8880/play/4628.m3u8
@@ -3129,7 +3129,7 @@ http://45.192.97.170:8880/play/4769.m3u8
 http://45.192.97.170:8880/play/4770.m3u8
 #EXTINF:-1 tvg-id="1640" tvg-name="求索动物" group-title="45主機8880-河南移动",求索动物
 http://45.192.97.170:8880/play/4771.m3u8
-#EXTINF:-1 group-title="45主機8880-河南移动",北京纪实科教
+#EXTINF:-1 tvg-id="北京纪实科教" tvg-name="北京纪实科教" group-title="45主機8880-河南移动",北京纪实科教
 http://45.192.97.170:8880/play/4772.m3u8
 #EXTINF:-1 group-title="45主機8880-河南移动",百姓调解
 http://45.192.97.170:8880/play/4773.m3u8
@@ -3301,7 +3301,7 @@ http://45.192.97.170:8880/play/4855.m3u8
 http://45.192.97.170:8880/play/4856.m3u8
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="45主機8880-四川移动",浙江卫视
 http://45.192.97.170:8880/play/4857.m3u8
-#EXTINF:-1 group-title="45主機8880-四川移动",CETV-1
+#EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" group-title="45主機8880-四川移动",CETV-1
 http://45.192.97.170:8880/play/4858.m3u8
 #EXTINF:-1 group-title="45主機8880-四川移动",CETV-4
 http://45.192.97.170:8880/play/4859.m3u8
@@ -3371,7 +3371,7 @@ http://45.192.97.170:8880/play/4890.m3u8
 http://45.192.97.170:8880/play/4891.m3u8
 #EXTINF:-1 group-title="45主機8880-四川移动",证劵服务
 http://45.192.97.170:8880/play/4892.m3u8
-#EXTINF:-1 group-title="45主機8880-四川移动",中国天气
+#EXTINF:-1 tvg-id="中国天气" tvg-name="中国天气" group-title="45主機8880-四川移动",中国天气
 http://45.192.97.170:8880/play/4893.m3u8
 #EXTINF:-1 group-title="45主機8880-四川移动",中央新影-发现之旅
 http://45.192.97.170:8880/play/4894.m3u8
@@ -3399,19 +3399,19 @@ http://45.192.97.170:8880/play/4904.m3u8
 http://45.192.97.170:8880/play/4905.m3u8
 #EXTINF:-1 group-title="45主機8880-四川移动",四川科教
 http://45.192.97.170:8880/play/4906.m3u8
-#EXTINF:-1 group-title="45主機8880-四川移动",四川乡村
+#EXTINF:-1 tvg-id="四川乡村" tvg-name="四川乡村" group-title="45主機8880-四川移动",四川乡村
 http://45.192.97.170:8880/play/4907.m3u8
 #EXTINF:-1 group-title="45主機8880-四川移动",四川峨嵋电影
 http://45.192.97.170:8880/play/4908.m3u8
-#EXTINF:-1 group-title="45主機8880-四川移动",成都新闻综合
+#EXTINF:-1 tvg-id="CDTV1" tvg-name="CDTV1" group-title="45主機8880-四川移动",成都新闻综合
 http://45.192.97.170:8880/play/4909.m3u8
-#EXTINF:-1 group-title="45主機8880-四川移动",成都经济资讯
+#EXTINF:-1 tvg-id="CDTV2" tvg-name="CDTV2" group-title="45主機8880-四川移动",成都经济资讯
 http://45.192.97.170:8880/play/4910.m3u8
-#EXTINF:-1 group-title="45主機8880-四川移动",成都都市生活
+#EXTINF:-1 tvg-id="CDTV3" tvg-name="CDTV3" group-title="45主機8880-四川移动",成都都市生活
 http://45.192.97.170:8880/play/4911.m3u8
-#EXTINF:-1 group-title="45主機8880-四川移动",成都影视文艺
+#EXTINF:-1 tvg-id="CDTV4" tvg-name="CDTV4" group-title="45主機8880-四川移动",成都影视文艺
 http://45.192.97.170:8880/play/4912.m3u8
-#EXTINF:-1 group-title="45主機8880-四川移动",成都公共频道
+#EXTINF:-1 tvg-id="CDTV5" tvg-name="CDTV5" group-title="45主機8880-四川移动",成都公共频道
 http://45.192.97.170:8880/play/4913.m3u8
 #EXTINF:-1 group-title="45主機8880-四川移动",成都高新区
 http://45.192.97.170:8880/play/4914.m3u8
@@ -3733,7 +3733,7 @@ http://45.192.97.170:8880/play/5071.m3u8
 http://45.192.97.170:8880/play/5072.m3u8
 #EXTINF:-1 tvg-id="CGTN西语" tvg-name="CGTN西语" group-title="45主機8880-四川移动",CGTN-西语
 http://45.192.97.170:8880/play/5073.m3u8
-#EXTINF:-1 group-title="45主機8880-四川移动",CGTN-英语
+#EXTINF:-1 tvg-id="CGTN英语" tvg-name="CGTN英语" group-title="45主機8880-四川移动",CGTN-英语
 http://45.192.97.170:8880/play/5074.m3u8
 #EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機8880-辽宁移动",CCTV1
 http://45.192.97.170:8880/play/5075.m3u8
@@ -3839,7 +3839,7 @@ http://45.192.97.170:8880/play/5124.m3u8
 http://45.192.97.170:8880/play/5125.m3u8
 #EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" group-title="45主機8880-辽宁移动",重庆卫视
 http://45.192.97.170:8880/play/5126.m3u8
-#EXTINF:-1 group-title="45主機8880-辽宁移动",北京纪实科教
+#EXTINF:-1 tvg-id="北京纪实科教" tvg-name="北京纪实科教" group-title="45主機8880-辽宁移动",北京纪实科教
 http://45.192.97.170:8880/play/5127.m3u8
 #EXTINF:-1 group-title="45主機8880-辽宁移动",家庭理财
 http://45.192.97.170:8880/play/5128.m3u8
@@ -3897,7 +3897,7 @@ http://45.192.97.170:8880/play/5153.m3u8
 http://45.192.97.170:8880/play/5154.m3u8
 #EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" group-title="45主機8880-辽宁移动",CCTV17
 http://45.192.97.170:8880/play/5155.m3u8
-#EXTINF:-1 group-title="45主機8880-辽宁移动",安多卫视
+#EXTINF:-1 tvg-id="安多卫视" tvg-name="安多卫视" group-title="45主機8880-辽宁移动",安多卫视
 http://45.192.97.170:8880/play/5156.m3u8
 #EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="45主機8880-辽宁移动",安徽卫视
 http://45.192.97.170:8880/play/5157.m3u8
@@ -4385,7 +4385,7 @@ http://45.192.97.170:8880/play/5680.m3u8
 http://45.192.97.170:8880/play/5681.m3u8
 #EXTINF:-1 group-title="45主機8880-山东移动",湖南茶
 http://45.192.97.170:8880/play/5682.m3u8
-#EXTINF:-1 group-title="45主機8880-山东移动",北京纪实科教
+#EXTINF:-1 tvg-id="北京纪实科教" tvg-name="北京纪实科教" group-title="45主機8880-山东移动",北京纪实科教
 http://45.192.97.170:8880/play/5683.m3u8
 #EXTINF:-1 group-title="45主機8880-山东移动",北京卡酷少儿
 http://45.192.97.170:8880/play/5684.m3u8
@@ -4457,7 +4457,7 @@ http://45.192.97.170:8880/play/5716.m3u8
 http://45.192.97.170:8880/play/5717.m3u8
 #EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" group-title="45主機8880-山东移动",CCTV17
 http://45.192.97.170:8880/play/5718.m3u8
-#EXTINF:-1 group-title="45主機8880-山东移动",CETV 1
+#EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" group-title="45主機8880-山东移动",CETV 1
 http://45.192.97.170:8880/play/5719.m3u8
 #EXTINF:-1 tvg-id="1293" tvg-name="中国交通频道" group-title="45主機8880-山东移动",中国交通
 http://45.192.97.170:8880/play/5720.m3u8
@@ -4939,7 +4939,7 @@ http://45.192.97.170:8880/play/6161.m3u8
 http://45.192.97.170:8880/play/6162.m3u8
 #EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" group-title="45主機8880-北京移动",CCTV17
 http://45.192.97.170:8880/play/6163.m3u8
-#EXTINF:-1 group-title="45主機8880-北京移动",CETV1
+#EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" group-title="45主機8880-北京移动",CETV1
 http://45.192.97.170:8880/play/6164.m3u8
 #EXTINF:-1 tvg-id="1649" tvg-name="世界地理" group-title="45主機8880-北京移动",CCTV世界地理
 http://45.192.97.170:8880/play/6165.m3u8
@@ -4993,7 +4993,7 @@ http://45.192.97.170:8880/play/5986.m3u8
 http://45.192.97.170:8880/play/6187.m3u8
 #EXTINF:-1 group-title="45主機8880-北京移动",中学生
 http://45.192.97.170:8880/play/6188.m3u8
-#EXTINF:-1 group-title="45主機8880-北京移动",CGTN英语
+#EXTINF:-1 tvg-id="CGTN英语" tvg-name="CGTN英语" group-title="45主機8880-北京移动",CGTN英语
 http://45.192.97.170:8880/play/6189.m3u8
 #EXTINF:-1 tvg-id="CGTN阿语" tvg-name="CGTN阿语" group-title="45主機8880-北京移动",CGTN阿语
 http://45.192.97.170:8880/play/6190.m3u8
@@ -5003,7 +5003,7 @@ http://45.192.97.170:8880/play/6191.m3u8
 http://45.192.97.170:8880/play/6192.m3u8
 #EXTINF:-1 tvg-id="CGTN西语" tvg-name="CGTN西语" group-title="45主機8880-北京移动",CGTN西语
 http://45.192.97.170:8880/play/6193.m3u8
-#EXTINF:-1 group-title="45主機8880-北京移动",CGTN记录
+#EXTINF:-1 tvg-id="CGTN纪录" tvg-name="CGTN纪录" group-title="45主機8880-北京移动",CGTN记录
 http://45.192.97.170:8880/play/6194.m3u8
 #EXTINF:-1 tvg-id="30" tvg-name="北京卫视" group-title="45主機8880-北京移动",北京卫视4K
 http://45.192.97.170:8880/play/6195.m3u8
@@ -5089,7 +5089,7 @@ http://45.192.97.170:8880/play/6234.m3u8
 http://45.192.97.170:8880/play/6235.m3u8
 #EXTINF:-1 group-title="45主機8880-北京移动",农林卫视
 http://45.192.97.170:8880/play/6236.m3u8
-#EXTINF:-1 group-title="45主機8880-北京移动",安多卫视
+#EXTINF:-1 tvg-id="安多卫视" tvg-name="安多卫视" group-title="45主機8880-北京移动",安多卫视
 http://45.192.97.170:8880/play/6237.m3u8
 #EXTINF:-1 tvg-id="1324" tvg-name="金鹰纪实" group-title="45主機8880-北京移动",金鹰纪实
 http://45.192.97.170:8880/play/6238.m3u8
@@ -5251,7 +5251,7 @@ http://45.192.97.170:8880/play/6115.m3u8
 http://45.192.97.170:8880/play/6116.m3u8
 #EXTINF:-1 group-title="45主機8880-海南移动",超级电视剧
 http://45.192.97.170:8880/play/6117.m3u8
-#EXTINF:-1 group-title="45主機8880-海南移动",北京纪实科教
+#EXTINF:-1 tvg-id="北京纪实科教" tvg-name="北京纪实科教" group-title="45主機8880-海南移动",北京纪实科教
 http://45.192.97.170:8880/play/6118.m3u8
 #EXTINF:-1 tvg-id="1277" tvg-name="欢笑剧场" group-title="45主機8880-海南移动",欢笑剧场4K
 http://45.192.97.170:8880/play/6119.m3u8
