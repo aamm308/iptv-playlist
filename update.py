@@ -28,7 +28,10 @@ UA = {"User-Agent": "AptvPlayer/1.0"}
 # .gz 在 APTV 本家支援、映匣未真機驗），最後加 ionull/epg cn.xml.gz
 # 多日表補浙江新聞/錢江都市/之江紀錄/深圳移動電視/廣州綜合等地方台
 # （122 台、GitHub raw 自動更新、無未壓縮版；福建 8 台是 2026-03 舊表，
-# 排最後讓現行源優先，不受影響）。表頭 x-tvg-url 逗號串多檔，
+# 排最後讓現行源優先，不受影響），最後加 sggc/SD-EPG sggc.xml.gz
+# 多日表補山東/河北/內蒙古/新疆等地方台（602 台全有節目、GitHub raw
+# 每日多次自動更新、無未壓縮版；通用名 id 排最後讓現行源優先）。
+# 表頭 x-tvg-url 逗號串多檔，
 # 2026-12-30 用戶真機確認節目表出來，多 url 表頭定案。
 EPG_URLS = [
     "https://epg.112114.xyz/pp.xml",
@@ -44,6 +47,7 @@ EPG_URLS = [
     "https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/e.xml",
     "https://epg.zsdc.eu.org/t.xml.gz",
     "https://raw.githubusercontent.com/ionull/epg/refs/heads/main/parts/cn.xml.gz",
+    "https://github.com/sggc/SD-EPG/raw/main/EPG/sggc.xml.gz",
 ]
 # 台名（正規化後）-> [tvg-id, tvg-name]；來源：112114 頻道表 +
 # 2026-12-25 嚴格匹配審核過的港澳台對照（跨檔 id 衝突 12 個已排除不賦）+
@@ -58,7 +62,11 @@ EPG_URLS = [
 # 2026-12-30 別名補覆蓋 60 鍵（江蘇教育/CETV4/農林衛視/吉林各台/
 # 廣東民生/CNA 等寫法變體，逐個查過有當日起節目；壹電視電影 id 223
 # 與 Now HISTORY 撞、Love Nature 4K id 218 與 CCSH GoodTV2 撞、
-# 大灣區衛視（海外版）地區變體，三鍵剔除防串台）。
+# 大灣區衛視（海外版）地區變體，三鍵剔除防串台）+
+# 2026-12-30 sggc 補映射 98 鍵（台名精確對上 sggc id；家庭影院/
+# 精彩影视/精选/热播剧场/魅力时尚通用名剔除防串台）+陝西三台變體
+# （新聞資訊/都市青春/體育休閒頻道），另陝西秦腔/銀齡頻道原映射
+# CCSH 1963/1962 已不在任何現行檔，改指 sggc 同名台。
 EPG_MAP = {}
 _epg_path = ROOT / "epg.json"
 if _epg_path.exists():
