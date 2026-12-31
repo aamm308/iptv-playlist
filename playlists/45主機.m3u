@@ -1,69 +1,5 @@
 #EXTM3U x-tvg-url="https://epg.112114.xyz/pp.xml,https://epg1.168.us.kg/nowplayer.now.com.xml,https://epg1.168.us.kg/mytvsuper.com.xml,https://epg1.168.us.kg/singtel.com.xml,https://epg1.168.us.kg/eltaott.xml,https://epg1.168.us.kg/hoy.tv.xml,https://epg1.168.us.kg/rthk.hk.xml,https://epg1.168.us.kg/era_news_epg.xml,https://epg1.168.us.kg/celestial_epg.xml,https://epg1.168.us.kg/lstime_epg.xml,https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/e.xml,https://epg.zsdc.eu.org/t.xml.gz,https://raw.githubusercontent.com/ionull/epg/refs/heads/main/parts/cn.xml.gz,https://github.com/sggc/SD-EPG/raw/main/EPG/sggc.xml.gz"
 #EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-北京北京",CCTV1
-http://123.123.194.32:9998/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" group-title="45主機-北京北京",CCTV2
-http://123.123.194.32:9998/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" group-title="45主機-北京北京",CCTV3
-http://123.123.194.32:9998/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" group-title="45主機-北京北京",CCTV4
-http://123.123.194.32:9998/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" group-title="45主機-北京北京",CCTV5
-http://123.123.194.32:9998/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" group-title="45主機-北京北京",CCTV6
-http://123.123.194.32:9998/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" group-title="45主機-北京北京",CCTV7
-http://123.123.194.32:9998/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" group-title="45主機-北京北京",CCTV8
-http://123.123.194.32:9998/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" group-title="45主機-北京北京",CCTV9
-http://123.123.194.32:9998/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" group-title="45主機-北京北京",CCTV10
-http://123.123.194.32:9998/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" group-title="45主機-北京北京",CCTV11
-http://123.123.194.32:9998/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" group-title="45主機-北京北京",CCTV12
-http://123.123.194.32:9998/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" group-title="45主機-北京北京",CCTV13
-http://123.123.194.32:9998/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" group-title="45主機-北京北京",CCTV14
-http://123.123.194.32:9998/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" group-title="45主機-北京北京",CCTV15
-http://123.123.194.32:9998/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="45主機-北京北京",东方卫视
-http://123.123.194.32:9998/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" group-title="45主機-北京北京",北京卫视
-http://123.123.194.32:9998/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" group-title="45主機-北京北京",天津卫视
-http://123.123.194.32:9998/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="45主機-北京北京",安徽卫视
-http://123.123.194.32:9998/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="45主機-北京北京",山东卫视
-http://123.123.194.32:9998/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" group-title="45主機-北京北京",山西卫视
-http://123.123.194.32:9998/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" group-title="45主機-北京北京",广东卫视
-http://123.123.194.32:9998/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="45主機-北京北京",江苏卫视
-http://123.123.194.32:9998/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" group-title="45主機-北京北京",河北卫视
-http://123.123.194.32:9998/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="45主機-北京北京",浙江卫视
-http://123.123.194.32:9998/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" group-title="45主機-北京北京",深圳卫视
-http://123.123.194.32:9998/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" group-title="45主機-北京北京",湖北卫视
-http://123.123.194.32:9998/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="45主機-北京北京",湖南卫视
-http://123.123.194.32:9998/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" group-title="45主機-北京北京",贵州卫视
-http://123.123.194.32:9998/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" group-title="45主機-北京北京",辽宁卫视
-http://123.123.194.32:9998/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" group-title="45主機-北京北京",重庆卫视
-http://123.123.194.32:9998/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" group-title="45主機-北京北京",陕西卫视
-http://123.123.194.32:9998/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-北京北京",CCTV1
 http://123.123.204.71:9998/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" group-title="45主機-北京北京",CCTV2
 http://123.123.204.71:9998/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -191,86 +127,70 @@ http://123.123.205.109:9998/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid
 http://123.123.205.109:9998/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" group-title="45主機-北京北京",陕西卫视
 http://123.123.205.109:9998/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-四川绵阳",CCTV1
-http://118.122.144.115:8888/newlive/live/hls/1/live.m3u8
-#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" group-title="45主機-四川绵阳",CCTV2
-http://118.122.144.115:8888/newlive/live/hls/2/live.m3u8
-#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" group-title="45主機-四川绵阳",CCTV3
-http://118.122.144.115:8888/newlive/live/hls/3/live.m3u8
-#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" group-title="45主機-四川绵阳",CCTV4
-http://118.122.144.115:8888/newlive/live/hls/4/live.m3u8
-#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" group-title="45主機-四川绵阳",CCTV5
-http://118.122.144.115:8888/newlive/live/hls/5/live.m3u8
-#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" group-title="45主機-四川绵阳",CCTV5+
-http://118.122.144.115:8888/newlive/live/hls/6/live.m3u8
-#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" group-title="45主機-四川绵阳",CCTV6
-http://118.122.144.115:8888/newlive/live/hls/7/live.m3u8
-#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" group-title="45主機-四川绵阳",CCTV7
-http://118.122.144.115:8888/newlive/live/hls/8/live.m3u8
-#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" group-title="45主機-四川绵阳",CCTV8
-http://118.122.144.115:8888/newlive/live/hls/9/live.m3u8
-#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" group-title="45主機-四川绵阳",CCTV9
-http://118.122.144.115:8888/newlive/live/hls/10/live.m3u8
-#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" group-title="45主機-四川绵阳",CCTV10
-http://118.122.144.115:8888/newlive/live/hls/11/live.m3u8
-#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" group-title="45主機-四川绵阳",CCTV11
-http://118.122.144.115:8888/newlive/live/hls/12/live.m3u8
-#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" group-title="45主機-四川绵阳",CCTV12
-http://118.122.144.115:8888/newlive/live/hls/13/live.m3u8
-#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" group-title="45主機-四川绵阳",CCTV13
-http://118.122.144.115:8888/newlive/live/hls/14/live.m3u8
-#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" group-title="45主機-四川绵阳",CCTV14
-http://118.122.144.115:8888/newlive/live/hls/15/live.m3u8
-#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" group-title="45主機-四川绵阳",CCTV15
-http://118.122.144.115:8888/newlive/live/hls/16/live.m3u8
-#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" group-title="45主機-四川绵阳",CCTV16
-http://118.122.144.115:8888/newlive/live/hls/17/live.m3u8
-#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" group-title="45主機-四川绵阳",东南卫视
-http://118.122.144.115:8888/newlive/live/hls/20/live.m3u8
-#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="45主機-四川绵阳",东方卫视
-http://118.122.144.115:8888/newlive/live/hls/29/live.m3u8
-#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" group-title="45主機-四川绵阳",厦门卫视
-http://118.122.144.115:8888/newlive/live/hls/28/live.m3u8
-#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="45主機-四川绵阳",安徽卫视
-http://118.122.144.115:8888/newlive/live/hls/40/live.m3u8
-#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="45主機-四川绵阳",山东卫视
-http://118.122.144.115:8888/newlive/live/hls/35/live.m3u8
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" group-title="45主機-四川绵阳",广东卫视
-http://118.122.144.115:8888/newlive/live/hls/34/live.m3u8
-#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="45主機-四川绵阳",江苏卫视
-http://118.122.144.115:8888/newlive/live/hls/31/live.m3u8
-#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" group-title="45主機-四川绵阳",河北卫视
-http://118.122.144.115:8888/newlive/live/hls/33/live.m3u8
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="45主機-四川绵阳",浙江卫视
-http://118.122.144.115:8888/newlive/live/hls/32/live.m3u8
-#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" group-title="45主機-四川绵阳",海峡卫视
-http://118.122.144.115:8888/newlive/live/hls/27/live.m3u8
-#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" group-title="45主機-四川绵阳",深圳卫视
-http://118.122.144.115:8888/newlive/live/hls/37/live.m3u8
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" group-title="45主機-四川绵阳",湖北卫视
-http://118.122.144.115:8888/newlive/live/hls/36/live.m3u8
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="45主機-四川绵阳",湖南卫视
-http://118.122.144.115:8888/newlive/live/hls/30/live.m3u8
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" group-title="45主機-四川绵阳",贵州卫视
-http://118.122.144.115:8888/newlive/live/hls/39/live.m3u8
-#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="45主機-四川绵阳",黑龙江卫视
-http://118.122.144.115:8888/newlive/live/hls/38/live.m3u8
-#EXTINF:-1 tvg-id="20" tvg-name="CGTN" group-title="45主機-四川绵阳",CGTN
-http://118.122.144.115:8888/newlive/live/hls/18/live.m3u8
-#EXTINF:-1 group-title="45主機-四川绵阳",福建乡村振兴
-http://118.122.144.115:8888/newlive/live/hls/21/live.m3u8
-#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" group-title="45主機-四川绵阳",福建少儿
-http://118.122.144.115:8888/newlive/live/hls/26/live.m3u8
-#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" group-title="45主機-四川绵阳",福建新闻
-http://118.122.144.115:8888/newlive/live/hls/22/live.m3u8
-#EXTINF:-1 tvg-id="2024" tvg-name="福建旅游" group-title="45主機-四川绵阳",福建旅游
-http://118.122.144.115:8888/newlive/live/hls/24/live.m3u8
-#EXTINF:-1 group-title="45主機-四川绵阳",福建电视剧
-http://118.122.144.115:8888/newlive/live/hls/23/live.m3u8
-#EXTINF:-1 group-title="45主機-四川绵阳",福建经济生活
-http://118.122.144.115:8888/newlive/live/hls/25/live.m3u8
-#EXTINF:-1 tvg-id="福建综合" tvg-name="福建综合" group-title="45主機-四川绵阳",福建综合
-http://118.122.144.115:8888/newlive/live/hls/19/live.m3u8
+#EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-北京北京",CCTV1
+http://123.123.194.32:9998/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" group-title="45主機-北京北京",CCTV2
+http://123.123.194.32:9998/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" group-title="45主機-北京北京",CCTV3
+http://123.123.194.32:9998/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" group-title="45主機-北京北京",CCTV4
+http://123.123.194.32:9998/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" group-title="45主機-北京北京",CCTV5
+http://123.123.194.32:9998/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" group-title="45主機-北京北京",CCTV6
+http://123.123.194.32:9998/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" group-title="45主機-北京北京",CCTV7
+http://123.123.194.32:9998/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" group-title="45主機-北京北京",CCTV8
+http://123.123.194.32:9998/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" group-title="45主機-北京北京",CCTV9
+http://123.123.194.32:9998/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" group-title="45主機-北京北京",CCTV10
+http://123.123.194.32:9998/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" group-title="45主機-北京北京",CCTV11
+http://123.123.194.32:9998/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" group-title="45主機-北京北京",CCTV12
+http://123.123.194.32:9998/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" group-title="45主機-北京北京",CCTV13
+http://123.123.194.32:9998/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" group-title="45主機-北京北京",CCTV14
+http://123.123.194.32:9998/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" group-title="45主機-北京北京",CCTV15
+http://123.123.194.32:9998/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="45主機-北京北京",东方卫视
+http://123.123.194.32:9998/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" group-title="45主機-北京北京",北京卫视
+http://123.123.194.32:9998/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" group-title="45主機-北京北京",天津卫视
+http://123.123.194.32:9998/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="45主機-北京北京",安徽卫视
+http://123.123.194.32:9998/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="45主機-北京北京",山东卫视
+http://123.123.194.32:9998/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" group-title="45主機-北京北京",山西卫视
+http://123.123.194.32:9998/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" group-title="45主機-北京北京",广东卫视
+http://123.123.194.32:9998/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="45主機-北京北京",江苏卫视
+http://123.123.194.32:9998/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" group-title="45主機-北京北京",河北卫视
+http://123.123.194.32:9998/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="45主機-北京北京",浙江卫视
+http://123.123.194.32:9998/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" group-title="45主機-北京北京",深圳卫视
+http://123.123.194.32:9998/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" group-title="45主機-北京北京",湖北卫视
+http://123.123.194.32:9998/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="45主機-北京北京",湖南卫视
+http://123.123.194.32:9998/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" group-title="45主機-北京北京",贵州卫视
+http://123.123.194.32:9998/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" group-title="45主機-北京北京",辽宁卫视
+http://123.123.194.32:9998/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" group-title="45主機-北京北京",重庆卫视
+http://123.123.194.32:9998/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" group-title="45主機-北京北京",陕西卫视
+http://123.123.194.32:9998/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-福建厦门",CCTV1
 http://110.80.17.38:9999/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" group-title="45主機-福建厦门",CCTV2
@@ -341,168 +261,6 @@ http://110.80.17.38:9999/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
 http://110.80.17.38:9999/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="69" tvg-name="金鹰卡通" group-title="45主機-福建厦门",金鹰卡通
 http://110.80.17.38:9999/tsfile/live/0016_2.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-福建厦门",CCTV1
-http://183.250.156.180:9999/newlive/live/hls/1/live.m3u8
-#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" group-title="45主機-福建厦门",CCTV2
-http://183.250.156.180:9999/newlive/live/hls/2/live.m3u8
-#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" group-title="45主機-福建厦门",CCTV3
-http://183.250.156.180:9999/newlive/live/hls/3/live.m3u8
-#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" group-title="45主機-福建厦门",CCTV4
-http://183.250.156.180:9999/newlive/live/hls/4/live.m3u8
-#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" group-title="45主機-福建厦门",CCTV5
-http://183.250.156.180:9999/newlive/live/hls/5/live.m3u8
-#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" group-title="45主機-福建厦门",CCTV5+
-http://183.250.156.180:9999/newlive/live/hls/6/live.m3u8
-#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" group-title="45主機-福建厦门",CCTV6
-http://183.250.156.180:9999/newlive/live/hls/7/live.m3u8
-#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" group-title="45主機-福建厦门",CCTV7
-http://183.250.156.180:9999/newlive/live/hls/8/live.m3u8
-#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" group-title="45主機-福建厦门",CCTV8
-http://183.250.156.180:9999/newlive/live/hls/9/live.m3u8
-#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" group-title="45主機-福建厦门",CCTV9
-http://183.250.156.180:9999/newlive/live/hls/10/live.m3u8
-#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" group-title="45主機-福建厦门",CCTV10
-http://183.250.156.180:9999/newlive/live/hls/11/live.m3u8
-#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" group-title="45主機-福建厦门",CCTV11
-http://183.250.156.180:9999/newlive/live/hls/12/live.m3u8
-#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" group-title="45主機-福建厦门",CCTV12
-http://183.250.156.180:9999/newlive/live/hls/13/live.m3u8
-#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" group-title="45主機-福建厦门",CCTV13
-http://183.250.156.180:9999/newlive/live/hls/14/live.m3u8
-#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" group-title="45主機-福建厦门",CCTV14
-http://183.250.156.180:9999/newlive/live/hls/15/live.m3u8
-#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" group-title="45主機-福建厦门",CCTV15
-http://183.250.156.180:9999/newlive/live/hls/16/live.m3u8
-#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" group-title="45主機-福建厦门",CCTV16
-http://183.250.156.180:9999/newlive/live/hls/17/live.m3u8
-#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" group-title="45主機-福建厦门",东南卫视
-http://183.250.156.180:9999/newlive/live/hls/20/live.m3u8
-#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="45主機-福建厦门",东方卫视
-http://183.250.156.180:9999/newlive/live/hls/29/live.m3u8
-#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" group-title="45主機-福建厦门",厦门卫视
-http://183.250.156.180:9999/newlive/live/hls/28/live.m3u8
-#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="45主機-福建厦门",安徽卫视
-http://183.250.156.180:9999/newlive/live/hls/40/live.m3u8
-#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="45主機-福建厦门",山东卫视
-http://183.250.156.180:9999/newlive/live/hls/35/live.m3u8
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" group-title="45主機-福建厦门",广东卫视
-http://183.250.156.180:9999/newlive/live/hls/34/live.m3u8
-#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="45主機-福建厦门",江苏卫视
-http://183.250.156.180:9999/newlive/live/hls/31/live.m3u8
-#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" group-title="45主機-福建厦门",河北卫视
-http://183.250.156.180:9999/newlive/live/hls/33/live.m3u8
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="45主機-福建厦门",浙江卫视
-http://183.250.156.180:9999/newlive/live/hls/32/live.m3u8
-#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" group-title="45主機-福建厦门",海峡卫视
-http://183.250.156.180:9999/newlive/live/hls/27/live.m3u8
-#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" group-title="45主機-福建厦门",深圳卫视
-http://183.250.156.180:9999/newlive/live/hls/37/live.m3u8
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" group-title="45主機-福建厦门",湖北卫视
-http://183.250.156.180:9999/newlive/live/hls/36/live.m3u8
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="45主機-福建厦门",湖南卫视
-http://183.250.156.180:9999/newlive/live/hls/30/live.m3u8
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" group-title="45主機-福建厦门",贵州卫视
-http://183.250.156.180:9999/newlive/live/hls/39/live.m3u8
-#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="45主機-福建厦门",黑龙江卫视
-http://183.250.156.180:9999/newlive/live/hls/38/live.m3u8
-#EXTINF:-1 tvg-id="20" tvg-name="CGTN" group-title="45主機-福建厦门",CGTN
-http://183.250.156.180:9999/newlive/live/hls/18/live.m3u8
-#EXTINF:-1 group-title="45主機-福建厦门",福建乡村振兴
-http://183.250.156.180:9999/newlive/live/hls/21/live.m3u8
-#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" group-title="45主機-福建厦门",福建少儿
-http://183.250.156.180:9999/newlive/live/hls/26/live.m3u8
-#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" group-title="45主機-福建厦门",福建新闻
-http://183.250.156.180:9999/newlive/live/hls/22/live.m3u8
-#EXTINF:-1 tvg-id="2024" tvg-name="福建旅游" group-title="45主機-福建厦门",福建旅游
-http://183.250.156.180:9999/newlive/live/hls/24/live.m3u8
-#EXTINF:-1 group-title="45主機-福建厦门",福建电视剧
-http://183.250.156.180:9999/newlive/live/hls/23/live.m3u8
-#EXTINF:-1 group-title="45主機-福建厦门",福建经济生活
-http://183.250.156.180:9999/newlive/live/hls/25/live.m3u8
-#EXTINF:-1 tvg-id="福建综合" tvg-name="福建综合" group-title="45主機-福建厦门",福建综合
-http://183.250.156.180:9999/newlive/live/hls/19/live.m3u8
-#EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-福建福州",CCTV1
-http://120.40.39.246:352/newlive/live/hls/1/live.m3u8
-#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" group-title="45主機-福建福州",CCTV2
-http://120.40.39.246:352/newlive/live/hls/2/live.m3u8
-#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" group-title="45主機-福建福州",CCTV3
-http://120.40.39.246:352/newlive/live/hls/3/live.m3u8
-#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" group-title="45主機-福建福州",CCTV4
-http://120.40.39.246:352/newlive/live/hls/4/live.m3u8
-#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" group-title="45主機-福建福州",CCTV5
-http://120.40.39.246:352/newlive/live/hls/5/live.m3u8
-#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" group-title="45主機-福建福州",CCTV5+
-http://120.40.39.246:352/newlive/live/hls/6/live.m3u8
-#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" group-title="45主機-福建福州",CCTV6
-http://120.40.39.246:352/newlive/live/hls/7/live.m3u8
-#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" group-title="45主機-福建福州",CCTV7
-http://120.40.39.246:352/newlive/live/hls/8/live.m3u8
-#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" group-title="45主機-福建福州",CCTV8
-http://120.40.39.246:352/newlive/live/hls/9/live.m3u8
-#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" group-title="45主機-福建福州",CCTV9
-http://120.40.39.246:352/newlive/live/hls/10/live.m3u8
-#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" group-title="45主機-福建福州",CCTV10
-http://120.40.39.246:352/newlive/live/hls/11/live.m3u8
-#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" group-title="45主機-福建福州",CCTV11
-http://120.40.39.246:352/newlive/live/hls/12/live.m3u8
-#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" group-title="45主機-福建福州",CCTV12
-http://120.40.39.246:352/newlive/live/hls/13/live.m3u8
-#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" group-title="45主機-福建福州",CCTV13
-http://120.40.39.246:352/newlive/live/hls/14/live.m3u8
-#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" group-title="45主機-福建福州",CCTV14
-http://120.40.39.246:352/newlive/live/hls/15/live.m3u8
-#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" group-title="45主機-福建福州",CCTV15
-http://120.40.39.246:352/newlive/live/hls/16/live.m3u8
-#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" group-title="45主機-福建福州",CCTV16
-http://120.40.39.246:352/newlive/live/hls/17/live.m3u8
-#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" group-title="45主機-福建福州",东南卫视
-http://120.40.39.246:352/newlive/live/hls/20/live.m3u8
-#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="45主機-福建福州",东方卫视
-http://120.40.39.246:352/newlive/live/hls/29/live.m3u8
-#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" group-title="45主機-福建福州",厦门卫视
-http://120.40.39.246:352/newlive/live/hls/28/live.m3u8
-#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="45主機-福建福州",安徽卫视
-http://120.40.39.246:352/newlive/live/hls/40/live.m3u8
-#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="45主機-福建福州",山东卫视
-http://120.40.39.246:352/newlive/live/hls/35/live.m3u8
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" group-title="45主機-福建福州",广东卫视
-http://120.40.39.246:352/newlive/live/hls/34/live.m3u8
-#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="45主機-福建福州",江苏卫视
-http://120.40.39.246:352/newlive/live/hls/31/live.m3u8
-#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" group-title="45主機-福建福州",河北卫视
-http://120.40.39.246:352/newlive/live/hls/33/live.m3u8
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="45主機-福建福州",浙江卫视
-http://120.40.39.246:352/newlive/live/hls/32/live.m3u8
-#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" group-title="45主機-福建福州",海峡卫视
-http://120.40.39.246:352/newlive/live/hls/27/live.m3u8
-#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" group-title="45主機-福建福州",深圳卫视
-http://120.40.39.246:352/newlive/live/hls/37/live.m3u8
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" group-title="45主機-福建福州",湖北卫视
-http://120.40.39.246:352/newlive/live/hls/36/live.m3u8
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="45主機-福建福州",湖南卫视
-http://120.40.39.246:352/newlive/live/hls/30/live.m3u8
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" group-title="45主機-福建福州",贵州卫视
-http://120.40.39.246:352/newlive/live/hls/39/live.m3u8
-#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="45主機-福建福州",黑龙江卫视
-http://120.40.39.246:352/newlive/live/hls/38/live.m3u8
-#EXTINF:-1 tvg-id="20" tvg-name="CGTN" group-title="45主機-福建福州",CGTN
-http://120.40.39.246:352/newlive/live/hls/18/live.m3u8
-#EXTINF:-1 group-title="45主機-福建福州",福建乡村振兴
-http://120.40.39.246:352/newlive/live/hls/21/live.m3u8
-#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" group-title="45主機-福建福州",福建少儿
-http://120.40.39.246:352/newlive/live/hls/26/live.m3u8
-#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" group-title="45主機-福建福州",福建新闻
-http://120.40.39.246:352/newlive/live/hls/22/live.m3u8
-#EXTINF:-1 tvg-id="2024" tvg-name="福建旅游" group-title="45主機-福建福州",福建旅游
-http://120.40.39.246:352/newlive/live/hls/24/live.m3u8
-#EXTINF:-1 group-title="45主機-福建福州",福建电视剧
-http://120.40.39.246:352/newlive/live/hls/23/live.m3u8
-#EXTINF:-1 group-title="45主機-福建福州",福建经济生活
-http://120.40.39.246:352/newlive/live/hls/25/live.m3u8
-#EXTINF:-1 tvg-id="福建综合" tvg-name="福建综合" group-title="45主機-福建福州",福建综合
-http://120.40.39.246:352/newlive/live/hls/19/live.m3u8
-#EXTINF:-1 group-title="45主機-福建福州",德化电视台
-https://play.cmptp.fjgdwl.com/live/63a563ec75764af588f3215b0afa2588.m3u8
 #EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-湖北武汉",CCTV1
 http://111.4.82.49:8008/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" group-title="45主機-湖北武汉",CCTV2
@@ -567,6 +325,86 @@ http://111.4.82.49:8008/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
 http://111.4.82.49:8008/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="45主機-湖北武汉",黑龙江卫视
 http://111.4.82.49:8008/tsfile/live/0122_2.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-湖北武汉",CCTV1
+http://59.175.10.132:7777/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" group-title="45主機-湖北武汉",CCTV2
+http://59.175.10.132:7777/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" group-title="45主機-湖北武汉",CCTV3
+http://59.175.10.132:7777/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" group-title="45主機-湖北武汉",CCTV4
+http://59.175.10.132:7777/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" group-title="45主機-湖北武汉",CCTV5
+http://59.175.10.132:7777/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" group-title="45主機-湖北武汉",CCTV5+
+http://59.175.10.132:7777/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" group-title="45主機-湖北武汉",CCTV6
+http://59.175.10.132:7777/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" group-title="45主機-湖北武汉",CCTV7
+http://59.175.10.132:7777/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" group-title="45主機-湖北武汉",CCTV8
+http://59.175.10.132:7777/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" group-title="45主機-湖北武汉",CCTV9
+http://59.175.10.132:7777/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" group-title="45主機-湖北武汉",CCTV10
+http://59.175.10.132:7777/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" group-title="45主機-湖北武汉",CCTV11
+http://59.175.10.132:7777/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" group-title="45主機-湖北武汉",CCTV12
+http://59.175.10.132:7777/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" group-title="45主機-湖北武汉",CCTV13
+http://59.175.10.132:7777/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" group-title="45主機-湖北武汉",CCTV14
+http://59.175.10.132:7777/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" group-title="45主機-湖北武汉",CCTV15
+http://59.175.10.132:7777/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" group-title="45主機-湖北武汉",CCTV17
+http://59.175.10.132:7777/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" group-title="45主機-湖北武汉",东南卫视
+http://59.175.10.132:7777/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="45主機-湖北武汉",东方卫视
+http://59.175.10.132:7777/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" group-title="45主機-湖北武汉",北京卫视
+http://59.175.10.132:7777/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" group-title="45主機-湖北武汉",四川卫视
+http://59.175.10.132:7777/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" group-title="45主機-湖北武汉",天津卫视
+http://59.175.10.132:7777/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="45主機-湖北武汉",安徽卫视
+http://59.175.10.132:7777/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="45主機-湖北武汉",山东卫视
+http://59.175.10.132:7777/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" group-title="45主機-湖北武汉",广东卫视
+http://59.175.10.132:7777/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="45主機-湖北武汉",江苏卫视
+http://59.175.10.132:7777/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" group-title="45主機-湖北武汉",江西卫视
+http://59.175.10.132:7777/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" group-title="45主機-湖北武汉",河南卫视
+http://59.175.10.132:7777/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="45主機-湖北武汉",浙江卫视
+http://59.175.10.132:7777/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" group-title="45主機-湖北武汉",深圳卫视
+http://59.175.10.132:7777/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" group-title="45主機-湖北武汉",湖北卫视
+http://59.175.10.132:7777/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="45主機-湖北武汉",湖南卫视
+http://59.175.10.132:7777/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" group-title="45主機-湖北武汉",贵州卫视
+http://59.175.10.132:7777/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" group-title="45主機-湖北武汉",辽宁卫视
+http://59.175.10.132:7777/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" group-title="45主機-湖北武汉",重庆卫视
+http://59.175.10.132:7777/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="45主機-湖北武汉",黑龙江卫视
+http://59.175.10.132:7777/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="20" tvg-name="CGTN" group-title="45主機-湖北武汉",CGTN
+http://59.175.10.132:7777/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-湖北武汉",湖北公共
+http://59.175.10.132:7777/tsfile/live/0132_2.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-湖北武汉",湖北经视
+http://59.175.10.132:7777/tsfile/live/0132_3.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="1079" tvg-name="湖北综合" group-title="45主機-湖北武汉",湖北综合
+http://59.175.10.132:7777/tsfile/live/0132_4.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-湖北武汉",CCTV1
 http://219.139.230.63:7777/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" group-title="45主機-湖北武汉",CCTV2
@@ -727,6 +565,248 @@ http://219.140.4.76:7777/tsfile/live/0132_2.m3u8?key=txiptv&playlive=1&authid=0
 http://219.140.4.76:7777/tsfile/live/0132_3.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="1079" tvg-name="湖北综合" group-title="45主機-湖北武汉",湖北综合
 http://219.140.4.76:7777/tsfile/live/0132_4.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-广西玉林",CCTV1
+http://171.107.128.187:8181/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" group-title="45主機-广西玉林",CCTV2
+http://171.107.128.187:8181/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" group-title="45主機-广西玉林",CCTV3
+http://171.107.128.187:8181/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" group-title="45主機-广西玉林",CCTV4
+http://171.107.128.187:8181/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" group-title="45主機-广西玉林",CCTV5
+http://171.107.128.187:8181/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" group-title="45主機-广西玉林",CCTV6
+http://171.107.128.187:8181/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" group-title="45主機-广西玉林",CCTV7
+http://171.107.128.187:8181/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" group-title="45主機-广西玉林",CCTV8
+http://171.107.128.187:8181/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" group-title="45主機-广西玉林",CCTV9
+http://171.107.128.187:8181/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" group-title="45主機-广西玉林",CCTV10
+http://171.107.128.187:8181/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" group-title="45主機-广西玉林",CCTV11
+http://171.107.128.187:8181/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" group-title="45主機-广西玉林",CCTV12
+http://171.107.128.187:8181/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" group-title="45主機-广西玉林",CCTV13
+http://171.107.128.187:8181/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" group-title="45主機-广西玉林",CCTV14
+http://171.107.128.187:8181/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" group-title="45主機-广西玉林",CCTV15
+http://171.107.128.187:8181/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" group-title="45主機-广西玉林",三沙卫视
+http://171.107.128.187:8181/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-广西玉林",上海卫视
+http://171.107.128.187:8181/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" group-title="45主機-广西玉林",东南卫视
+http://171.107.128.187:8181/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" group-title="45主機-广西玉林",云南卫视
+http://171.107.128.187:8181/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" group-title="45主機-广西玉林",北京卫视
+http://171.107.128.187:8181/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" group-title="45主機-广西玉林",吉林卫视
+http://171.107.128.187:8181/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" group-title="45主機-广西玉林",四川卫视
+http://171.107.128.187:8181/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" group-title="45主機-广西玉林",天津卫视
+http://171.107.128.187:8181/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" group-title="45主機-广西玉林",宁夏卫视
+http://171.107.128.187:8181/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="45主機-广西玉林",安徽卫视
+http://171.107.128.187:8181/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="45主機-广西玉林",山东卫视
+http://171.107.128.187:8181/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" group-title="45主機-广西玉林",广东卫视
+http://171.107.128.187:8181/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" group-title="45主機-广西玉林",延边卫视
+http://171.107.128.187:8181/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" group-title="45主機-广西玉林",新疆卫视
+http://171.107.128.187:8181/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="45主機-广西玉林",江苏卫视
+http://171.107.128.187:8181/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" group-title="45主機-广西玉林",江西卫视
+http://171.107.128.187:8181/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" group-title="45主機-广西玉林",河南卫视
+http://171.107.128.187:8181/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="45主機-广西玉林",浙江卫视
+http://171.107.128.187:8181/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" group-title="45主機-广西玉林",深圳卫视
+http://171.107.128.187:8181/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" group-title="45主機-广西玉林",湖北卫视
+http://171.107.128.187:8181/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="45主機-广西玉林",湖南卫视
+http://171.107.128.187:8181/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" group-title="45主機-广西玉林",甘肃卫视
+http://171.107.128.187:8181/tsfile/live/0141_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" group-title="45主機-广西玉林",贵州卫视
+http://171.107.128.187:8181/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" group-title="45主機-广西玉林",辽宁卫视
+http://171.107.128.187:8181/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" group-title="45主機-广西玉林",重庆卫视
+http://171.107.128.187:8181/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="45主機-广西玉林",黑龙江卫视
+http://171.107.128.187:8181/tsfile/live/1057_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="73" tvg-name="中国教育1台" group-title="45主機-广西玉林",中国教育1
+http://171.107.128.187:8181/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="141" tvg-name="凤凰中文" group-title="45主機-广西玉林",凤凰中文
+http://171.107.128.187:8181/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="141" tvg-name="凤凰中文" group-title="45主機-广西玉林",凤凰中文
+http://171.107.128.187:8181/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="Phoenix InfoNews Channel" tvg-name="鳳凰衛視資訊台" group-title="45主機-广西玉林",凤凰资讯
+http://171.107.128.187:8181/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="Phoenix InfoNews Channel" tvg-name="鳳凰衛視資訊台" group-title="45主機-广西玉林",凤凰资讯
+http://171.107.128.187:8181/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-广西玉林",凤凰香港
+http://171.107.128.187:8181/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-广西玉林",动作电影
+http://171.107.128.187:8181/tsfile/live/1047_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-广西玉林",南方1
+http://171.107.128.187:8181/tsfile/live/1050_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-广西玉林",南方3
+http://171.107.128.187:8181/tsfile/live/1051_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-广西玉林",南方4
+http://171.107.128.187:8181/tsfile/live/1052_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-广西玉林",南方5
+http://171.107.128.187:8181/tsfile/live/1053_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="1434" tvg-name="嘉佳卡通" group-title="45主機-广西玉林",嘉佳卡通
+http://171.107.128.187:8181/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" group-title="45主機-广西玉林",广东体育
+http://171.107.128.187:8181/tsfile/live/1041_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="广东新闻" tvg-name="广东新闻" group-title="45主機-广西玉林",广东新闻
+http://171.107.128.187:8181/tsfile/live/1040_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="广东珠江" tvg-name="广东珠江" group-title="45主機-广西玉林",广东珠江
+http://171.107.128.187:8181/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-广西玉林",广州台
+http://171.107.128.187:8181/tsfile/live/0115_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-广西玉林",廉江公共
+http://171.107.128.187:8181/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-广西玉林",本港台
+http://171.107.128.187:8181/tsfile/live/1070_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-广西玉林",测试5
+http://171.107.128.187:8181/tsfile/live/1073_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-广西玉林",测试6
+http://171.107.128.187:8181/tsfile/live/1074_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-广西玉林",测试7
+http://171.107.128.187:8181/tsfile/live/1075_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-广西玉林",测试8
+http://171.107.128.187:8181/tsfile/live/1066_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-广西玉林",测试9
+http://171.107.128.187:8181/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-广西玉林",珠江电影
+http://171.107.128.187:8181/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" group-title="45主機-广西玉林",翡翠台
+http://171.107.128.187:8181/tsfile/live/1049_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="69" tvg-name="金鹰卡通" group-title="45主機-广西玉林",金鹰卡通
+http://171.107.128.187:8181/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-广西玉林",预留2
+http://171.107.128.187:8181/tsfile/live/1069_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-吉林松原",CCTV1
+http://122.141.60.94:8888/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" group-title="45主機-吉林松原",CCTV2
+http://122.141.60.94:8888/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" group-title="45主機-吉林松原",CCTV3
+http://122.141.60.94:8888/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" group-title="45主機-吉林松原",CCTV4
+http://122.141.60.94:8888/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" group-title="45主機-吉林松原",CCTV5
+http://122.141.60.94:8888/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" group-title="45主機-吉林松原",CCTV5+
+http://122.141.60.94:8888/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" group-title="45主機-吉林松原",CCTV6
+http://122.141.60.94:8888/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" group-title="45主機-吉林松原",CCTV7
+http://122.141.60.94:8888/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" group-title="45主機-吉林松原",CCTV8
+http://122.141.60.94:8888/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" group-title="45主機-吉林松原",CCTV9
+http://122.141.60.94:8888/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" group-title="45主機-吉林松原",CCTV10
+http://122.141.60.94:8888/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" group-title="45主機-吉林松原",CCTV11
+http://122.141.60.94:8888/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" group-title="45主機-吉林松原",CCTV12
+http://122.141.60.94:8888/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" group-title="45主機-吉林松原",CCTV13
+http://122.141.60.94:8888/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" group-title="45主機-吉林松原",CCTV14
+http://122.141.60.94:8888/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" group-title="45主機-吉林松原",CCTV15
+http://122.141.60.94:8888/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" group-title="45主機-吉林松原",CCTV16
+http://122.141.60.94:8888/tsfile/live/1061_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" group-title="45主機-吉林松原",CCTV17
+http://122.141.60.94:8888/tsfile/live/1042_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" group-title="45主機-吉林松原",三沙卫视
+http://122.141.60.94:8888/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" group-title="45主機-吉林松原",东南卫视
+http://122.141.60.94:8888/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="45主機-吉林松原",东方卫视
+http://122.141.60.94:8888/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" group-title="45主機-吉林松原",云南卫视
+http://122.141.60.94:8888/tsfile/live/0119_2.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" group-title="45主機-吉林松原",兵团卫视
+http://122.141.60.94:8888/tsfile/live/0115_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" group-title="45主機-吉林松原",内蒙古卫视
+http://122.141.60.94:8888/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" group-title="45主機-吉林松原",北京卫视
+http://122.141.60.94:8888/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" group-title="45主機-吉林松原",吉林卫视
+http://122.141.60.94:8888/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" group-title="45主機-吉林松原",四川卫视
+http://122.141.60.94:8888/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" group-title="45主機-吉林松原",天津卫视
+http://122.141.60.94:8888/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" group-title="45主機-吉林松原",宁夏卫视
+http://122.141.60.94:8888/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="45主機-吉林松原",安徽卫视
+http://122.141.60.94:8888/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="45主機-吉林松原",山东卫视
+http://122.141.60.94:8888/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" group-title="45主機-吉林松原",山西卫视
+http://122.141.60.94:8888/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" group-title="45主機-吉林松原",广东卫视
+http://122.141.60.94:8888/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" group-title="45主機-吉林松原",广西卫视
+http://122.141.60.94:8888/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" group-title="45主機-吉林松原",延边卫视
+http://122.141.60.94:8888/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" group-title="45主機-吉林松原",新疆卫视
+http://122.141.60.94:8888/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="45主機-吉林松原",江苏卫视
+http://122.141.60.94:8888/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" group-title="45主機-吉林松原",江西卫视
+http://122.141.60.94:8888/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" group-title="45主機-吉林松原",河北卫视
+http://122.141.60.94:8888/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" group-title="45主機-吉林松原",河南卫视
+http://122.141.60.94:8888/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="45主機-吉林松原",浙江卫视
+http://122.141.60.94:8888/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" group-title="45主機-吉林松原",海南卫视
+http://122.141.60.94:8888/tsfile/live/0114_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" group-title="45主機-吉林松原",深圳卫视
+http://122.141.60.94:8888/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" group-title="45主機-吉林松原",湖北卫视
+http://122.141.60.94:8888/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="45主機-吉林松原",湖南卫视
+http://122.141.60.94:8888/tsfile/live/0117_2.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" group-title="45主機-吉林松原",甘肃卫视
+http://122.141.60.94:8888/tsfile/live/0141_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" group-title="45主機-吉林松原",西藏卫视
+http://122.141.60.94:8888/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" group-title="45主機-吉林松原",贵州卫视
+http://122.141.60.94:8888/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" group-title="45主機-吉林松原",辽宁卫视
+http://122.141.60.94:8888/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" group-title="45主機-吉林松原",重庆卫视
+http://122.141.60.94:8888/tsfile/live/0142_2.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" group-title="45主機-吉林松原",陕西卫视
+http://122.141.60.94:8888/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" group-title="45主機-吉林松原",青海卫视
+http://122.141.60.94:8888/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="45主機-吉林松原",黑龙江卫视
+http://122.141.60.94:8888/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-吉林松原",BTV
 http://122.141.60.94:8888/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" group-title="45主機-吉林松原",CETV1
@@ -735,6 +815,8 @@ http://122.141.60.94:8888/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&authid=0
 http://122.141.60.94:8888/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="中国教育4台" tvg-name="中国教育4台" group-title="45主機-吉林松原",CETV4
 http://122.141.60.94:8888/tsfile/live/1052_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CGTN英语" tvg-name="CGTN英语" group-title="45主機-吉林松原",CGTN英语
+http://122.141.60.94:8888/tsfile/live/1058_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" group-title="45主機-吉林松原",CHC动作电影
 http://122.141.60.94:8888/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" group-title="45主機-吉林松原",CHC家庭影院
@@ -839,114 +921,6 @@ http://122.141.60.94:8888/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0
 http://122.141.60.94:8888/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-吉林松原",高尔夫
 http://122.141.60.94:8888/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" group-title="45主機-吉林松原",三沙卫视
-http://122.141.60.94:8888/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" group-title="45主機-吉林松原",东南卫视
-http://122.141.60.94:8888/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="45主機-吉林松原",东方卫视
-http://122.141.60.94:8888/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" group-title="45主機-吉林松原",云南卫视
-http://122.141.60.94:8888/tsfile/live/0119_2.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" group-title="45主機-吉林松原",兵团卫视
-http://122.141.60.94:8888/tsfile/live/0115_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" group-title="45主機-吉林松原",内蒙古卫视
-http://122.141.60.94:8888/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" group-title="45主機-吉林松原",北京卫视
-http://122.141.60.94:8888/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" group-title="45主機-吉林松原",吉林卫视
-http://122.141.60.94:8888/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" group-title="45主機-吉林松原",四川卫视
-http://122.141.60.94:8888/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" group-title="45主機-吉林松原",天津卫视
-http://122.141.60.94:8888/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" group-title="45主機-吉林松原",宁夏卫视
-http://122.141.60.94:8888/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="45主機-吉林松原",安徽卫视
-http://122.141.60.94:8888/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="45主機-吉林松原",山东卫视
-http://122.141.60.94:8888/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" group-title="45主機-吉林松原",山西卫视
-http://122.141.60.94:8888/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" group-title="45主機-吉林松原",广东卫视
-http://122.141.60.94:8888/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" group-title="45主機-吉林松原",广西卫视
-http://122.141.60.94:8888/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" group-title="45主機-吉林松原",延边卫视
-http://122.141.60.94:8888/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" group-title="45主機-吉林松原",新疆卫视
-http://122.141.60.94:8888/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="45主機-吉林松原",江苏卫视
-http://122.141.60.94:8888/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" group-title="45主機-吉林松原",江西卫视
-http://122.141.60.94:8888/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" group-title="45主機-吉林松原",河北卫视
-http://122.141.60.94:8888/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" group-title="45主機-吉林松原",河南卫视
-http://122.141.60.94:8888/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="45主機-吉林松原",浙江卫视
-http://122.141.60.94:8888/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" group-title="45主機-吉林松原",海南卫视
-http://122.141.60.94:8888/tsfile/live/0114_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" group-title="45主機-吉林松原",深圳卫视
-http://122.141.60.94:8888/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" group-title="45主機-吉林松原",湖北卫视
-http://122.141.60.94:8888/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="45主機-吉林松原",湖南卫视
-http://122.141.60.94:8888/tsfile/live/0117_2.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" group-title="45主機-吉林松原",甘肃卫视
-http://122.141.60.94:8888/tsfile/live/0141_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" group-title="45主機-吉林松原",西藏卫视
-http://122.141.60.94:8888/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" group-title="45主機-吉林松原",贵州卫视
-http://122.141.60.94:8888/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" group-title="45主機-吉林松原",辽宁卫视
-http://122.141.60.94:8888/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" group-title="45主機-吉林松原",重庆卫视
-http://122.141.60.94:8888/tsfile/live/0142_2.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" group-title="45主機-吉林松原",陕西卫视
-http://122.141.60.94:8888/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" group-title="45主機-吉林松原",青海卫视
-http://122.141.60.94:8888/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="45主機-吉林松原",黑龙江卫视
-http://122.141.60.94:8888/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-吉林松原",CCTV1
-http://122.141.60.94:8888/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" group-title="45主機-吉林松原",CCTV2
-http://122.141.60.94:8888/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" group-title="45主機-吉林松原",CCTV3
-http://122.141.60.94:8888/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" group-title="45主機-吉林松原",CCTV4
-http://122.141.60.94:8888/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" group-title="45主機-吉林松原",CCTV5
-http://122.141.60.94:8888/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" group-title="45主機-吉林松原",CCTV5+
-http://122.141.60.94:8888/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" group-title="45主機-吉林松原",CCTV6
-http://122.141.60.94:8888/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" group-title="45主機-吉林松原",CCTV7
-http://122.141.60.94:8888/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" group-title="45主機-吉林松原",CCTV8
-http://122.141.60.94:8888/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" group-title="45主機-吉林松原",CCTV9
-http://122.141.60.94:8888/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" group-title="45主機-吉林松原",CCTV10
-http://122.141.60.94:8888/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" group-title="45主機-吉林松原",CCTV11
-http://122.141.60.94:8888/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" group-title="45主機-吉林松原",CCTV12
-http://122.141.60.94:8888/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" group-title="45主機-吉林松原",CCTV13
-http://122.141.60.94:8888/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" group-title="45主機-吉林松原",CCTV14
-http://122.141.60.94:8888/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" group-title="45主機-吉林松原",CCTV15
-http://122.141.60.94:8888/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" group-title="45主機-吉林松原",CCTV16
-http://122.141.60.94:8888/tsfile/live/1061_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" group-title="45主機-吉林松原",CCTV17
-http://122.141.60.94:8888/tsfile/live/1042_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CGTN英语" tvg-name="CGTN英语" group-title="45主機-吉林松原",CGTN英语
-http://122.141.60.94:8888/tsfile/live/1058_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-广东湛江",CCTV1
 http://183.239.248.218:8181/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" group-title="45主機-广东湛江",CCTV2
@@ -1083,6 +1057,88 @@ http://183.239.248.218:8181/tsfile/live/1049_1.m3u8?key=txiptv&playlive=1&authid
 http://183.239.248.218:8181/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-广东湛江",预留2
 http://183.239.248.218:8181/tsfile/live/1069_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-福建福州",CCTV1
+http://120.40.39.246:352/newlive/live/hls/1/live.m3u8
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" group-title="45主機-福建福州",CCTV2
+http://120.40.39.246:352/newlive/live/hls/2/live.m3u8
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" group-title="45主機-福建福州",CCTV3
+http://120.40.39.246:352/newlive/live/hls/3/live.m3u8
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" group-title="45主機-福建福州",CCTV4
+http://120.40.39.246:352/newlive/live/hls/4/live.m3u8
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" group-title="45主機-福建福州",CCTV5
+http://120.40.39.246:352/newlive/live/hls/5/live.m3u8
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" group-title="45主機-福建福州",CCTV5+
+http://120.40.39.246:352/newlive/live/hls/6/live.m3u8
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" group-title="45主機-福建福州",CCTV6
+http://120.40.39.246:352/newlive/live/hls/7/live.m3u8
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" group-title="45主機-福建福州",CCTV7
+http://120.40.39.246:352/newlive/live/hls/8/live.m3u8
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" group-title="45主機-福建福州",CCTV8
+http://120.40.39.246:352/newlive/live/hls/9/live.m3u8
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" group-title="45主機-福建福州",CCTV9
+http://120.40.39.246:352/newlive/live/hls/10/live.m3u8
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" group-title="45主機-福建福州",CCTV10
+http://120.40.39.246:352/newlive/live/hls/11/live.m3u8
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" group-title="45主機-福建福州",CCTV11
+http://120.40.39.246:352/newlive/live/hls/12/live.m3u8
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" group-title="45主機-福建福州",CCTV12
+http://120.40.39.246:352/newlive/live/hls/13/live.m3u8
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" group-title="45主機-福建福州",CCTV13
+http://120.40.39.246:352/newlive/live/hls/14/live.m3u8
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" group-title="45主機-福建福州",CCTV14
+http://120.40.39.246:352/newlive/live/hls/15/live.m3u8
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" group-title="45主機-福建福州",CCTV15
+http://120.40.39.246:352/newlive/live/hls/16/live.m3u8
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" group-title="45主機-福建福州",CCTV16
+http://120.40.39.246:352/newlive/live/hls/17/live.m3u8
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" group-title="45主機-福建福州",东南卫视
+http://120.40.39.246:352/newlive/live/hls/20/live.m3u8
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="45主機-福建福州",东方卫视
+http://120.40.39.246:352/newlive/live/hls/29/live.m3u8
+#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" group-title="45主機-福建福州",厦门卫视
+http://120.40.39.246:352/newlive/live/hls/28/live.m3u8
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="45主機-福建福州",安徽卫视
+http://120.40.39.246:352/newlive/live/hls/40/live.m3u8
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="45主機-福建福州",山东卫视
+http://120.40.39.246:352/newlive/live/hls/35/live.m3u8
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" group-title="45主機-福建福州",广东卫视
+http://120.40.39.246:352/newlive/live/hls/34/live.m3u8
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="45主機-福建福州",江苏卫视
+http://120.40.39.246:352/newlive/live/hls/31/live.m3u8
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" group-title="45主機-福建福州",河北卫视
+http://120.40.39.246:352/newlive/live/hls/33/live.m3u8
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="45主機-福建福州",浙江卫视
+http://120.40.39.246:352/newlive/live/hls/32/live.m3u8
+#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" group-title="45主機-福建福州",海峡卫视
+http://120.40.39.246:352/newlive/live/hls/27/live.m3u8
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" group-title="45主機-福建福州",深圳卫视
+http://120.40.39.246:352/newlive/live/hls/37/live.m3u8
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" group-title="45主機-福建福州",湖北卫视
+http://120.40.39.246:352/newlive/live/hls/36/live.m3u8
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="45主機-福建福州",湖南卫视
+http://120.40.39.246:352/newlive/live/hls/30/live.m3u8
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" group-title="45主機-福建福州",贵州卫视
+http://120.40.39.246:352/newlive/live/hls/39/live.m3u8
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="45主機-福建福州",黑龙江卫视
+http://120.40.39.246:352/newlive/live/hls/38/live.m3u8
+#EXTINF:-1 tvg-id="20" tvg-name="CGTN" group-title="45主機-福建福州",CGTN
+http://120.40.39.246:352/newlive/live/hls/18/live.m3u8
+#EXTINF:-1 group-title="45主機-福建福州",福建乡村振兴
+http://120.40.39.246:352/newlive/live/hls/21/live.m3u8
+#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" group-title="45主機-福建福州",福建少儿
+http://120.40.39.246:352/newlive/live/hls/26/live.m3u8
+#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" group-title="45主機-福建福州",福建新闻
+http://120.40.39.246:352/newlive/live/hls/22/live.m3u8
+#EXTINF:-1 tvg-id="2024" tvg-name="福建旅游" group-title="45主機-福建福州",福建旅游
+http://120.40.39.246:352/newlive/live/hls/24/live.m3u8
+#EXTINF:-1 group-title="45主機-福建福州",福建电视剧
+http://120.40.39.246:352/newlive/live/hls/23/live.m3u8
+#EXTINF:-1 group-title="45主機-福建福州",福建经济生活
+http://120.40.39.246:352/newlive/live/hls/25/live.m3u8
+#EXTINF:-1 tvg-id="福建综合" tvg-name="福建综合" group-title="45主機-福建福州",福建综合
+http://120.40.39.246:352/newlive/live/hls/19/live.m3u8
+#EXTINF:-1 group-title="45主機-福建福州",德化电视台
+https://play.cmptp.fjgdwl.com/live/63a563ec75764af588f3215b0afa2588.m3u8
 #EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-安徽宣城",CCTV1
 http://112.27.5.218:9901/tsfile/live/faacts/0001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" group-title="45主機-安徽宣城",CCTV2
@@ -1775,6 +1831,8 @@ http://111.59.24.227:8181/tsfile/live/1063_1.m3u8?key=txiptv&playlive=1&authid=0
 http://111.59.24.227:8181/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="1512" tvg-name="纬来体育台" group-title="45主機-未知地区",纬来体育
 https://hlsz.yjjcfw.com/live/vl.m3u8?expire=1786948372&sign=2e4a56b89fe644db147552011f972714
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="45主機-未知地区",湖南卫视
+http://192.151.150.154/live/hnwshd.m3u8
 #EXTINF:-1 tvg-id="1446" tvg-name="CNN" group-title="45主機-未知地区",CNN
 https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
 #EXTINF:-1 group-title="45主機-未知地区",RT News
@@ -1951,510 +2009,6 @@ http://175.0.71.18:8088/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
 http://175.0.71.18:8088/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-湖南长沙",湖南金鹰卡通
 http://175.0.71.18:8088/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-山东济南",CCTV1
-http://61.162.52.6:8088/newlive/live/hls/1/live.m3u8
-#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" group-title="45主機-山东济南",CCTV2
-http://61.162.52.6:8088/newlive/live/hls/2/live.m3u8
-#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" group-title="45主機-山东济南",CCTV3
-http://61.162.52.6:8088/newlive/live/hls/3/live.m3u8
-#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" group-title="45主機-山东济南",CCTV4
-http://61.162.52.6:8088/newlive/live/hls/4/live.m3u8
-#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" group-title="45主機-山东济南",CCTV5
-http://61.162.52.6:8088/newlive/live/hls/5/live.m3u8
-#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" group-title="45主機-山东济南",CCTV5+
-http://61.162.52.6:8088/newlive/live/hls/6/live.m3u8
-#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" group-title="45主機-山东济南",CCTV6
-http://61.162.52.6:8088/newlive/live/hls/7/live.m3u8
-#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" group-title="45主機-山东济南",CCTV7
-http://61.162.52.6:8088/newlive/live/hls/8/live.m3u8
-#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" group-title="45主機-山东济南",CCTV8
-http://61.162.52.6:8088/newlive/live/hls/9/live.m3u8
-#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" group-title="45主機-山东济南",CCTV9
-http://61.162.52.6:8088/newlive/live/hls/10/live.m3u8
-#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" group-title="45主機-山东济南",CCTV10
-http://61.162.52.6:8088/newlive/live/hls/11/live.m3u8
-#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" group-title="45主機-山东济南",CCTV11
-http://61.162.52.6:8088/newlive/live/hls/12/live.m3u8
-#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" group-title="45主機-山东济南",CCTV12
-http://61.162.52.6:8088/newlive/live/hls/13/live.m3u8
-#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" group-title="45主機-山东济南",CCTV13
-http://61.162.52.6:8088/newlive/live/hls/14/live.m3u8
-#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" group-title="45主機-山东济南",CCTV14
-http://61.162.52.6:8088/newlive/live/hls/15/live.m3u8
-#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" group-title="45主機-山东济南",CCTV15
-http://61.162.52.6:8088/newlive/live/hls/16/live.m3u8
-#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" group-title="45主機-山东济南",CCTV16
-http://61.162.52.6:8088/newlive/live/hls/17/live.m3u8
-#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" group-title="45主機-山东济南",东南卫视
-http://61.162.52.6:8088/newlive/live/hls/20/live.m3u8
-#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="45主機-山东济南",东方卫视
-http://61.162.52.6:8088/newlive/live/hls/29/live.m3u8
-#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" group-title="45主機-山东济南",厦门卫视
-http://61.162.52.6:8088/newlive/live/hls/28/live.m3u8
-#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="45主機-山东济南",安徽卫视
-http://61.162.52.6:8088/newlive/live/hls/40/live.m3u8
-#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="45主機-山东济南",山东卫视
-http://61.162.52.6:8088/newlive/live/hls/35/live.m3u8
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" group-title="45主機-山东济南",广东卫视
-http://61.162.52.6:8088/newlive/live/hls/34/live.m3u8
-#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="45主機-山东济南",江苏卫视
-http://61.162.52.6:8088/newlive/live/hls/31/live.m3u8
-#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" group-title="45主機-山东济南",河北卫视
-http://61.162.52.6:8088/newlive/live/hls/33/live.m3u8
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="45主機-山东济南",浙江卫视
-http://61.162.52.6:8088/newlive/live/hls/32/live.m3u8
-#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" group-title="45主機-山东济南",海峡卫视
-http://61.162.52.6:8088/newlive/live/hls/27/live.m3u8
-#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" group-title="45主機-山东济南",深圳卫视
-http://61.162.52.6:8088/newlive/live/hls/37/live.m3u8
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" group-title="45主機-山东济南",湖北卫视
-http://61.162.52.6:8088/newlive/live/hls/36/live.m3u8
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="45主機-山东济南",湖南卫视
-http://61.162.52.6:8088/newlive/live/hls/30/live.m3u8
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" group-title="45主機-山东济南",贵州卫视
-http://61.162.52.6:8088/newlive/live/hls/39/live.m3u8
-#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="45主機-山东济南",黑龙江卫视
-http://61.162.52.6:8088/newlive/live/hls/38/live.m3u8
-#EXTINF:-1 tvg-id="20" tvg-name="CGTN" group-title="45主機-山东济南",CGTN
-http://61.162.52.6:8088/newlive/live/hls/18/live.m3u8
-#EXTINF:-1 group-title="45主機-山东济南",福建乡村振兴
-http://61.162.52.6:8088/newlive/live/hls/21/live.m3u8
-#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" group-title="45主機-山东济南",福建少儿
-http://61.162.52.6:8088/newlive/live/hls/26/live.m3u8
-#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" group-title="45主機-山东济南",福建新闻
-http://61.162.52.6:8088/newlive/live/hls/22/live.m3u8
-#EXTINF:-1 tvg-id="2024" tvg-name="福建旅游" group-title="45主機-山东济南",福建旅游
-http://61.162.52.6:8088/newlive/live/hls/24/live.m3u8
-#EXTINF:-1 group-title="45主機-山东济南",福建电视剧
-http://61.162.52.6:8088/newlive/live/hls/23/live.m3u8
-#EXTINF:-1 group-title="45主機-山东济南",福建经济生活
-http://61.162.52.6:8088/newlive/live/hls/25/live.m3u8
-#EXTINF:-1 tvg-id="福建综合" tvg-name="福建综合" group-title="45主機-山东济南",福建综合
-http://61.162.52.6:8088/newlive/live/hls/19/live.m3u8
-#EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-吉林延边",CCTV1
-http://221.8.209.226:9003/hls/1/index.m3u8
-#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" group-title="45主機-吉林延边",CCTV2
-http://221.8.209.226:9003/hls/2/index.m3u8
-#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" group-title="45主機-吉林延边",CCTV3
-http://221.8.209.226:9003/hls/3/index.m3u8
-#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" group-title="45主機-吉林延边",CCTV4
-http://221.8.209.226:9003/hls/4/index.m3u8
-#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" group-title="45主機-吉林延边",CCTV5
-http://221.8.209.226:9003/hls/5/index.m3u8
-#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" group-title="45主機-吉林延边",CCTV6
-http://221.8.209.226:9003/hls/6/index.m3u8
-#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" group-title="45主機-吉林延边",CCTV7
-http://221.8.209.226:9003/hls/7/index.m3u8
-#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" group-title="45主機-吉林延边",CCTV8
-http://221.8.209.226:9003/hls/8/index.m3u8
-#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" group-title="45主機-吉林延边",CCTV12
-http://221.8.209.226:9003/hls/9/index.m3u8
-#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" group-title="45主機-吉林延边",CCTV13
-http://221.8.209.226:9003/hls/10/index.m3u8
-#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" group-title="45主機-吉林延边",CCTV14
-http://221.8.209.226:9003/hls/11/index.m3u8
-#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="45主機-吉林延边",东方卫视
-http://221.8.209.226:9003/hls/14/index.m3u8
-#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" group-title="45主機-吉林延边",云南卫视
-http://221.8.209.226:9003/hls/29/index.m3u8
-#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" group-title="45主機-吉林延边",北京卫视
-http://221.8.209.226:9003/hls/13/index.m3u8
-#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" group-title="45主機-吉林延边",吉林卫视
-http://221.8.209.226:9003/hls/12/index.m3u8
-#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" group-title="45主機-吉林延边",天津卫视
-http://221.8.209.226:9003/hls/19/index.m3u8
-#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="45主機-吉林延边",安徽卫视
-http://221.8.209.226:9003/hls/20/index.m3u8
-#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="45主機-吉林延边",安徽卫视
-http://221.8.209.226:9003/hls/27/index.m3u8
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" group-title="45主機-吉林延边",广东卫视
-http://221.8.209.226:9003/hls/26/index.m3u8
-#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" group-title="45主機-吉林延边",广西卫视
-http://221.8.209.226:9003/hls/25/index.m3u8
-#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="45主機-吉林延边",江苏卫视
-http://221.8.209.226:9003/hls/15/index.m3u8
-#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" group-title="45主機-吉林延边",河北卫视
-http://221.8.209.226:9003/hls/23/index.m3u8
-#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" group-title="45主機-吉林延边",河南卫视
-http://221.8.209.226:9003/hls/24/index.m3u8
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="45主機-吉林延边",浙江卫视
-http://221.8.209.226:9003/hls/16/index.m3u8
-#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" group-title="45主機-吉林延边",深圳卫视
-http://221.8.209.226:9003/hls/28/index.m3u8
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="45主機-吉林延边",湖南卫视
-http://221.8.209.226:9003/hls/17/index.m3u8
-#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" group-title="45主機-吉林延边",辽宁卫视
-http://221.8.209.226:9003/hls/18/index.m3u8
-#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="45主機-吉林延边",黑龙江卫视
-http://221.8.209.226:9003/hls/21/index.m3u8
-#EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" group-title="45主機-吉林延边",CHC动作电影
-http://221.8.209.226:9003/hls/32/index.m3u8
-#EXTINF:-1 group-title="45主機-吉林延边",内蒙古NNTV
-http://221.8.209.226:9003/hls/22/index.m3u8
-#EXTINF:-1 tvg-id="1434" tvg-name="嘉佳卡通" group-title="45主機-吉林延边",嘉佳卡通
-http://221.8.209.226:9003/hls/30/index.m3u8
-#EXTINF:-1 group-title="45主機-吉林延边",长影
-http://221.8.209.226:9003/hls/31/index.m3u8
-#EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-上海上海",CCTV1
-http://218.1.138.153:9003/hls/1/index.m3u8
-#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" group-title="45主機-上海上海",CCTV2
-http://218.1.138.153:9003/hls/2/index.m3u8
-#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" group-title="45主機-上海上海",CCTV3
-http://218.1.138.153:9003/hls/3/index.m3u8
-#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" group-title="45主機-上海上海",CCTV4中文国
-http://218.1.138.153:9003/hls/4/index.m3u8
-#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" group-title="45主機-上海上海",CCTV5
-http://218.1.138.153:9003/hls/5/index.m3u8
-#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" group-title="45主機-上海上海",CCTV6
-http://218.1.138.153:9003/hls/6/index.m3u8
-#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" group-title="45主機-上海上海",CCTV7国防军
-http://218.1.138.153:9003/hls/7/index.m3u8
-#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" group-title="45主機-上海上海",CCTV8
-http://218.1.138.153:9003/hls/8/index.m3u8
-#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" group-title="45主機-上海上海",CCTV9
-http://218.1.138.153:9003/hls/9/index.m3u8
-#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" group-title="45主機-上海上海",CCTV10
-http://218.1.138.153:9003/hls/10/index.m3u8
-#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" group-title="45主機-上海上海",CCTV11
-http://218.1.138.153:9003/hls/11/index.m3u8
-#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" group-title="45主機-上海上海",CCTV12社会法
-http://218.1.138.153:9003/hls/12/index.m3u8
-#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" group-title="45主機-上海上海",CCTV13
-http://218.1.138.153:9003/hls/13/index.m3u8
-#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" group-title="45主機-上海上海",东南卫视
-http://218.1.138.153:9003/hls/36/index.m3u8
-#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="45主機-上海上海",东方卫视
-http://218.1.138.153:9003/hls/14/index.m3u8
-#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" group-title="45主機-上海上海",北京卫视
-http://218.1.138.153:9003/hls/20/index.m3u8
-#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" group-title="45主機-上海上海",四川卫视
-http://218.1.138.153:9003/hls/22/index.m3u8
-#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" group-title="45主機-上海上海",天津卫视
-http://218.1.138.153:9003/hls/23/index.m3u8
-#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="45主機-上海上海",安徽卫视
-http://218.1.138.153:9003/hls/24/index.m3u8
-#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="45主機-上海上海",山东卫视
-http://218.1.138.153:9003/hls/25/index.m3u8
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" group-title="45主機-上海上海",广东卫视
-http://218.1.138.153:9003/hls/26/index.m3u8
-#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" group-title="45主機-上海上海",广西卫视
-http://218.1.138.153:9003/hls/27/index.m3u8
-#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="45主機-上海上海",江苏卫视
-http://218.1.138.153:9003/hls/28/index.m3u8
-#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" group-title="45主機-上海上海",河北卫视
-http://218.1.138.153:9003/hls/30/index.m3u8
-#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" group-title="45主機-上海上海",河南卫视
-http://218.1.138.153:9003/hls/31/index.m3u8
-#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" group-title="45主機-上海上海",深圳卫视
-http://218.1.138.153:9003/hls/33/index.m3u8
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" group-title="45主機-上海上海",湖北卫视
-http://218.1.138.153:9003/hls/34/index.m3u8
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="45主機-上海上海",湖南卫视
-http://218.1.138.153:9003/hls/21/index.m3u8
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" group-title="45主機-上海上海",贵州卫视
-http://218.1.138.153:9003/hls/37/index.m3u8
-#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" group-title="45主機-上海上海",辽宁卫视
-http://218.1.138.153:9003/hls/38/index.m3u8
-#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="45主機-上海上海",黑龙江卫视
-http://218.1.138.153:9003/hls/40/index.m3u8
-#EXTINF:-1 group-title="45主機-上海上海",上海新闻
-http://218.1.138.153:9003/hls/18/index.m3u8
-#EXTINF:-1 tvg-id="1258" tvg-name="东方财经" group-title="45主機-上海上海",东方财经
-http://218.1.138.153:9003/hls/17/index.m3u8
-#EXTINF:-1 tvg-id="1287" tvg-name="五星体育频道" group-title="45主機-上海上海",五星体育
-http://218.1.138.153:9003/hls/16/index.m3u8
-#EXTINF:-1 tvg-id="法治天地" tvg-name="法治天地" group-title="45主機-上海上海",法治天地
-http://218.1.138.153:9003/hls/19/index.m3u8
-#EXTINF:-1 tvg-id="第一财经" tvg-name="第一财经" group-title="45主機-上海上海",第一财经
-http://218.1.138.153:9003/hls/15/index.m3u8
-#EXTINF:-1 group-title="45主機-上海上海",南京教育科技
-https://nklive.nbs.cn/hls/18f88094-0532-427e-8933-e29a481942a0/index.m3u8
-#EXTINF:-1 group-title="45主機-上海上海",南京文旅纪录
-https://nklive.nbs.cn/hls/cf27b244-95c1-4335-b78c-e9aac337f18d/index.m3u8
-#EXTINF:-1 tvg-id="南京新闻综合" tvg-name="南京新闻综合" group-title="45主機-上海上海",南京新闻综合
-https://nklive1.nbs.cn/hls/0070b6da-9498-4a82-b76d-814dc663c686/index.m3u8
-#EXTINF:-1 tvg-id="南京十八生活" tvg-name="南京十八生活" group-title="45主機-上海上海",南京十八·生活
-https://nklive2.nbs.cn/hls/5ebd57e4-805b-4afa-a3db-17869e66fd13/index.m3u8
-#EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-内蒙古呼和浩特",CCTV1
-http://1.28.111.135:9901/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" group-title="45主機-内蒙古呼和浩特",CCTV2
-http://1.28.111.135:9901/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" group-title="45主機-内蒙古呼和浩特",CCTV3
-http://1.28.111.135:9901/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" group-title="45主機-内蒙古呼和浩特",CCTV4
-http://1.28.111.135:9901/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" group-title="45主機-内蒙古呼和浩特",CCTV5
-http://1.28.111.135:9901/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" group-title="45主機-内蒙古呼和浩特",CCTV5+
-http://1.28.111.135:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" group-title="45主機-内蒙古呼和浩特",CCTV6
-http://1.28.111.135:9901/tsfile/live/1027_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" group-title="45主機-内蒙古呼和浩特",CCTV7
-http://1.28.111.135:9901/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" group-title="45主機-内蒙古呼和浩特",CCTV8
-http://1.28.111.135:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" group-title="45主機-内蒙古呼和浩特",CCTV9
-http://1.28.111.135:9901/tsfile/live/1031_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" group-title="45主機-内蒙古呼和浩特",CCTV10
-http://1.28.111.135:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" group-title="45主機-内蒙古呼和浩特",CCTV11
-http://1.28.111.135:9901/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" group-title="45主機-内蒙古呼和浩特",CCTV12
-http://1.28.111.135:9901/tsfile/live/1034_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" group-title="45主機-内蒙古呼和浩特",CCTV13
-http://1.28.111.135:9901/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" group-title="45主機-内蒙古呼和浩特",CCTV14
-http://1.28.111.135:9901/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-内蒙古呼和浩特",上海卫视
-http://1.28.111.135:9901/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" group-title="45主機-内蒙古呼和浩特",东南卫视
-http://1.28.111.135:9901/tsfile/live/1056_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" group-title="45主機-内蒙古呼和浩特",云南卫视
-http://1.28.111.135:9901/tsfile/live/1062_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" group-title="45主機-内蒙古呼和浩特",兵团卫视
-http://1.28.111.135:9901/tsfile/live/1064_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-内蒙古呼和浩特",内蒙古农牧卫视
-http://1.28.111.135:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" group-title="45主機-内蒙古呼和浩特",内蒙古卫视
-http://1.28.111.135:9901/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" group-title="45主機-内蒙古呼和浩特",北京卫视
-http://1.28.111.135:9901/tsfile/live/1052_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" group-title="45主機-内蒙古呼和浩特",吉林卫视
-http://1.28.111.135:9901/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" group-title="45主機-内蒙古呼和浩特",四川卫视
-http://1.28.111.135:9901/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" group-title="45主機-内蒙古呼和浩特",天津卫视
-http://1.28.111.135:9901/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" group-title="45主機-内蒙古呼和浩特",宁夏卫视
-http://1.28.111.135:9901/tsfile/live/1063_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="45主機-内蒙古呼和浩特",安徽卫视
-http://1.28.111.135:9901/tsfile/live/1051_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="45主機-内蒙古呼和浩特",山东卫视
-http://1.28.111.135:9901/tsfile/live/1047_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" group-title="45主機-内蒙古呼和浩特",山西卫视
-http://1.28.111.135:9901/tsfile/live/1043_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" group-title="45主機-内蒙古呼和浩特",广东卫视
-http://1.28.111.135:9901/tsfile/live/1042_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" group-title="45主機-内蒙古呼和浩特",广西卫视
-http://1.28.111.135:9901/tsfile/live/1050_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="45主機-内蒙古呼和浩特",江苏卫视
-http://1.28.111.135:9901/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" group-title="45主機-内蒙古呼和浩特",江西卫视
-http://1.28.111.135:9901/tsfile/live/1058_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" group-title="45主機-内蒙古呼和浩特",河北卫视
-http://1.28.111.135:9901/tsfile/live/1053_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="45主機-内蒙古呼和浩特",浙江卫视
-http://1.28.111.135:9901/tsfile/live/1038_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" group-title="45主機-内蒙古呼和浩特",湖北卫视
-http://1.28.111.135:9901/tsfile/live/1040_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="45主機-内蒙古呼和浩特",湖南卫视
-http://1.28.111.135:9901/tsfile/live/1041_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-内蒙古呼和浩特",蒙古语卫视
-http://1.28.111.135:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" group-title="45主機-内蒙古呼和浩特",贵州卫视
-http://1.28.111.135:9901/tsfile/live/1044_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" group-title="45主機-内蒙古呼和浩特",辽宁卫视
-http://1.28.111.135:9901/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" group-title="45主機-内蒙古呼和浩特",重庆卫视
-http://1.28.111.135:9901/tsfile/live/1057_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" group-title="45主機-内蒙古呼和浩特",陕西卫视
-http://1.28.111.135:9901/tsfile/live/1059_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" group-title="45主機-内蒙古呼和浩特",青海卫视
-http://1.28.111.135:9901/tsfile/live/1061_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="45主機-内蒙古呼和浩特",黑龙江卫视
-http://1.28.111.135:9901/tsfile/live/1049_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="IPTV野外" tvg-name="IPTV野外" group-title="45主機-内蒙古呼和浩特",IPTV野外
-http://1.28.111.135:9901/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="1258" tvg-name="东方财经" group-title="45主機-内蒙古呼和浩特",东方财经
-http://1.28.111.135:9901/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-内蒙古呼和浩特",全实记
-http://1.28.111.135:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="内蒙古经济生活" tvg-name="内蒙古经济生活" group-title="45主機-内蒙古呼和浩特",内蒙古经济生活
-http://1.28.111.135:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="1186" tvg-name="内蒙新闻综合" group-title="45主機-内蒙古呼和浩特",内蒙新闻综合
-http://1.28.111.135:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="动作影院" tvg-name="动作影院" group-title="45主機-内蒙古呼和浩特",动作影院
-http://1.28.111.135:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="67" tvg-name="卡酷动画" group-title="45主機-内蒙古呼和浩特",卡酷动画
-http://1.28.111.135:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-内蒙古呼和浩特",呼和浩特影视娱乐
-http://1.28.111.135:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-内蒙古呼和浩特",呼和浩特新闻综合
-http://1.28.111.135:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-内蒙古呼和浩特",呼和浩特都市生活
-http://1.28.111.135:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="喜剧影院" tvg-name="喜剧影院" group-title="45主機-内蒙古呼和浩特",喜剧影院
-http://1.28.111.135:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="地理" tvg-name="地理" group-title="45主機-内蒙古呼和浩特",地理
-http://1.28.111.135:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="墨宝" tvg-name="墨宝" group-title="45主機-内蒙古呼和浩特",墨宝
-http://1.28.111.135:9901/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-内蒙古呼和浩特",家庭影院
-http://1.28.111.135:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-内蒙古呼和浩特",少儿
-http://1.28.111.135:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-内蒙古呼和浩特",急速汽车
-http://1.28.111.135:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="收视指南" tvg-name="收视指南" group-title="45主機-内蒙古呼和浩特",收视指南
-http://1.28.111.135:9901/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-内蒙古呼和浩特",文体娱乐
-http://1.28.111.135:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-内蒙古呼和浩特",星影剧场
-http://1.28.111.135:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="经典电影" tvg-name="经典电影" group-title="45主機-内蒙古呼和浩特",经典电影
-http://1.28.111.135:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="69" tvg-name="金鹰卡通" group-title="45主機-内蒙古呼和浩特",金鹰卡通
-http://1.28.111.135:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-山东青岛",CCTV1
-http://124.129.78.63:9901/tsfile/live/0002_2.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" group-title="45主機-山东青岛",CCTV2
-http://124.129.78.63:9901/tsfile/live/0002_3.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" group-title="45主機-山东青岛",CCTV3
-http://124.129.78.63:9901/tsfile/live/0002_4.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" group-title="45主機-山东青岛",CCTV4
-http://124.129.78.63:9901/tsfile/live/0002_5.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" group-title="45主機-山东青岛",CCTV5
-http://124.129.78.63:9901/tsfile/live/0002_6.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" group-title="45主機-山东青岛",CCTV5+
-http://124.129.78.63:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" group-title="45主機-山东青岛",CCTV6
-http://124.129.78.63:9901/tsfile/live/0002_7.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" group-title="45主機-山东青岛",CCTV7军事农业
-http://124.129.78.63:9901/tsfile/live/0002_8.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" group-title="45主機-山东青岛",CCTV8
-http://124.129.78.63:9901/tsfile/live/0002_9.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" group-title="45主機-山东青岛",CCTV9
-http://124.129.78.63:9901/tsfile/live/0002_10.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" group-title="45主機-山东青岛",CCTV10
-http://124.129.78.63:9901/tsfile/live/0002_11.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" group-title="45主機-山东青岛",CCTV11
-http://124.129.78.63:9901/tsfile/live/0002_12.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" group-title="45主機-山东青岛",CCTV12
-http://124.129.78.63:9901/tsfile/live/0002_13.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" group-title="45主機-山东青岛",CCTV13
-http://124.129.78.63:9901/tsfile/live/0002_14.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" group-title="45主機-山东青岛",CCTV14
-http://124.129.78.63:9901/tsfile/live/0002_15.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" group-title="45主機-山东青岛",CCTV15
-http://124.129.78.63:9901/tsfile/live/0002_16.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-山东青岛",BTV北京卫视
-http://124.129.78.63:9901/tsfile/live/0002_61.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" group-title="45主機-山东青岛",三沙卫视
-http://124.129.78.63:9901/tsfile/live/0002_60.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" group-title="45主機-山东青岛",东南卫视
-http://124.129.78.63:9901/tsfile/live/0002_31.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" group-title="45主機-山东青岛",东南卫视
-http://124.129.78.63:9901/tsfile/live/0002_57.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="45主機-山东青岛",东方卫视
-http://124.129.78.63:9901/tsfile/live/0002_20.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="45主機-山东青岛",东方卫视
-http://124.129.78.63:9901/tsfile/live/0002_59.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" group-title="45主機-山东青岛",兵团卫视
-http://124.129.78.63:9901/tsfile/live/0002_44.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" group-title="45主機-山东青岛",内蒙古卫视
-http://124.129.78.63:9901/tsfile/live/0002_43.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="陕西农林卫视" tvg-name="陕西农林卫视" group-title="45主機-山东青岛",农林卫视
-http://124.129.78.63:9901/tsfile/live/0002_45.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" group-title="45主機-山东青岛",北京卫视
-http://124.129.78.63:9901/tsfile/live/0002_22.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" group-title="45主機-山东青岛",吉林卫视
-http://124.129.78.63:9901/tsfile/live/0002_37.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" group-title="45主機-山东青岛",四川卫视
-http://124.129.78.63:9901/tsfile/live/0002_32.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" group-title="45主機-山东青岛",天津卫视
-http://124.129.78.63:9901/tsfile/live/0002_64.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" group-title="45主機-山东青岛",宁夏卫视
-http://124.129.78.63:9901/tsfile/live/0002_39.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="45主機-山东青岛",安徽卫视
-http://124.129.78.63:9901/tsfile/live/0002_23.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="45主機-山东青岛",安徽卫视
-http://124.129.78.63:9901/tsfile/live/0002_62.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="45主機-山东青岛",山东卫视
-http://124.129.78.63:9901/tsfile/live/0002_17.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="45主機-山东青岛",山东卫视
-http://124.129.78.63:9901/tsfile/live/0002_56.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" group-title="45主機-山东青岛",山西卫视
-http://124.129.78.63:9901/tsfile/live/0002_34.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" group-title="45主機-山东青岛",广东卫视
-http://124.129.78.63:9901/tsfile/live/0002_26.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" group-title="45主機-山东青岛",新疆卫视
-http://124.129.78.63:9901/tsfile/live/0002_42.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="37" tvg-name="旅游卫视" group-title="45主機-山东青岛",旅游卫视
-http://124.129.78.63:9901/tsfile/live/0002_36.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="45主機-山东青岛",江苏卫视
-http://124.129.78.63:9901/tsfile/live/0002_21.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" group-title="45主機-山东青岛",江西卫视
-http://124.129.78.63:9901/tsfile/live/0002_29.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" group-title="45主機-山东青岛",河南卫视
-http://124.129.78.63:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="45主機-山东青岛",浙江卫视
-http://124.129.78.63:9901/tsfile/live/0002_19.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="45主機-山东青岛",浙江卫视
-http://124.129.78.63:9901/tsfile/live/0002_58.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" group-title="45主機-山东青岛",深圳卫视
-http://124.129.78.63:9901/tsfile/live/0002_24.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" group-title="45主機-山东青岛",湖北卫视
-http://124.129.78.63:9901/tsfile/live/0002_25.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" group-title="45主機-山东青岛",湖北卫视
-http://124.129.78.63:9901/tsfile/live/0002_65.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="45主機-山东青岛",湖南卫视
-http://124.129.78.63:9901/tsfile/live/0002_18.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" group-title="45主機-山东青岛",甘肃卫视
-http://124.129.78.63:9901/tsfile/live/0002_38.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" group-title="45主機-山东青岛",西藏卫视
-http://124.129.78.63:9901/tsfile/live/0002_41.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" group-title="45主機-山东青岛",贵州卫视
-http://124.129.78.63:9901/tsfile/live/0002_33.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" group-title="45主機-山东青岛",辽宁卫视
-http://124.129.78.63:9901/tsfile/live/0002_27.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" group-title="45主機-山东青岛",辽宁卫视
-http://124.129.78.63:9901/tsfile/live/0002_67.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" group-title="45主機-山东青岛",重庆卫视
-http://124.129.78.63:9901/tsfile/live/0002_30.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" group-title="45主機-山东青岛",陕西卫视
-http://124.129.78.63:9901/tsfile/live/0002_35.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" group-title="45主機-山东青岛",青海卫视
-http://124.129.78.63:9901/tsfile/live/0002_40.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="45主機-山东青岛",黑龙江卫视
-http://124.129.78.63:9901/tsfile/live/0002_28.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-山东青岛",BTVKAKU少儿卡酷动画
-http://124.129.78.63:9901/tsfile/live/0002_47.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" group-title="45主機-山东青岛",CETV1中国教育1
-http://124.129.78.63:9901/tsfile/live/0002_46.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CETV2" tvg-name="CETV2" group-title="45主機-山东青岛",CETV2
-http://124.129.78.63:9901/tsfile/live/0002_51.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" group-title="45主機-山东青岛",CHC动作电影
-http://124.129.78.63:9901/tsfile/live/0002_68.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-山东青岛",QTV1
-http://124.129.78.63:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-山东青岛",QTV3
-http://124.129.78.63:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-山东青岛",QTV4
-http://124.129.78.63:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-山东青岛",QTV6
-http://124.129.78.63:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="中学生" tvg-name="中学生" group-title="45主機-山东青岛",中学生
-http://124.129.78.63:9901/tsfile/live/0002_66.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="1677" tvg-name="发现之旅" group-title="45主機-山东青岛",发现之旅
-http://124.129.78.63:9901/tsfile/live/0002_63.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="山东农科" tvg-name="山东农科" group-title="45主機-山东青岛",山东农科
-http://124.129.78.63:9901/tsfile/live/0002_55.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="732" tvg-name="山东少儿" group-title="45主機-山东青岛",山东少儿
-http://124.129.78.63:9901/tsfile/live/0002_54.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-山东青岛",山东居家购物
-http://124.129.78.63:9901/tsfile/live/0002_52.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="山东教育" tvg-name="山东教育" group-title="45主機-山东青岛",山东教育
-http://124.129.78.63:9901/tsfile/live/0002_50.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="山东新闻" tvg-name="山东新闻" group-title="45主機-山东青岛",山东新闻
-http://124.129.78.63:9901/tsfile/live/0002_53.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="山东综艺" tvg-name="山东综艺" group-title="45主機-山东青岛",山东综艺
-http://124.129.78.63:9901/tsfile/live/0002_49.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-山东青岛",海看教育
-http://124.129.78.63:9901/tsfile/live/0002_69.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-山东青岛",海看演艺
-http://124.129.78.63:9901/tsfile/live/0002_70.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="45主機-山东青岛",炫动卡通
-http://124.129.78.63:9901/tsfile/live/0002_48.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="45主機-福建莆田",央视频会员频道登录教程
 http://120.33.232.246:5000/assets/ysp-login-guide.mp4
 #EXTINF:-1 group-title="45主機-福建莆田",「来源于网络」频道添加教程
@@ -2499,309 +2053,135 @@ http://120.33.232.246:5000/relay/xjtv-7.m3u8
 http://120.33.232.246:5000/proxy/kankanews-10.m3u8
 #EXTINF:-1 group-title="45主機-福建莆田",World Poker Tour
 http://120.33.232.246:5000/relay/cp-0ba1041eefc642cf.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",西甲希望之星 巴黎圣日耳曼vs尤文图斯 全场回放 02:25
-http://120.33.232.246:5000/970899040
-#EXTINF:-1 group-title="45主機-福建莆田",英超 托特纳姆热刺VS布莱顿 全场回放（石庆圣、李彦、姚安妮） 03:25
-http://120.33.232.246:5000/970902631
-#EXTINF:-1 group-title="45主機-福建莆田",英超 托特纳姆热刺VS布莱顿 全场回放（AI智慧观赛） 03:25
-http://120.33.232.246:5000/970902600
-#EXTINF:-1 group-title="45主機-福建莆田",英超 托特纳姆热刺VS布莱顿 全场回放（智能解说） 03:25
-http://120.33.232.246:5000/970902621
-#EXTINF:-1 group-title="45主機-福建莆田",英超 赫尔城VS利兹联 全场回放（兰子非） 03:25
-http://120.33.232.246:5000/970902384
-#EXTINF:-1 group-title="45主機-福建莆田",英超 赫尔城VS利兹联 全场回放（AI智能观赛） 03:25
-http://120.33.232.246:5000/970902480
-#EXTINF:-1 group-title="45主機-福建莆田",英超 赫尔城VS利兹联 全场回放（智能解说） 03:25
-http://120.33.232.246:5000/970902523
-#EXTINF:-1 group-title="45主機-福建莆田",英超 埃弗顿VS曼城 全场回放（詹俊、张路、李子琪） 04:10
-http://120.33.232.246:5000/970903213
-#EXTINF:-1 group-title="45主機-福建莆田",英超 埃弗顿VS曼城 全场回放（AI智慧观赛） 04:10
-http://120.33.232.246:5000/970903179
-#EXTINF:-1 group-title="45主機-福建莆田",英超 埃弗顿VS曼城 全场回放（智能解说） 04:10
-http://120.33.232.246:5000/970903149
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 步行者VS快船 全场回放（刘芳宇） 07:55
-http://120.33.232.246:5000/970910026
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 步行者VS快船 全场回放（英文原声） 07:55
-http://120.33.232.246:5000/970909876
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 黄蜂VS魔术 全场回放（李嘉伟） 07:55
-http://120.33.232.246:5000/970913113
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 黄蜂VS魔术 全场回放（英文原声） 07:55
-http://120.33.232.246:5000/970909864
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 老鹰VS公牛 全场回放（吴博文） 07:55
-http://120.33.232.246:5000/970909788
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 老鹰VS公牛 全场回放（英文原声） 07:55
-http://120.33.232.246:5000/970909515
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 独行侠VS热火 全场回放（邵化谦、马健、季孟年、裴优） 08:55
-http://120.33.232.246:5000/970912844
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 独行侠VS热火 全场回放（英文原声） 08:55
-http://120.33.232.246:5000/970913005
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 灰熊VS马刺 全场回放（王晓晨） 08:55
-http://120.33.232.246:5000/970912277
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 灰熊VS马刺 全场回放（周赫） 08:55
-http://120.33.232.246:5000/970912444
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 灰熊VS马刺 全场回放（英文原声） 08:55
-http://120.33.232.246:5000/970912867
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 雷霆VS雄鹿 全场回放（盛哲） 08:55
-http://120.33.232.246:5000/970911900
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 雷霆VS雄鹿 全场回放（英文原声） 08:55
-http://120.33.232.246:5000/970911817
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 雷霆VS雄鹿 全场回放（AI字幕） 08:55
-http://120.33.232.246:5000/970912209
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 国王VS76人 全场回放（王冠证、于德豪、郭维盛、魏欣怡） 10:55
-http://120.33.232.246:5000/970916308
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 国王VS76人 全场回放（英文原声） 10:55
-http://120.33.232.246:5000/970916286
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 国王VS76人 全场回放（AI字幕） 10:55
-http://120.33.232.246:5000/970916154
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 开拓者VS篮网 全场回放（姜帆、闫宇峰） 10:55
-http://120.33.232.246:5000/970916644
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 开拓者VS篮网 全场回放（英文原声） 10:55
-http://120.33.232.246:5000/970916392
-#EXTINF:-1 group-title="45主機-福建莆田",NBA经典赛事 NBA精彩重播：火箭vs湖人 全场回放（杨健、巩晓彬、周鹏、秋童） 18:00
-http://120.33.232.246:5000/970917354
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 湖人VS火箭 全场回放（朱立宇） 11:25
-http://120.33.232.246:5000/970917729
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 湖人VS火箭 全场回放（洪荒） 11:25
-http://120.33.232.246:5000/970917423
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 湖人VS火箭 全场回放（英文原声） 11:25
-http://120.33.232.246:5000/970917963
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 湖人VS火箭 全场回放（AI字幕） 11:25
-http://120.33.232.246:5000/970918293
-#EXTINF:-1 group-title="45主機-福建莆田",美网 精彩回顾：郑钦文 vs 斯瓦泰克 【回放】斯瓦泰克0-2郑钦文（詹俊、胡力涛） 12:00
-http://120.33.232.246:5000/967410134
-#EXTINF:-1 group-title="45主機-福建莆田",CBA经典赛事 23-24赛季半决赛G3 辽粤大战 全场回放（连睿、周鹏、杨健、陈正昊） 13:00
-http://120.33.232.246:5000/910805202
-#EXTINF:-1 group-title="45主機-福建莆田",日本B联赛 大阪埃维萨VS北海道风神 26/27赛季日本B联赛常规赛全场回放：大阪埃维萨vs北海道风神（赛场原声）（20261230） 13:05
-http://120.33.232.246:5000/970923113
-#EXTINF:-1 group-title="45主機-福建莆田",日本B联赛 滋贺湖星VS京都汉纳利兹 全场回放（赛场原声） 13:05
-http://120.33.232.246:5000/970922852
-#EXTINF:-1 group-title="45主機-福建莆田",日本B联赛 名古屋钻石海豚VS岛根须佐之男魔术 26/27赛季日本B联赛常规赛全场回放：名古屋钻石海豚vs岛根须佐之男魔术（赛场原声） 13:05
-http://120.33.232.246:5000/970923013
-#EXTINF:-1 group-title="45主機-福建莆田",日本B联赛 信州勇士VS川崎雷霆勇者 26/27赛季日本B联赛常规赛全场回放：信州勇士vs川崎雷霆勇者（赛场原声）（20261230） 13:05
-http://120.33.232.246:5000/970923119
-#EXTINF:-1 group-title="45主機-福建莆田",日本B联赛 富山松鸡VS三远新凤凰 26/27赛季日本B联赛常规赛全场回放：富山松鸡vs三远新凤凰（赛场原声）（20261230） 13:05
-http://120.33.232.246:5000/970923919
-#EXTINF:-1 group-title="45主機-福建莆田",CBA经典赛事 2023-2024赛季半决赛G4 辽粤大战 全场回放（连睿、周鹏、杨健、陈正昊） 15:30
-http://120.33.232.246:5000/911079491
-#EXTINF:-1 group-title="45主機-福建莆田",WTA 精彩回顾：郑钦文 vs 米契奇 【回放】米契奇0-2郑钦文 16:00
-http://120.33.232.246:5000/966210186
-#EXTINF:-1 group-title="45主機-福建莆田",WTA 精彩回顾：郑钦文 vs 马内罗 【回放】郑钦文2-0马内罗 18:00
-http://120.33.232.246:5000/966173580
-#EXTINF:-1 group-title="45主機-福建莆田",WCBA 广东奥普特VS四川远达美乐 全场回放 19:20
-http://120.33.232.246:5000/970932825
-#EXTINF:-1 group-title="45主機-福建莆田",WCBA 石家庄英励VS江苏南钢 全场回放（赛场原声） 19:20
-http://120.33.232.246:5000/970930252
-#EXTINF:-1 group-title="45主機-福建莆田",WCBA 石家庄英励VS江苏南钢 全场回放（官方解说） 19:20
-http://120.33.232.246:5000/970932574
-#EXTINF:-1 group-title="45主機-福建莆田",WCBA 晋江众腾VS陕西榆林天泽 全场回放（赛场原声） 19:20
-http://120.33.232.246:5000/970931638
-#EXTINF:-1 group-title="45主機-福建莆田",WCBA 厦门银行VS贵州三力 全场回放（赛场原声） 19:20
-http://120.33.232.246:5000/970930872
-#EXTINF:-1 group-title="45主機-福建莆田",WCBA 浙江稠州银行VS广西中桂金海 全场回放（赛场原声） 19:20
-http://120.33.232.246:5000/970932431
-#EXTINF:-1 group-title="45主機-福建莆田",CUBAL 广东工业大学VS广州商学院 全场回放 19:00
-http://120.33.232.246:5000/970932628
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 天津先行者VS南京同曦宙光 全场回放（吴博文） 19:25
-http://120.33.232.246:5000/970929924
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 天津先行者VS南京同曦宙光 全场回放（荣浩达） 19:25
-http://120.33.232.246:5000/970930200
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 天津先行者VS南京同曦宙光 全场回放（王港） 19:25
-http://120.33.232.246:5000/970930077
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 天津先行者VS南京同曦宙光 全场回放（赛场原声） 19:25
-http://120.33.232.246:5000/970930093
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 广州智都集团VS北京首钢 全场回放（孙博、孙悦） 19:25
-http://120.33.232.246:5000/970929877
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 广州智都集团VS北京首钢 全场回放（张泽欣） 19:25
-http://120.33.232.246:5000/970929664
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 广州智都集团VS北京首钢 全场回放（刘芳宇） 19:25
-http://120.33.232.246:5000/970929687
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 广州智都集团VS北京首钢 全场回放（赛场原声） 19:25
-http://120.33.232.246:5000/970932542
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 四川锦城VS山东高速 全场回放（李天宇、于德豪、徐咏、王羽希） 19:25
-http://120.33.232.246:5000/970930007
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 四川锦城VS山东高速 全场回放（字诚） 19:25
-http://120.33.232.246:5000/970930110
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 四川锦城VS山东高速 全场回放（罗森） 19:25
-http://120.33.232.246:5000/970930175
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 四川锦城VS山东高速 全场回放（赛场原声） 19:25
-http://120.33.232.246:5000/970930235
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 青岛崂山啤酒VS上海久事 全场回放（连睿、霍楠、裴优） 19:25
-http://120.33.232.246:5000/970929758
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 青岛崂山啤酒VS上海久事 全场回放（刘沛元） 19:25
-http://120.33.232.246:5000/970929569
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 青岛崂山啤酒VS上海久事 全场回放（薛思佳） 19:25
-http://120.33.232.246:5000/970929703
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 青岛崂山啤酒VS上海久事 全场回放（赛场原声） 19:25
-http://120.33.232.246:5000/970931626
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 山西汾酒VS北京控股 全场回放（周鹏、杜锋、巩晓彬、拜月宁） 19:25
-http://120.33.232.246:5000/970931172
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 山西汾酒VS北京控股 全场回放（侯向锋） 19:25
-http://120.33.232.246:5000/970931489
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 山西汾酒VS北京控股 全场回放（周赫） 19:25
-http://120.33.232.246:5000/970931490
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 浙江浙商证券VS长白山恩都里 全场回放（蔡凯臣） 19:25
-http://120.33.232.246:5000/970929398
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 浙江浙商证券VS长白山恩都里 全场回放（郭知昊） 19:25
-http://120.33.232.246:5000/970929713
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 浙江浙商证券VS长白山恩都里 全场回放（房峰浩） 19:25
-http://120.33.232.246:5000/970929613
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 浙江浙商证券VS长白山恩都里 全场回放（赛场原声） 19:25
-http://120.33.232.246:5000/970929523
-#EXTINF:-1 group-title="45主機-福建莆田",WCBA 新疆天山VS山东赤水河酒 全场回放（官方解说） 19:50
-http://120.33.232.246:5000/970931706
-#EXTINF:-1 group-title="45主機-福建莆田",WCBA 新疆天山VS山东赤水河酒 全场回放（赛场原声） 19:50
-http://120.33.232.246:5000/970932415
-#EXTINF:-1 group-title="45主機-福建莆田",CBA经典赛事 2023-2024赛季半决赛G5 辽粤大战 解说 21:30
-http://120.33.232.246:5000/970815806
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 《球你别说了》勇士重磅交易！追梦&浓眉互换东家！ 全场回放 21:30
-http://120.33.232.246:5000/970931298
-#EXTINF:-1 group-title="45主機-福建莆田",国际马联场地障碍世界杯 国际马联场地障碍世界杯西欧联赛比利时米赫伦站 尹少坤 21:45
-http://120.33.232.246:5000/970512739
-#EXTINF:-1 group-title="45主機-福建莆田",英超 纽卡斯尔联VS诺丁汉森林 郭灿亮 03:15
-http://120.33.232.246:5000/970692252
-#EXTINF:-1 group-title="45主機-福建莆田",英超 纽卡斯尔联VS诺丁汉森林 英文原声 03:15
-http://120.33.232.246:5000/970692239
-#EXTINF:-1 group-title="45主機-福建莆田",英超 纽卡斯尔联VS诺丁汉森林 赛场原声 03:15
-http://120.33.232.246:5000/970692231
-#EXTINF:-1 group-title="45主機-福建莆田",英超 曼联VS桑德兰 娄一晨 刘越 邵凌霄 03:00
-http://120.33.232.246:5000/970691826
-#EXTINF:-1 group-title="45主機-福建莆田",英超 曼联VS桑德兰 江忠德 03:15
-http://120.33.232.246:5000/970691797
-#EXTINF:-1 group-title="45主機-福建莆田",英超 曼联VS桑德兰 英文原声 03:15
-http://120.33.232.246:5000/970691756
-#EXTINF:-1 group-title="45主機-福建莆田",英超 曼联VS桑德兰 赛场原声 03:15
-http://120.33.232.246:5000/970691741
-#EXTINF:-1 group-title="45主機-福建莆田",英超 曼联VS桑德兰 洪荒 03:15
-http://120.33.232.246:5000/970691786
-#EXTINF:-1 group-title="45主機-福建莆田",英超 曼联VS桑德兰 陈渤胄 03:15
-http://120.33.232.246:5000/970691765
-#EXTINF:-1 group-title="45主機-福建莆田",英超 曼联VS桑德兰 智能解说 03:25
-http://120.33.232.246:5000/970733044
-#EXTINF:-1 group-title="45主機-福建莆田",英超 富勒姆VS阿森纳 颜强 徐阳 李子琪 03:00
-http://120.33.232.246:5000/970691841
-#EXTINF:-1 group-title="45主機-福建莆田",英超 富勒姆VS阿森纳 英文原声 03:15
-http://120.33.232.246:5000/970691861
-#EXTINF:-1 group-title="45主機-福建莆田",英超 富勒姆VS阿森纳 赛场原声 03:15
-http://120.33.232.246:5000/970691883
-#EXTINF:-1 group-title="45主機-福建莆田",英超 富勒姆VS阿森纳 智能字幕 03:15
-http://120.33.232.246:5000/970691906
-#EXTINF:-1 group-title="45主機-福建莆田",英超 水晶宫VS伯恩茅斯 黄航 03:15
-http://120.33.232.246:5000/970691822
-#EXTINF:-1 group-title="45主機-福建莆田",英超 水晶宫VS伯恩茅斯 英文原声 03:15
-http://120.33.232.246:5000/970691811
-#EXTINF:-1 group-title="45主機-福建莆田",英超 水晶宫VS伯恩茅斯 赛场原声 03:15
-http://120.33.232.246:5000/970691790
-#EXTINF:-1 group-title="45主機-福建莆田",英超 考文垂VS布伦特福德 刘焕 03:15
-http://120.33.232.246:5000/970692195
-#EXTINF:-1 group-title="45主機-福建莆田",英超 考文垂VS布伦特福德 英文原声 03:15
-http://120.33.232.246:5000/970692144
-#EXTINF:-1 group-title="45主機-福建莆田",英超 考文垂VS布伦特福德 赛场原声 03:15
-http://120.33.232.246:5000/970692127
-#EXTINF:-1 group-title="45主機-福建莆田",英超 伊普斯维奇VS切尔西 苏东 贺宇 程思钦 03:45
-http://120.33.232.246:5000/970691927
-#EXTINF:-1 group-title="45主機-福建莆田",英超 伊普斯维奇VS切尔西 英文原声 04:00
-http://120.33.232.246:5000/970691908
-#EXTINF:-1 group-title="45主機-福建莆田",英超 伊普斯维奇VS切尔西 赛场原声 04:00
-http://120.33.232.246:5000/970691891
-#EXTINF:-1 group-title="45主機-福建莆田",英超 阿斯顿维拉VS利物浦 詹俊 张路 林梦鸽 03:45
-http://120.33.232.246:5000/970691977
-#EXTINF:-1 group-title="45主機-福建莆田",英超 阿斯顿维拉VS利物浦 4K赛场原声 04:00
-http://120.33.232.246:5000/970692059
-#EXTINF:-1 group-title="45主機-福建莆田",英超 阿斯顿维拉VS利物浦 球星视角 04:05
-http://120.33.232.246:5000/970731234
-#EXTINF:-1 group-title="45主機-福建莆田",英超 阿斯顿维拉VS利物浦 英文原声 04:00
-http://120.33.232.246:5000/970691981
-#EXTINF:-1 group-title="45主機-福建莆田",英超 阿斯顿维拉VS利物浦 Xtra数据视角 04:05
-http://120.33.232.246:5000/970731259
-#EXTINF:-1 group-title="45主機-福建莆田",英超 阿斯顿维拉VS利物浦 智能字幕 04:00
-http://120.33.232.246:5000/970692024
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 活塞VS鹈鹕 宋俊潼 07:55
-http://120.33.232.246:5000/970757925
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 活塞VS鹈鹕 英文原声 07:55
-http://120.33.232.246:5000/970757886
-#EXTINF:-1 group-title="45主機-福建莆田",咪咕体育日报 undefined 咪咕体育日报 第288期 08:00
-http://120.33.232.246:5000/969920976
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 猛龙VS奇才 王琰博 08:25
-http://120.33.232.246:5000/970758114
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 猛龙VS奇才 英文原声 08:25
-http://120.33.232.246:5000/970758033
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 公牛VS凯尔特人 吴博文 08:55
-http://120.33.232.246:5000/970758274
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 公牛VS凯尔特人 英文原声 08:55
-http://120.33.232.246:5000/970758239
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 爵士VS尼克斯 刘芳宇 09:55
-http://120.33.232.246:5000/970757057
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 爵士VS尼克斯 英文原声 09:55
-http://120.33.232.246:5000/970756979
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 太阳VS76人 李天宇 殷文玉 徐咏 09:30
-http://120.33.232.246:5000/970756153
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 太阳VS76人 英文原声 09:55
-http://120.33.232.246:5000/970756078
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 太阳VS76人 智能字幕 09:55
-http://120.33.232.246:5000/970756667
-#EXTINF:-1 group-title="45主機-福建莆田",BWF 经典回顾-2026汤杯1/4决赛 中国VS马来西亚 伪直播 10:00
-http://120.33.232.246:5000/970778833
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 勇士VS火箭 周鹏 杜锋 巩晓彬 10:30
-http://120.33.232.246:5000/970758323
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 勇士VS火箭 莫俊祺 10:55
-http://120.33.232.246:5000/970758278
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 勇士VS火箭 洪荒 10:55
-http://120.33.232.246:5000/970757927
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 勇士VS火箭 英文原声 10:55
-http://120.33.232.246:5000/970757859
-#EXTINF:-1 group-title="45主機-福建莆田",NBA 勇士VS火箭 智能字幕 10:55
-http://120.33.232.246:5000/970758025
-#EXTINF:-1 group-title="45主機-福建莆田",WTA 精彩回顾：郑钦文 vs 肯宁 中文解说 12:00
-http://120.33.232.246:5000/970765387
-#EXTINF:-1 group-title="45主機-福建莆田",WTA 精彩回顾：郑钦文 vs 肯宁 赛场原声 12:00
-http://120.33.232.246:5000/970765405
-#EXTINF:-1 group-title="45主機-福建莆田",CBA经典赛事 2021-2022赛季半决赛G1 辽粤大战 伪直播 13:00
-http://120.33.232.246:5000/970815808
-#EXTINF:-1 group-title="45主機-福建莆田",WTA 精彩回顾：郑钦文 vs 凯斯 中文解说 14:30
-http://120.33.232.246:5000/970765435
-#EXTINF:-1 group-title="45主機-福建莆田",WTA 精彩回顾：郑钦文 vs 凯斯 赛场原声 14:30
-http://120.33.232.246:5000/970765442
-#EXTINF:-1 group-title="45主機-福建莆田",CBA经典赛事 中国篮球放映室：2021-2022赛季半决赛G2 辽粤大战 伪直播 15:30
-http://120.33.232.246:5000/970815813
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 《篮色狂想》年终特辑 篮色狂想 17:00
-http://120.33.232.246:5000/970852537
-#EXTINF:-1 group-title="45主機-福建莆田",WTA 精彩回顾：郑钦文 vs 肯宁 中文解说 18:00
-http://120.33.232.246:5000/970765453
-#EXTINF:-1 group-title="45主機-福建莆田",WTA 精彩回顾：郑钦文 vs 肯宁 赛场原声 18:00
-http://120.33.232.246:5000/970765466
-#EXTINF:-1 group-title="45主機-福建莆田",斯诺克 斯诺克经典重映：2025世锦赛决赛赵心童vs马克·威廉姆斯（第四阶段） 第四阶段 19:00
-http://120.33.232.246:5000/970815005
-#EXTINF:-1 group-title="45主機-福建莆田",WCBA 合肥文旅VS山西竹叶青酒 解说 19:20
-http://120.33.232.246:5000/970205752
-#EXTINF:-1 group-title="45主機-福建莆田",WCBA 合肥文旅VS山西竹叶青酒 赛场原声 19:20
-http://120.33.232.246:5000/970205765
-#EXTINF:-1 group-title="45主機-福建莆田",WCBA 大连文体旅VS武汉盛帆黄鹤 赛场原声 19:20
-http://120.33.232.246:5000/970205822
-#EXTINF:-1 group-title="45主機-福建莆田",WCBA 河南豫光金铅VS上海浦发银行 解说 19:20
-http://120.33.232.246:5000/970205838
-#EXTINF:-1 group-title="45主機-福建莆田",WCBA 河南豫光金铅VS上海浦发银行 赛场原声 19:20
-http://120.33.232.246:5000/970205872
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 浙江稠州金租VS福建晋江文旅 庄宁宇 刘维伟 刘炜 18:45
-http://120.33.232.246:5000/970852376
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 浙江稠州金租VS福建晋江文旅 金哲豪 19:25
-http://120.33.232.246:5000/970852412
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 浙江稠州金租VS福建晋江文旅 刘时 19:25
-http://120.33.232.246:5000/970852419
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 浙江稠州金租VS福建晋江文旅 赛场原声 19:25
-http://120.33.232.246:5000/970852431
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 广东东阳光VS辽宁本钢 杨健 杜锋 杨鸣 17:00
-http://120.33.232.246:5000/970852577
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 广东东阳光VS辽宁本钢 锋鸣专属视角 17:00
-http://120.33.232.246:5000/970852561
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 广东东阳光VS辽宁本钢 邵化谦 于德豪 季孟年 17:00
-http://120.33.232.246:5000/970852600
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 广东东阳光VS辽宁本钢 莫俊祺 19:50
-http://120.33.232.246:5000/970852611
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 广东东阳光VS辽宁本钢 哈秋 19:50
-http://120.33.232.246:5000/970852620
-#EXTINF:-1 group-title="45主機-福建莆田",CBA 广东东阳光VS辽宁本钢 赛场原声 19:50
-http://120.33.232.246:5000/970852622
-#EXTINF:-1 group-title="45主機-福建莆田",CBA经典赛事 中国篮球放映室：2021-2022赛季半决赛G3 辽粤大战 伪直播 21:30
+#EXTINF:-1 group-title="45主機-福建莆田",英超 纽卡斯尔联VS诺丁汉森林 全场回放（郭灿亮） 03:15
+http://120.33.232.246:5000/970939582
+#EXTINF:-1 group-title="45主機-福建莆田",英超 纽卡斯尔联VS诺丁汉森林 全场回放（AI智慧观赛） 03:15
+http://120.33.232.246:5000/970939541
+#EXTINF:-1 group-title="45主機-福建莆田",英超 纽卡斯尔联VS诺丁汉森林 全场回放（英文原声） 03:15
+http://120.33.232.246:5000/970942403
+#EXTINF:-1 group-title="45主機-福建莆田",英超 曼联VS桑德兰 全场回放（娄一晨、刘越、邵凌霄） 03:25
+http://120.33.232.246:5000/970939997
+#EXTINF:-1 group-title="45主機-福建莆田",英超 曼联VS桑德兰 全场回放（江忠德） 03:25
+http://120.33.232.246:5000/970939875
+#EXTINF:-1 group-title="45主機-福建莆田",英超 曼联VS桑德兰 全场回放（陈渤胄） 03:25
+http://120.33.232.246:5000/970939937
+#EXTINF:-1 group-title="45主機-福建莆田",英超 曼联VS桑德兰 全场回放（洪荒） 03:25
+http://120.33.232.246:5000/970939931
+#EXTINF:-1 group-title="45主機-福建莆田",英超 曼联VS桑德兰 全场回放（AI智慧观赛） 03:25
+http://120.33.232.246:5000/970940119
+#EXTINF:-1 group-title="45主機-福建莆田",英超 曼联VS桑德兰 全场回放（智能解说） 03:25
+http://120.33.232.246:5000/970940100
+#EXTINF:-1 group-title="45主機-福建莆田",英超 曼联VS桑德兰 全场回放（英文原声） 03:25
+http://120.33.232.246:5000/970941472
+#EXTINF:-1 group-title="45主機-福建莆田",英超 富勒姆VS阿森纳 全场回放（颜强、徐阳、李子琪） 03:15
+http://120.33.232.246:5000/970941941
+#EXTINF:-1 group-title="45主機-福建莆田",英超 富勒姆VS阿森纳 全场回放（智能解说） 03:15
+http://120.33.232.246:5000/970943673
+#EXTINF:-1 group-title="45主機-福建莆田",英超 富勒姆VS阿森纳 全场回放（AI智慧观赛） 03:15
+http://120.33.232.246:5000/970944299
+#EXTINF:-1 group-title="45主機-福建莆田",英超 富勒姆VS阿森纳 全场回放（英文原声） 03:15
+http://120.33.232.246:5000/970944523
+#EXTINF:-1 group-title="45主機-福建莆田",英超 水晶宫VS伯恩茅斯 全场回放（黄航） 03:15
+http://120.33.232.246:5000/970940087
+#EXTINF:-1 group-title="45主機-福建莆田",英超 水晶宫VS伯恩茅斯 全场回放（英文原声） 03:15
+http://120.33.232.246:5000/970941995
+#EXTINF:-1 group-title="45主機-福建莆田",英超 考文垂VS布伦特福德 全场回放（刘焕） 03:15
+http://120.33.232.246:5000/970942409
+#EXTINF:-1 group-title="45主機-福建莆田",英超 考文垂VS布伦特福德 全场回放 03:15
+http://120.33.232.246:5000/970944092
+#EXTINF:-1 group-title="45主機-福建莆田",英超 考文垂VS布伦特福德 全场回放 03:15
+http://120.33.232.246:5000/970944587
+#EXTINF:-1 group-title="45主機-福建莆田",英超 伊普斯维奇VS切尔西 全场回放（苏东、贺宇、程思钦） 04:00
+http://120.33.232.246:5000/970942209
+#EXTINF:-1 group-title="45主機-福建莆田",英超 伊普斯维奇VS切尔西 全场回放（AI智慧观赛） 04:00
+http://120.33.232.246:5000/970941630
+#EXTINF:-1 group-title="45主機-福建莆田",英超 伊普斯维奇VS切尔西 全场回放（英文原声） 04:00
+http://120.33.232.246:5000/970947016
+#EXTINF:-1 group-title="45主機-福建莆田",英超 阿斯顿维拉VS利物浦 全场回放（詹俊、张路、林梦鸽） 04:00
+http://120.33.232.246:5000/970942745
+#EXTINF:-1 group-title="45主機-福建莆田",英超 阿斯顿维拉VS利物浦 全场回放（AI智慧观赛） 04:00
+http://120.33.232.246:5000/970944161
+#EXTINF:-1 group-title="45主機-福建莆田",英超 阿斯顿维拉VS利物浦 全场回放（智能解说） 04:00
+http://120.33.232.246:5000/970944206
+#EXTINF:-1 group-title="45主機-福建莆田",英超 阿斯顿维拉VS利物浦 全场回放（英文原声） 04:00
+http://120.33.232.246:5000/970946423
+#EXTINF:-1 group-title="45主機-福建莆田",NBA 活塞VS鹈鹕 全场回放（宋俊潼） 07:55
+http://120.33.232.246:5000/970950972
+#EXTINF:-1 group-title="45主機-福建莆田",NBA 活塞VS鹈鹕 全场回放（英文原声） 07:55
+http://120.33.232.246:5000/970951072
+#EXTINF:-1 group-title="45主機-福建莆田",NBA 猛龙VS奇才 全场回放（王琰博） 08:25
+http://120.33.232.246:5000/970952722
+#EXTINF:-1 group-title="45主機-福建莆田",NBA 猛龙VS奇才 全场回放（英文原声） 08:25
+http://120.33.232.246:5000/970952530
+#EXTINF:-1 group-title="45主機-福建莆田",NBA 公牛VS凯尔特人 全场回放（吴博文） 08:55
+http://120.33.232.246:5000/970952613
+#EXTINF:-1 group-title="45主機-福建莆田",NBA 公牛VS凯尔特人 全场回放（英文原声） 08:55
+http://120.33.232.246:5000/970952531
+#EXTINF:-1 group-title="45主機-福建莆田",NBA 爵士VS尼克斯 全场回放（刘芳宇） 09:55
+http://120.33.232.246:5000/970955210
+#EXTINF:-1 group-title="45主機-福建莆田",NBA 爵士VS尼克斯 全场回放（英文原声） 09:55
+http://120.33.232.246:5000/970955345
+#EXTINF:-1 group-title="45主機-福建莆田",NBA经典赛事 NBA精彩重播：76人vs太阳 全场回放（李天宇、殷文玉、徐咏、王羽希） 18:00
+http://120.33.232.246:5000/970954902
+#EXTINF:-1 group-title="45主機-福建莆田",NBA 太阳VS76人 全场回放（英文原声） 09:55
+http://120.33.232.246:5000/970954807
+#EXTINF:-1 group-title="45主機-福建莆田",NBA 太阳VS76人 全场回放（智能字幕） 09:55
+http://120.33.232.246:5000/970954945
+#EXTINF:-1 group-title="45主機-福建莆田",NBA 勇士VS火箭 全场回放（周鹏、杜锋、巩晓彬、拜月宁） 10:55
+http://120.33.232.246:5000/970956626
+#EXTINF:-1 group-title="45主機-福建莆田",NBA 勇士VS火箭 全场回放（莫俊祺） 10:55
+http://120.33.232.246:5000/970956948
+#EXTINF:-1 group-title="45主機-福建莆田",NBA 勇士VS火箭 全场回放（洪荒） 10:55
+http://120.33.232.246:5000/970958781
+#EXTINF:-1 group-title="45主機-福建莆田",NBA 勇士VS火箭 全场回放（英文原声） 10:55
+http://120.33.232.246:5000/970959063
+#EXTINF:-1 group-title="45主機-福建莆田",WTA 精彩回顾：郑钦文 vs 肯宁 【回放】郑钦文2-1肯宁（单文强） 12:00
+http://120.33.232.246:5000/964383367
+#EXTINF:-1 group-title="45主機-福建莆田",CBA经典赛事 2021-2022赛季半决赛G1 辽粤大战 全场回放：（杨健、杨毅、拜月宁） 13:00
+http://120.33.232.246:5000/729348919
+#EXTINF:-1 group-title="45主機-福建莆田",WTA 精彩回顾：郑钦文 vs 凯斯 【回放】郑钦文2-1凯斯（刘钟鸣） 14:30
+http://120.33.232.246:5000/963774608
+#EXTINF:-1 group-title="45主機-福建莆田",CBA经典赛事 2021-2022赛季半决赛G2 辽粤大战 全场回放（杨健、刘铁、拜月宁） 15:30
+http://120.33.232.246:5000/729509894
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 《篮色狂想》年终特辑 全场回放（篮色狂想） 17:00
+http://120.33.232.246:5000/970965251
+#EXTINF:-1 group-title="45主機-福建莆田",WTA 精彩回顾：郑钦文 vs 肯宁 【回放】郑钦文2-1肯宁（单文强） 18:00
+http://120.33.232.246:5000/962981050
+#EXTINF:-1 group-title="45主機-福建莆田",斯诺克 斯诺克经典重映：2025世锦赛决赛赵心童vs马克·威廉姆斯（第四阶段） 24/25赛季斯诺克世锦赛决赛回放：赵心童18-12马克·威廉姆斯（第四阶段） 19:00
+http://120.33.232.246:5000/953341457
+#EXTINF:-1 group-title="45主機-福建莆田",绿茵狂想：联赛季 2026足坛年终盘点 《绿茵狂想：联赛季》第20期：共话年度难忘瞬间 展望国足来年旅程 19:00
+http://120.33.232.246:5000/970967403
+#EXTINF:-1 group-title="45主機-福建莆田",WCBA 合肥文旅VS山西竹叶青酒 全场回放 19:20
+http://120.33.232.246:5000/970972050
+#EXTINF:-1 group-title="45主機-福建莆田",WCBA 合肥文旅VS山西竹叶青酒 全场回放 19:20
+http://120.33.232.246:5000/970972153
+#EXTINF:-1 group-title="45主機-福建莆田",WCBA 大连文体旅VS武汉盛帆黄鹤 全场回放 19:20
+http://120.33.232.246:5000/970970891
+#EXTINF:-1 group-title="45主機-福建莆田",WCBA 河南豫光金铅VS上海浦发银行 全场回放（官方解说） 19:20
+http://120.33.232.246:5000/970970740
+#EXTINF:-1 group-title="45主機-福建莆田",WCBA 河南豫光金铅VS上海浦发银行 全场回放（赛场原声） 19:20
+http://120.33.232.246:5000/970970791
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 浙江稠州金租VS福建晋江文旅 全场回放（庄宁宇、刘维伟、刘炜、魏欣怡） 19:25
+http://120.33.232.246:5000/970969246
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 浙江稠州金租VS福建晋江文旅 全场回放（刘时） 19:25
+http://120.33.232.246:5000/970969339
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 浙江稠州金租VS福建晋江文旅 全场回放（金哲豪） 19:25
+http://120.33.232.246:5000/970969279
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 浙江稠州金租VS福建晋江文旅 全场回放（赛场原声） 19:25
+http://120.33.232.246:5000/970969311
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 广东东阳光VS辽宁本钢 全场回放（杨健、杜锋、杨鸣、杨毅、秋童） 19:50
+http://120.33.232.246:5000/970970486
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 广东东阳光VS辽宁本钢 全场回放（邵化谦、于德豪、季孟年） 19:50
+http://120.33.232.246:5000/970970448
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 广东东阳光VS辽宁本钢 全场回放（莫俊祺） 19:50
+http://120.33.232.246:5000/970970137
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 广东东阳光VS辽宁本钢 全场回放（哈秋） 19:50
+http://120.33.232.246:5000/970970123
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 广东东阳光VS辽宁本钢 全场回放（赛场原声） 19:50
+http://120.33.232.246:5000/970971953
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 广东东阳光VS辽宁本钢 全场回放（锋鸣专属视角） 19:50
+http://120.33.232.246:5000/970971858
+#EXTINF:-1 group-title="45主機-福建莆田",CBA经典赛事 2021-2022赛季半决赛G3 辽粤大战 解说 21:30
 http://120.33.232.246:5000/970815825
 #EXTINF:-1 group-title="45主機-福建莆田",NBA 黄蜂VS马刺 王凯 01:55
 http://120.33.232.246:5000/970758579
@@ -2845,12 +2225,18 @@ http://120.33.232.246:5000/970757012
 http://120.33.232.246:5000/970757046
 #EXTINF:-1 group-title="45主機-福建莆田",NBA 雷霆VS热火 英文原声 08:55
 http://120.33.232.246:5000/970757245
+#EXTINF:-1 group-title="45主機-福建莆田",单板滑雪世界杯 奥地利因斯布鲁克站 大跳台 解说 09:00
+http://120.33.232.246:5000/970962490
 #EXTINF:-1 group-title="45主機-福建莆田",NBA 太阳VS尼克斯 邵化谦 季孟年 09:55
 http://120.33.232.246:5000/970757746
 #EXTINF:-1 group-title="45主機-福建莆田",NBA 太阳VS尼克斯 英文原声 09:55
 http://120.33.232.246:5000/970757899
 #EXTINF:-1 group-title="45主機-福建莆田",BWF 经典回顾-2026汤杯半决赛 中国VS丹麦 伪直播 10:00
 http://120.33.232.246:5000/970778847
+#EXTINF:-1 group-title="45主機-福建莆田",全国新年登高健身大会 全国新年登高健身大会 解说 10:00
+http://120.33.232.246:5000/970962092
+#EXTINF:-1 group-title="45主機-福建莆田",雪车世界杯 意大利科尔蒂纳站 女子钢架雪车 解说 11:06
+http://120.33.232.246:5000/970962589
 #EXTINF:-1 group-title="45主機-福建莆田",川超 自贡灯城燊龙队VS达州川汉子队 赛场原声 13:30
 http://120.33.232.246:5000/970636756
 #EXTINF:-1 group-title="45主機-福建莆田",川超 绵阳九洲长虹队VS巴中红叶队 赛场原声 13:30
@@ -2863,6 +2249,8 @@ http://120.33.232.246:5000/970636781
 http://120.33.232.246:5000/970636801
 #EXTINF:-1 group-title="45主機-福建莆田",齐鲁女超 青岛队vs济南联合女足 赛场原声 14:30
 http://120.33.232.246:5000/970916623
+#EXTINF:-1 group-title="45主機-福建莆田",中国体育舞蹈联合会系列赛 首届CMG广场舞大赛-总决赛3 健身操舞 解说 16:00
+http://120.33.232.246:5000/970962184
 #EXTINF:-1 group-title="45主機-福建莆田",跑步系列赛 西双版纳勐海越野赛Day1 解说 17:00
 http://120.33.232.246:5000/970689307
 #EXTINF:-1 group-title="45主機-福建莆田",WCBA 厦门银行VS贵州三力 赛场原声 19:20
@@ -2881,6 +2269,200 @@ http://120.33.232.246:5000/970851412
 http://120.33.232.246:5000/970906404
 #EXTINF:-1 group-title="45主機-福建莆田",浙BA 苍南VS富阳 赛场原声 19:30
 http://120.33.232.246:5000/970906118
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 广州智都集团VS江苏肯帝亚 刘圳展 19:20
+http://120.33.232.246:5000/970955750
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 广州智都集团VS江苏肯帝亚 赛场原声 19:25
+http://120.33.232.246:5000/970955741
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 宁波町渥VS新疆广汇能源 徐秦威 19:20
+http://120.33.232.246:5000/970955785
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 宁波町渥VS新疆广汇能源 赛场原声 19:25
+http://120.33.232.246:5000/970955781
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 青岛崂山啤酒VS山西汾酒 石楷文 刘铁 曾令旭 19:00
+http://120.33.232.246:5000/970955809
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 青岛崂山啤酒VS山西汾酒 赛场原声 19:25
+http://120.33.232.246:5000/970955795
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 青岛崂山啤酒VS山西汾酒 宋程博 19:25
+http://120.33.232.246:5000/970955815
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 青岛崂山啤酒VS山西汾酒 卢奇利 19:25
+http://120.33.232.246:5000/970955821
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 山东高速VS浙江浙商证券 孙博 王仕鹏 周鹏 19:00
+http://120.33.232.246:5000/970955843
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 山东高速VS浙江浙商证券 山东主队 19:25
+http://120.33.232.246:5000/970955851
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 山东高速VS浙江浙商证券 浙证主队 19:25
+http://120.33.232.246:5000/970955861
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 山东高速VS浙江浙商证券 赛场原声 19:25
+http://120.33.232.246:5000/970955830
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 上海久事VS北京首钢 杨健 杜锋 杨鸣 18:45
+http://120.33.232.246:5000/970955902
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 上海久事VS北京首钢 李天宇 刘维伟 陈正昊 18:45
+http://120.33.232.246:5000/970955923
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 上海久事VS北京首钢 锋鸣专属视角 18:45
+http://120.33.232.246:5000/970955954
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 上海久事VS北京首钢 上海主队 19:25
+http://120.33.232.246:5000/970955959
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 上海久事VS北京首钢 北京主队 19:25
+http://120.33.232.246:5000/970955967
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 上海久事VS北京首钢 赛场原声 19:25
+http://120.33.232.246:5000/970955886
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 天津先行者VS四川锦城 寇逸豪 19:20
+http://120.33.232.246:5000/970956018
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 天津先行者VS四川锦城 赛场原声 19:25
+http://120.33.232.246:5000/970956013
+#EXTINF:-1 group-title="45主機-福建莆田",跳台滑雪世界杯 奥地利欣岑巴赫站 女子个人标准台 第一场 解说 21:36
+http://120.33.232.246:5000/970962627
+#EXTINF:-1 group-title="45主機-福建莆田",无人机竞演大会 CMG首届无人机竞演大会-3 解说 22:30
+http://120.33.232.246:5000/970962212
+#EXTINF:-1 group-title="45主機-福建莆田",英超 利兹联VS埃弗顿 刘焕 03:45
+http://120.33.232.246:5000/970916387
+#EXTINF:-1 group-title="45主機-福建莆田",英超 利兹联VS埃弗顿 英文原声 03:45
+http://120.33.232.246:5000/970916381
+#EXTINF:-1 group-title="45主機-福建莆田",英超 利兹联VS埃弗顿 智能解说 03:55
+http://120.33.232.246:5000/970959824
+#EXTINF:-1 group-title="45主機-福建莆田",跑步系列赛 西双版纳勐海越野赛Day2 解说 05:00
+http://120.33.232.246:5000/970689318
+#EXTINF:-1 group-title="45主機-福建莆田",NBA 奇才VS马刺 徐秦威 05:55
+http://120.33.232.246:5000/970758334
+#EXTINF:-1 group-title="45主機-福建莆田",NBA 奇才VS马刺 王晓晨 05:55
+http://120.33.232.246:5000/970758423
+#EXTINF:-1 group-title="45主機-福建莆田",NBA 奇才VS马刺 英文原声 05:55
+http://120.33.232.246:5000/970758441
+#EXTINF:-1 group-title="45主機-福建莆田",新崑杯 第二次循环赛 赛场原声 08:00
+http://120.33.232.246:5000/970923221
+#EXTINF:-1 group-title="45主機-福建莆田",NBA 猛龙VS快船 刘沛元 08:25
+http://120.33.232.246:5000/970758828
+#EXTINF:-1 group-title="45主機-福建莆田",NBA 猛龙VS快船 英文原声 08:25
+http://120.33.232.246:5000/970758879
+#EXTINF:-1 group-title="45主機-福建莆田",NBA 活塞VS魔术 李天宇 08:25
+http://120.33.232.246:5000/970758549
+#EXTINF:-1 group-title="45主機-福建莆田",NBA 活塞VS魔术 英文原声 08:25
+http://120.33.232.246:5000/970758623
+#EXTINF:-1 group-title="45主機-福建莆田",NBA 雄鹿VS76人 孙博 马健 曾令旭 08:30
+http://120.33.232.246:5000/970758955
+#EXTINF:-1 group-title="45主機-福建莆田",NBA 雄鹿VS76人 朱立宇 08:55
+http://120.33.232.246:5000/970758964
+#EXTINF:-1 group-title="45主機-福建莆田",NBA 雄鹿VS76人 英文原声 08:55
+http://120.33.232.246:5000/970758974
+#EXTINF:-1 group-title="45主機-福建莆田",NBA 雄鹿VS76人 智能字幕 08:55
+http://120.33.232.246:5000/970759031
+#EXTINF:-1 group-title="45主機-福建莆田",NBA 火箭VS独行侠 连睿 刘铁 周鹏 09:00
+http://120.33.232.246:5000/970759040
+#EXTINF:-1 group-title="45主機-福建莆田",NBA 火箭VS独行侠 英文原声 09:25
+http://120.33.232.246:5000/970759046
+#EXTINF:-1 group-title="45主機-福建莆田",NBA 火箭VS独行侠 智能字幕 09:25
+http://120.33.232.246:5000/970759087
+#EXTINF:-1 group-title="45主機-福建莆田",BWF 经典回顾-2026汤杯决赛 中国VS法国 伪直播 10:00
+http://120.33.232.246:5000/970778855
+#EXTINF:-1 group-title="45主機-福建莆田",NBA 爵士VS凯尔特人 蔡凯臣 10:25
+http://120.33.232.246:5000/970759096
+#EXTINF:-1 group-title="45主機-福建莆田",NBA 爵士VS凯尔特人 英文原声 10:25
+http://120.33.232.246:5000/970759125
+#EXTINF:-1 group-title="45主機-福建莆田",广西县超 平桂区VS北流市 赛场原声 14:00
+http://120.33.232.246:5000/970906504
+#EXTINF:-1 group-title="45主機-福建莆田",广西县超 港南区VS龙胜县 赛场原声 15:30
+http://120.33.232.246:5000/970906560
+#EXTINF:-1 group-title="45主機-福建莆田",广西县超 柳南区VS环江县 赛场原声 15:30
+http://120.33.232.246:5000/970906592
+#EXTINF:-1 group-title="45主機-福建莆田",斯诺克 冠军联赛邀请赛第二小组循环赛 1号桌 19:00
+http://120.33.232.246:5000/970879043
+#EXTINF:-1 group-title="45主機-福建莆田",斯诺克 冠军联赛邀请赛第二小组循环赛 2号桌 19:00
+http://120.33.232.246:5000/970879161
+#EXTINF:-1 group-title="45主機-福建莆田",斯诺克 冠军联赛邀请赛第二小组循环赛 AI智慧观赛 19:00
+http://120.33.232.246:5000/970879261
+#EXTINF:-1 group-title="45主機-福建莆田",意甲 卡利亚里VS热那亚 谭逸雄 19:15
+http://120.33.232.246:5000/970947054
+#EXTINF:-1 group-title="45主機-福建莆田",意甲 卡利亚里VS热那亚 赛场原声 19:15
+http://120.33.232.246:5000/970947097
+#EXTINF:-1 group-title="45主機-福建莆田",WCBA 大连文体旅VS武汉盛帆黄鹤 解说 19:20
+http://120.33.232.246:5000/970851723
+#EXTINF:-1 group-title="45主機-福建莆田",WCBA 大连文体旅VS武汉盛帆黄鹤 赛场原声 19:20
+http://120.33.232.246:5000/970851755
+#EXTINF:-1 group-title="45主機-福建莆田",广西县超 东兴市VS靖西市 赛场原声 19:30
+http://120.33.232.246:5000/970906619
+#EXTINF:-1 group-title="45主機-福建莆田",广西县超 钦南区VS海城区 赛场原声 19:30
+http://120.33.232.246:5000/970906668
+#EXTINF:-1 group-title="45主機-福建莆田",浙BA 温州VS台州 赛场原声 19:30
+http://120.33.232.246:5000/970906121
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 福建晋江文旅VS辽宁本钢 庄宁宇 刘维伟 刘炜 19:00
+http://120.33.232.246:5000/970956078
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 福建晋江文旅VS辽宁本钢 赛场原声 19:25
+http://120.33.232.246:5000/970956059
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 福建晋江文旅VS辽宁本钢 洪荒 19:25
+http://120.33.232.246:5000/970956098
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 福建晋江文旅VS辽宁本钢 哈秋 19:25
+http://120.33.232.246:5000/970956114
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 广东东阳光VS北京控股 邵化谦 于德豪 季孟年 19:20
+http://120.33.232.246:5000/970956143
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 广东东阳光VS北京控股 赛场原声 19:25
+http://120.33.232.246:5000/970956126
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 广东东阳光VS北京控股 翻译小余 19:25
+http://120.33.232.246:5000/970956161
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 广东东阳光VS北京控股 周赫 19:25
+http://120.33.232.246:5000/970956177
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 长白山恩都里VS南京同曦宙光 姜帆 霍楠 19:15
+http://120.33.232.246:5000/970956189
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 长白山恩都里VS南京同曦宙光 赛场原声 19:25
+http://120.33.232.246:5000/970956227
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 浙江稠州金租VS深圳马可波罗 王冠证 19:20
+http://120.33.232.246:5000/970956254
+#EXTINF:-1 group-title="45主機-福建莆田",CBA 浙江稠州金租VS深圳马可波罗 赛场原声 19:25
+http://120.33.232.246:5000/970956240
+#EXTINF:-1 group-title="45主機-福建莆田",琼超 儋州VS昌江 赛场原声 19:35
+http://120.33.232.246:5000/970842311
+#EXTINF:-1 group-title="45主機-福建莆田",琼超 琼中VS定安 赛场原声 19:35
+http://120.33.232.246:5000/970842352
+#EXTINF:-1 group-title="45主機-福建莆田",WCBA 新疆天山VS山东赤水河酒 解说 19:50
+http://120.33.232.246:5000/970851674
+#EXTINF:-1 group-title="45主機-福建莆田",WCBA 新疆天山VS山东赤水河酒 赛场原声 19:50
+http://120.33.232.246:5000/970851684
+#EXTINF:-1 group-title="45主機-福建莆田",英超 布莱顿VS曼联 詹俊 张路 林梦鸽 20:00
+http://120.33.232.246:5000/970916526
+#EXTINF:-1 group-title="45主機-福建莆田",英超 布莱顿VS曼联 陈凯冬 陆毅隽 20:15
+http://120.33.232.246:5000/970916497
+#EXTINF:-1 group-title="45主機-福建莆田",英超 布莱顿VS曼联 英文原声 20:15
+http://120.33.232.246:5000/970916484
+#EXTINF:-1 group-title="45主機-福建莆田",英超 布莱顿VS曼联 4K赛场原声 20:15
+http://120.33.232.246:5000/970916456
+#EXTINF:-1 group-title="45主機-福建莆田",西甲 巴列卡诺VS马德里竞技 张天翼 王宇 20:45
+http://120.33.232.246:5000/970914865
+#EXTINF:-1 group-title="45主機-福建莆田",西甲 巴列卡诺VS马德里竞技 赛场原声 20:45
+http://120.33.232.246:5000/970914889
+#EXTINF:-1 group-title="45主機-福建莆田",意甲 都灵VS威尼斯 吴奕博 21:45
+http://120.33.232.246:5000/970947151
+#EXTINF:-1 group-title="45主機-福建莆田",意甲 都灵VS威尼斯 赛场原声 21:45
+http://120.33.232.246:5000/970947159
+#EXTINF:-1 group-title="45主機-福建莆田",意甲 佛罗伦萨VS拉齐奥 鲁靖明 马延峰 21:45
+http://120.33.232.246:5000/970947117
+#EXTINF:-1 group-title="45主機-福建莆田",意甲 佛罗伦萨VS拉齐奥 赛场原声 21:45
+http://120.33.232.246:5000/970947131
+#EXTINF:-1 group-title="45主機-福建莆田",英超 桑德兰VS赫尔城 郭灿亮 22:45
+http://120.33.232.246:5000/970916839
+#EXTINF:-1 group-title="45主機-福建莆田",英超 桑德兰VS赫尔城 英文原声 22:45
+http://120.33.232.246:5000/970916872
+#EXTINF:-1 group-title="45主機-福建莆田",英超 诺丁汉森林VS富勒姆 涂远 22:45
+http://120.33.232.246:5000/970916767
+#EXTINF:-1 group-title="45主機-福建莆田",英超 诺丁汉森林VS富勒姆 英文原声 22:45
+http://120.33.232.246:5000/970916780
+#EXTINF:-1 group-title="45主機-福建莆田",英超 利物浦VS考文垂 苏东 徐阳 李子琪 22:30
+http://120.33.232.246:5000/970916900
+#EXTINF:-1 group-title="45主機-福建莆田",英超 利物浦VS考文垂 江忠德 22:45
+http://120.33.232.246:5000/970916091
+#EXTINF:-1 group-title="45主機-福建莆田",英超 利物浦VS考文垂 英文原声 22:45
+http://120.33.232.246:5000/970916716
+#EXTINF:-1 group-title="45主機-福建莆田",英超 布伦特福德VS水晶宫 黄航 22:45
+http://120.33.232.246:5000/970917221
+#EXTINF:-1 group-title="45主機-福建莆田",英超 布伦特福德VS水晶宫 英文原声 22:45
+http://120.33.232.246:5000/970917087
+#EXTINF:-1 group-title="45主機-福建莆田",英超 阿森纳VS伊普斯维奇 颜强 贺宇 郭小仙儿 22:30
+http://120.33.232.246:5000/970916747
+#EXTINF:-1 group-title="45主機-福建莆田",英超 阿森纳VS伊普斯维奇 陈曦 叶紫辰 22:45
+http://120.33.232.246:5000/970916701
+#EXTINF:-1 group-title="45主機-福建莆田",英超 阿森纳VS伊普斯维奇 英文原声 22:45
+http://120.33.232.246:5000/970916662
+#EXTINF:-1 group-title="45主機-福建莆田",西甲 莱万特VS瓦伦西亚 李霄 23:00
+http://120.33.232.246:5000/970914943
+#EXTINF:-1 group-title="45主機-福建莆田",西甲 莱万特VS瓦伦西亚 赛场原声 23:00
+http://120.33.232.246:5000/970915240
 #EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-福建莆田",CCTV1综合
 http://120.33.232.246:5000/608807420
 #EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" group-title="45主機-福建莆田",CCTV2财经
@@ -2941,8 +2523,6 @@ http://120.33.232.246:5000/608831231
 http://120.33.232.246:5000/630287636
 #EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" group-title="45主機-福建莆田",辽宁卫视
 http://120.33.232.246:5000/630291707
-#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" group-title="45主機-福建莆田",河北卫视
-http://120.33.232.246:5000/962042070
 #EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" group-title="45主機-福建莆田",江西卫视
 http://120.33.232.246:5000/783847495
 #EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" group-title="45主機-福建莆田",河南卫视
@@ -2957,12 +2537,8 @@ http://120.33.232.246:5000/947472496
 http://120.33.232.246:5000/947472500
 #EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" group-title="45主機-福建莆田",青海卫视
 http://120.33.232.246:5000/947472506
-#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" group-title="45主機-福建莆田",东南卫视
-http://120.33.232.246:5000/849116810
 #EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" group-title="45主機-福建莆田",海南卫视
 http://120.33.232.246:5000/947472502
-#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" group-title="45主機-福建莆田",海峡卫视
-http://120.33.232.246:5000/849119120
 #EXTINF:-1 tvg-id="陕西农林卫视" tvg-name="陕西农林卫视" group-title="45主機-福建莆田",中国农林卫视
 http://120.33.232.246:5000/956904896
 #EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" group-title="45主機-福建莆田",兵团卫视
@@ -3223,40 +2799,40 @@ http://120.33.232.246:5000/proxy/ipanda-dujiangyan.m3u8
 http://120.33.232.246:5000/proxy/ipanda-jiangsu-dafeng-milu.m3u8
 #EXTINF:-1 group-title="45主機-福建莆田",云南白马雪山自然保护区
 http://120.33.232.246:5000/proxy/ipanda-yunnan-baima-snow-mountain.m3u8
+#EXTINF:-1 group-title="45主機-福建莆田",[高清] 哔哩哔哩王者荣耀赛事 · 【预告】1日14点 南通Hero久竞 vs 西安WE
+http://120.33.232.246:5000/relay/bili-21144080.m3u8
 #EXTINF:-1 group-title="45主機-福建莆田",[超清] 第五人格赛事 · 【重播】2026IVL秋季赛总决赛Day1
 http://120.33.232.246:5000/relay/bili-6650029.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",[高清] 哔哩哔哩王者荣耀赛事 · 【预告】31日14点 上海EDG.M vs 常山UUG
-http://120.33.232.246:5000/relay/bili-21144080.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",[超清] 红色幻想乡B号机形态 · 哈瓦那之夜
+#EXTINF:-1 group-title="45主機-福建莆田",[超清] QQ飞车手游官方赛事 · 2026年S联赛年度总决赛积分赛第二日，沃克对阵风仔
+http://120.33.232.246:5000/relay/bili-21743919.m3u8
+#EXTINF:-1 group-title="45主機-福建莆田",[超清] 红色幻想乡B号机形态 · 本子2027防务预算
 http://120.33.232.246:5000/relay/bili-9042354.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",[超清] 老陈咔咔 · 专注黄金，只做看的懂的行情~
-http://120.33.232.246:5000/relay/bili-1735752887.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",[超清] 牧云隨風 · 空袭CUBA后续；拉片瓜哥固液孝文：平安夜特别回（历史神学篇
-http://120.33.232.246:5000/relay/bili-1736198855.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",[原画] 辞彦Raizo · 自习室上线 欢迎大家
-http://120.33.232.246:5000/relay/bili-1819686471.m3u8
+#EXTINF:-1 group-title="45主機-福建莆田",[超清] 姜江ou · 180 湖南 御姐
+http://120.33.232.246:5000/relay/bili-1942243420.m3u8
 #EXTINF:-1 group-title="45主機-福建莆田",[原画] 大肥鱼的爸 · 大肥鱼直播800小时卡死后又回归了!!
 http://120.33.232.246:5000/relay/bili-3986042.m3u8
+#EXTINF:-1 group-title="45主機-福建莆田",[原画] 飞飛不服气 · 宗门-豆沙了
+http://120.33.232.246:5000/relay/bili-1536764.m3u8
 #EXTINF:-1 group-title="45主機-福建莆田",[超清] 瞪哥上岸起飞 · 活爹们！求你看看公考行测提分技巧吧
 http://120.33.232.246:5000/relay/bili-1753196513.m3u8
+#EXTINF:-1 group-title="45主機-福建莆田",[原画] Icyの狼 · 梁子为了让大家好好过元旦选择不发模型
+http://120.33.232.246:5000/relay/bili-1914112138.m3u8
 #EXTINF:-1 group-title="45主機-福建莆田",[超清] ASMR-之家 · 【4D表】进入宁静状态 适合学习工作睡眠
 http://120.33.232.246:5000/relay/bili-1827708604.m3u8
-#EXTINF:-1 group-title="45主機-福建莆田",[超清] 莫欧娜Mona · 和Tom一起睡大觉
-http://120.33.232.246:5000/relay/bili-27238246.m3u8
+#EXTINF:-1 group-title="45主機-福建莆田",[超清] 黄金老表 · 外汇黄金，日内短线
+http://120.33.232.246:5000/relay/bili-1747546110.m3u8
 #EXTINF:-1 group-title="45主機-福建莆田",电影频道云影院 · 直播丨𝐂𝐂𝐓𝐕𝟔电影频道🎬
 http://120.33.232.246:5000/douyinfilm-232551178364
 #EXTINF:-1 group-title="45主機-福建莆田",Zz1tai姿态 · 未开播
 http://120.33.232.246:5000/relay/huya-333003.m3u8
+#EXTINF:-1 group-title="45主機-福建莆田",─「 橙記 最人气港剧间 」─
+http://120.33.232.246:5000/douyu-4549169
 #EXTINF:-1 group-title="45主機-福建莆田",YTN News
 http://120.33.232.246:5000/proxy/asian-live-ytn.m3u8
 #EXTINF:-1 tvg-id="157" tvg-name="NHKWorld" group-title="45主機-福建莆田",NHK World
 http://120.33.232.246:5000/proxy/asian-live-nhk-world.m3u8
 #EXTINF:-1 tvg-id="1712" tvg-name="财富天下" group-title="45主機-福建莆田",财富天下
 http://120.33.232.246:5000/956923159
-#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="45主機-福建莆田",江苏卫视
-http://120.33.232.246:5000/proxy/jstv-670.m3u8
-#EXTINF:-1 tvg-id="29" tvg-name="江苏卫视" group-title="45主機-福建莆田",江苏卫视4K
-http://120.33.232.246:5000/proxy/jstv-676.m3u8
 #EXTINF:-1 tvg-id="江苏城市" tvg-name="江苏城市" group-title="45主機-福建莆田",江苏城市
 http://120.33.232.246:5000/proxy/jstv-669.m3u8
 #EXTINF:-1 tvg-id="344" tvg-name="江苏城市" group-title="45主機-福建莆田",江苏城市频道
@@ -3449,8 +3025,8 @@ http://120.33.232.246:5000/proxy/dalian-7.m3u8
 http://120.33.232.246:5000/proxy/dalian-8.m3u8
 #EXTINF:-1 group-title="45主機-福建莆田",大连文体
 http://120.33.232.246:5000/proxy/dalian-9.m3u8
-#EXTINF:-1 tvg-id="1426" tvg-name="辽宁影视剧" group-title="45主機-福建莆田",辽宁影视剧
-http://120.33.232.246:5000/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8
+#EXTINF:-1 group-title="45主機-福建莆田",家庭理财
+http://120.33.232.246:5000/proxy/liaoning-7e29bde4f41ca08642b7fc3ce4eb1ae4.m3u8
 #EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" group-title="45主機-福建莆田",甘肃卫视
 http://120.33.232.246:5000/relay/gansu-1.m3u8
 #EXTINF:-1 tvg-id="甘肃文化影视" tvg-name="甘肃文化影视" group-title="45主機-福建莆田",甘肃文化影视
@@ -3969,8 +3545,8 @@ https://wildearth-plex.amagi.tv/masterR1080p.m3u8
 https://petclub-samsungaus.amagi.tv/playlist1080p.m3u8
 #EXTINF:-1 group-title="45主機-香港香港",Reality
 https://reality-rakuten-tv-uk.fast.rakuten.tv/v1/manifest/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6233/228208ef-d17f-4825-a278-eccf505de378/4.m3u8
-#EXTINF:-1 tvg-id="27" tvg-name="湖南卫视" group-title="45主機-广东佛山",湖南卫视4K
-http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="45主機-广东佛山",湖南卫视
+http://218.13.138.139:59901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="45主機-吉林长春",浙江卫视
 http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 #EXTINF:-1 tvg-id="重温经典" tvg-name="重温经典" group-title="45主機-广东广州",重温经典
@@ -3982,21 +3558,101 @@ https://live.zohi.tv/video/s10001-fztv-1/index.m3u8
 #EXTINF:-1 tvg-id="福州生活" tvg-name="福州生活" group-title="45主機-广东广州",福州生活
 https://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 #EXTINF:-1 tvg-id="漳州新闻" tvg-name="漳州新闻" group-title="45主機-广东广州",漳州新闻综合
-https://live4-fuyun.fjtv.net/hb_zztv/sd/live.m3u8?_upt=bdfe14df1798667908
+https://live4-fuyun.fjtv.net/hb_zztv/sd/live.m3u8?_upt=07e27a721798755213
 #EXTINF:-1 group-title="45主機-广东广州",三明综合
-https://live4-fuyun.fjtv.net/hb_smtv/sd/live.m3u8?_upt=906df6f11798667908
+https://live4-fuyun.fjtv.net/hb_smtv/sd/live.m3u8?_upt=21f0432f1798755213
 #EXTINF:-1 group-title="45主機-广东广州",泉州新闻综合
-https://live4-fuyun.fjtv.net/hb_qztv/sd/live.m3u8?_upt=df2a51b81798667908
+https://live4-fuyun.fjtv.net/hb_qztv/sd/live.m3u8?_upt=359085091798755213
 #EXTINF:-1 group-title="45主機-广东广州",南平综合
-https://live4-fuyun.fjtv.net/hb_nptv/sd/live.m3u8?_upt=69ccda8d1798667908
+https://live4-fuyun.fjtv.net/hb_nptv/sd/live.m3u8?_upt=73c206011798755213
 #EXTINF:-1 tvg-id="龙岩综合" tvg-name="龙岩综合" group-title="45主機-广东广州",龙岩综合
-https://live4-fuyun.fjtv.net/hb_lytv/sd/live.m3u8?_upt=d3bc7df21798667908
+https://live4-fuyun.fjtv.net/hb_lytv/sd/live.m3u8?_upt=cf5b489e1798755213
 #EXTINF:-1 group-title="45主機-广东广州",莆田新闻综合
-https://live4-fuyun.fjtv.net/hb_puttv/sd/live.m3u8?_upt=2c00f2db1798667908
+https://live4-fuyun.fjtv.net/hb_puttv/sd/live.m3u8?_upt=d169c6921798755213
 #EXTINF:-1 group-title="45主機-广东广州",平潭综合
-https://live4-fuyun.fjtv.net/hb_pttv/sd/live.m3u8?_upt=024d7ca01798667908
+https://live4-fuyun.fjtv.net/hb_pttv/sd/live.m3u8?_upt=efe701d31798755213
 #EXTINF:-1 group-title="45主機-广东广州",宁德新闻综合
-https://live4-fuyun.fjtv.net/hb_ndtv/sd/live.m3u8?_upt=d7b887a01798667908
+https://live4-fuyun.fjtv.net/hb_ndtv/sd/live.m3u8?_upt=e1871ab41798755213
+#EXTINF:-1 group-title="45主機-上海上海",南京教育科技
+https://nklive.nbs.cn/hls/18f88094-0532-427e-8933-e29a481942a0/index.m3u8
+#EXTINF:-1 group-title="45主機-上海上海",南京文旅纪录
+https://nklive.nbs.cn/hls/cf27b244-95c1-4335-b78c-e9aac337f18d/index.m3u8
+#EXTINF:-1 tvg-id="南京新闻综合" tvg-name="南京新闻综合" group-title="45主機-上海上海",南京新闻综合
+https://nklive1.nbs.cn/hls/0070b6da-9498-4a82-b76d-814dc663c686/index.m3u8
+#EXTINF:-1 tvg-id="南京十八生活" tvg-name="南京十八生活" group-title="45主機-上海上海",南京十八·生活
+https://nklive2.nbs.cn/hls/5ebd57e4-805b-4afa-a3db-17869e66fd13/index.m3u8
+#EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-上海上海",CCTV1
+http://218.1.138.153:9003/hls/1/index.m3u8
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" group-title="45主機-上海上海",CCTV2
+http://218.1.138.153:9003/hls/2/index.m3u8
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" group-title="45主機-上海上海",CCTV3
+http://218.1.138.153:9003/hls/3/index.m3u8
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" group-title="45主機-上海上海",CCTV4中文国
+http://218.1.138.153:9003/hls/4/index.m3u8
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" group-title="45主機-上海上海",CCTV5
+http://218.1.138.153:9003/hls/5/index.m3u8
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" group-title="45主機-上海上海",CCTV6
+http://218.1.138.153:9003/hls/6/index.m3u8
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" group-title="45主機-上海上海",CCTV7国防军
+http://218.1.138.153:9003/hls/7/index.m3u8
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" group-title="45主機-上海上海",CCTV8
+http://218.1.138.153:9003/hls/8/index.m3u8
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" group-title="45主機-上海上海",CCTV9
+http://218.1.138.153:9003/hls/9/index.m3u8
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" group-title="45主機-上海上海",CCTV10
+http://218.1.138.153:9003/hls/10/index.m3u8
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" group-title="45主機-上海上海",CCTV11
+http://218.1.138.153:9003/hls/11/index.m3u8
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" group-title="45主機-上海上海",CCTV12社会法
+http://218.1.138.153:9003/hls/12/index.m3u8
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" group-title="45主機-上海上海",CCTV13
+http://218.1.138.153:9003/hls/13/index.m3u8
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" group-title="45主機-上海上海",东南卫视
+http://218.1.138.153:9003/hls/36/index.m3u8
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="45主機-上海上海",东方卫视
+http://218.1.138.153:9003/hls/14/index.m3u8
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" group-title="45主機-上海上海",北京卫视
+http://218.1.138.153:9003/hls/20/index.m3u8
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" group-title="45主機-上海上海",四川卫视
+http://218.1.138.153:9003/hls/22/index.m3u8
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" group-title="45主機-上海上海",天津卫视
+http://218.1.138.153:9003/hls/23/index.m3u8
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="45主機-上海上海",安徽卫视
+http://218.1.138.153:9003/hls/24/index.m3u8
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="45主機-上海上海",山东卫视
+http://218.1.138.153:9003/hls/25/index.m3u8
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" group-title="45主機-上海上海",广东卫视
+http://218.1.138.153:9003/hls/26/index.m3u8
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" group-title="45主機-上海上海",广西卫视
+http://218.1.138.153:9003/hls/27/index.m3u8
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="45主機-上海上海",江苏卫视
+http://218.1.138.153:9003/hls/28/index.m3u8
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" group-title="45主機-上海上海",河北卫视
+http://218.1.138.153:9003/hls/30/index.m3u8
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" group-title="45主機-上海上海",河南卫视
+http://218.1.138.153:9003/hls/31/index.m3u8
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" group-title="45主機-上海上海",深圳卫视
+http://218.1.138.153:9003/hls/33/index.m3u8
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" group-title="45主機-上海上海",湖北卫视
+http://218.1.138.153:9003/hls/34/index.m3u8
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="45主機-上海上海",湖南卫视
+http://218.1.138.153:9003/hls/21/index.m3u8
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" group-title="45主機-上海上海",贵州卫视
+http://218.1.138.153:9003/hls/37/index.m3u8
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" group-title="45主機-上海上海",辽宁卫视
+http://218.1.138.153:9003/hls/38/index.m3u8
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="45主機-上海上海",黑龙江卫视
+http://218.1.138.153:9003/hls/40/index.m3u8
+#EXTINF:-1 group-title="45主機-上海上海",上海新闻
+http://218.1.138.153:9003/hls/18/index.m3u8
+#EXTINF:-1 tvg-id="1258" tvg-name="东方财经" group-title="45主機-上海上海",东方财经
+http://218.1.138.153:9003/hls/17/index.m3u8
+#EXTINF:-1 tvg-id="1287" tvg-name="五星体育频道" group-title="45主機-上海上海",五星体育
+http://218.1.138.153:9003/hls/16/index.m3u8
+#EXTINF:-1 tvg-id="法治天地" tvg-name="法治天地" group-title="45主機-上海上海",法治天地
+http://218.1.138.153:9003/hls/19/index.m3u8
+#EXTINF:-1 tvg-id="第一财经" tvg-name="第一财经" group-title="45主機-上海上海",第一财经
+http://218.1.138.153:9003/hls/15/index.m3u8
 #EXTINF:-1 group-title="45主機-河南洛阳",洛阳科教
 https://live.lytv.com.cn/live/LYTV2.m3u8
 #EXTINF:-1 group-title="45主機-河南洛阳",洛阳新闻综合
@@ -4093,3 +3749,347 @@ http://211.72.174.95:8116/0.ts
 http://211.72.174.95:8115/0.ts
 #EXTINF:-1 tvg-id="1449" tvg-name="台视" group-title="45主機-台湾台北",台視
 http://211.72.174.95:8112/0.ts
+#EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-吉林延边",CCTV1
+http://221.8.209.226:9003/hls/1/index.m3u8
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" group-title="45主機-吉林延边",CCTV2
+http://221.8.209.226:9003/hls/2/index.m3u8
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" group-title="45主機-吉林延边",CCTV3
+http://221.8.209.226:9003/hls/3/index.m3u8
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" group-title="45主機-吉林延边",CCTV4
+http://221.8.209.226:9003/hls/4/index.m3u8
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" group-title="45主機-吉林延边",CCTV5
+http://221.8.209.226:9003/hls/5/index.m3u8
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" group-title="45主機-吉林延边",CCTV6
+http://221.8.209.226:9003/hls/6/index.m3u8
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" group-title="45主機-吉林延边",CCTV7
+http://221.8.209.226:9003/hls/7/index.m3u8
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" group-title="45主機-吉林延边",CCTV8
+http://221.8.209.226:9003/hls/8/index.m3u8
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" group-title="45主機-吉林延边",CCTV12
+http://221.8.209.226:9003/hls/9/index.m3u8
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" group-title="45主機-吉林延边",CCTV13
+http://221.8.209.226:9003/hls/10/index.m3u8
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" group-title="45主機-吉林延边",CCTV14
+http://221.8.209.226:9003/hls/11/index.m3u8
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="45主機-吉林延边",东方卫视
+http://221.8.209.226:9003/hls/14/index.m3u8
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" group-title="45主機-吉林延边",云南卫视
+http://221.8.209.226:9003/hls/29/index.m3u8
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" group-title="45主機-吉林延边",北京卫视
+http://221.8.209.226:9003/hls/13/index.m3u8
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" group-title="45主機-吉林延边",吉林卫视
+http://221.8.209.226:9003/hls/12/index.m3u8
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" group-title="45主機-吉林延边",天津卫视
+http://221.8.209.226:9003/hls/19/index.m3u8
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="45主機-吉林延边",安徽卫视
+http://221.8.209.226:9003/hls/20/index.m3u8
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="45主機-吉林延边",安徽卫视
+http://221.8.209.226:9003/hls/27/index.m3u8
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" group-title="45主機-吉林延边",广东卫视
+http://221.8.209.226:9003/hls/26/index.m3u8
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" group-title="45主機-吉林延边",广西卫视
+http://221.8.209.226:9003/hls/25/index.m3u8
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="45主機-吉林延边",江苏卫视
+http://221.8.209.226:9003/hls/15/index.m3u8
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" group-title="45主機-吉林延边",河北卫视
+http://221.8.209.226:9003/hls/23/index.m3u8
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" group-title="45主機-吉林延边",河南卫视
+http://221.8.209.226:9003/hls/24/index.m3u8
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="45主機-吉林延边",浙江卫视
+http://221.8.209.226:9003/hls/16/index.m3u8
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" group-title="45主機-吉林延边",深圳卫视
+http://221.8.209.226:9003/hls/28/index.m3u8
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="45主機-吉林延边",湖南卫视
+http://221.8.209.226:9003/hls/17/index.m3u8
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" group-title="45主機-吉林延边",辽宁卫视
+http://221.8.209.226:9003/hls/18/index.m3u8
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="45主機-吉林延边",黑龙江卫视
+http://221.8.209.226:9003/hls/21/index.m3u8
+#EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" group-title="45主機-吉林延边",CHC动作电影
+http://221.8.209.226:9003/hls/32/index.m3u8
+#EXTINF:-1 group-title="45主機-吉林延边",内蒙古NNTV
+http://221.8.209.226:9003/hls/22/index.m3u8
+#EXTINF:-1 tvg-id="1434" tvg-name="嘉佳卡通" group-title="45主機-吉林延边",嘉佳卡通
+http://221.8.209.226:9003/hls/30/index.m3u8
+#EXTINF:-1 group-title="45主機-吉林延边",长影
+http://221.8.209.226:9003/hls/31/index.m3u8
+#EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-内蒙古呼和浩特",CCTV1
+http://1.28.111.135:9901/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" group-title="45主機-内蒙古呼和浩特",CCTV2
+http://1.28.111.135:9901/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" group-title="45主機-内蒙古呼和浩特",CCTV3
+http://1.28.111.135:9901/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" group-title="45主機-内蒙古呼和浩特",CCTV4
+http://1.28.111.135:9901/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" group-title="45主機-内蒙古呼和浩特",CCTV5
+http://1.28.111.135:9901/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" group-title="45主機-内蒙古呼和浩特",CCTV5+
+http://1.28.111.135:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" group-title="45主機-内蒙古呼和浩特",CCTV6
+http://1.28.111.135:9901/tsfile/live/1027_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" group-title="45主機-内蒙古呼和浩特",CCTV7
+http://1.28.111.135:9901/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" group-title="45主機-内蒙古呼和浩特",CCTV8
+http://1.28.111.135:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" group-title="45主機-内蒙古呼和浩特",CCTV9
+http://1.28.111.135:9901/tsfile/live/1031_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" group-title="45主機-内蒙古呼和浩特",CCTV10
+http://1.28.111.135:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" group-title="45主機-内蒙古呼和浩特",CCTV11
+http://1.28.111.135:9901/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" group-title="45主機-内蒙古呼和浩特",CCTV12
+http://1.28.111.135:9901/tsfile/live/1034_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" group-title="45主機-内蒙古呼和浩特",CCTV13
+http://1.28.111.135:9901/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" group-title="45主機-内蒙古呼和浩特",CCTV14
+http://1.28.111.135:9901/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-内蒙古呼和浩特",上海卫视
+http://1.28.111.135:9901/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" group-title="45主機-内蒙古呼和浩特",东南卫视
+http://1.28.111.135:9901/tsfile/live/1056_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" group-title="45主機-内蒙古呼和浩特",云南卫视
+http://1.28.111.135:9901/tsfile/live/1062_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" group-title="45主機-内蒙古呼和浩特",兵团卫视
+http://1.28.111.135:9901/tsfile/live/1064_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-内蒙古呼和浩特",内蒙古农牧卫视
+http://1.28.111.135:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" group-title="45主機-内蒙古呼和浩特",内蒙古卫视
+http://1.28.111.135:9901/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" group-title="45主機-内蒙古呼和浩特",北京卫视
+http://1.28.111.135:9901/tsfile/live/1052_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" group-title="45主機-内蒙古呼和浩特",吉林卫视
+http://1.28.111.135:9901/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" group-title="45主機-内蒙古呼和浩特",四川卫视
+http://1.28.111.135:9901/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" group-title="45主機-内蒙古呼和浩特",天津卫视
+http://1.28.111.135:9901/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" group-title="45主機-内蒙古呼和浩特",宁夏卫视
+http://1.28.111.135:9901/tsfile/live/1063_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="45主機-内蒙古呼和浩特",安徽卫视
+http://1.28.111.135:9901/tsfile/live/1051_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="45主機-内蒙古呼和浩特",山东卫视
+http://1.28.111.135:9901/tsfile/live/1047_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" group-title="45主機-内蒙古呼和浩特",山西卫视
+http://1.28.111.135:9901/tsfile/live/1043_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" group-title="45主機-内蒙古呼和浩特",广东卫视
+http://1.28.111.135:9901/tsfile/live/1042_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" group-title="45主機-内蒙古呼和浩特",广西卫视
+http://1.28.111.135:9901/tsfile/live/1050_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="45主機-内蒙古呼和浩特",江苏卫视
+http://1.28.111.135:9901/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" group-title="45主機-内蒙古呼和浩特",江西卫视
+http://1.28.111.135:9901/tsfile/live/1058_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" group-title="45主機-内蒙古呼和浩特",河北卫视
+http://1.28.111.135:9901/tsfile/live/1053_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="45主機-内蒙古呼和浩特",浙江卫视
+http://1.28.111.135:9901/tsfile/live/1038_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" group-title="45主機-内蒙古呼和浩特",湖北卫视
+http://1.28.111.135:9901/tsfile/live/1040_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="45主機-内蒙古呼和浩特",湖南卫视
+http://1.28.111.135:9901/tsfile/live/1041_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-内蒙古呼和浩特",蒙古语卫视
+http://1.28.111.135:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" group-title="45主機-内蒙古呼和浩特",贵州卫视
+http://1.28.111.135:9901/tsfile/live/1044_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" group-title="45主機-内蒙古呼和浩特",辽宁卫视
+http://1.28.111.135:9901/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" group-title="45主機-内蒙古呼和浩特",重庆卫视
+http://1.28.111.135:9901/tsfile/live/1057_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" group-title="45主機-内蒙古呼和浩特",陕西卫视
+http://1.28.111.135:9901/tsfile/live/1059_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" group-title="45主機-内蒙古呼和浩特",青海卫视
+http://1.28.111.135:9901/tsfile/live/1061_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="45主機-内蒙古呼和浩特",黑龙江卫视
+http://1.28.111.135:9901/tsfile/live/1049_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="IPTV野外" tvg-name="IPTV野外" group-title="45主機-内蒙古呼和浩特",IPTV野外
+http://1.28.111.135:9901/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="1258" tvg-name="东方财经" group-title="45主機-内蒙古呼和浩特",东方财经
+http://1.28.111.135:9901/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-内蒙古呼和浩特",全实记
+http://1.28.111.135:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="内蒙古经济生活" tvg-name="内蒙古经济生活" group-title="45主機-内蒙古呼和浩特",内蒙古经济生活
+http://1.28.111.135:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="1186" tvg-name="内蒙新闻综合" group-title="45主機-内蒙古呼和浩特",内蒙新闻综合
+http://1.28.111.135:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="动作影院" tvg-name="动作影院" group-title="45主機-内蒙古呼和浩特",动作影院
+http://1.28.111.135:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="67" tvg-name="卡酷动画" group-title="45主機-内蒙古呼和浩特",卡酷动画
+http://1.28.111.135:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-内蒙古呼和浩特",呼和浩特影视娱乐
+http://1.28.111.135:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-内蒙古呼和浩特",呼和浩特新闻综合
+http://1.28.111.135:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-内蒙古呼和浩特",呼和浩特都市生活
+http://1.28.111.135:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="喜剧影院" tvg-name="喜剧影院" group-title="45主機-内蒙古呼和浩特",喜剧影院
+http://1.28.111.135:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="地理" tvg-name="地理" group-title="45主機-内蒙古呼和浩特",地理
+http://1.28.111.135:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="墨宝" tvg-name="墨宝" group-title="45主機-内蒙古呼和浩特",墨宝
+http://1.28.111.135:9901/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-内蒙古呼和浩特",家庭影院
+http://1.28.111.135:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-内蒙古呼和浩特",少儿
+http://1.28.111.135:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-内蒙古呼和浩特",急速汽车
+http://1.28.111.135:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="收视指南" tvg-name="收视指南" group-title="45主機-内蒙古呼和浩特",收视指南
+http://1.28.111.135:9901/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-内蒙古呼和浩特",文体娱乐
+http://1.28.111.135:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-内蒙古呼和浩特",星影剧场
+http://1.28.111.135:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="经典电影" tvg-name="经典电影" group-title="45主機-内蒙古呼和浩特",经典电影
+http://1.28.111.135:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="69" tvg-name="金鹰卡通" group-title="45主機-内蒙古呼和浩特",金鹰卡通
+http://1.28.111.135:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CC1" tvg-name="中央電視台綜合頻道 (港澳版)" group-title="45主機-山东青岛",CCTV1
+http://124.129.78.63:9901/tsfile/live/0002_2.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" group-title="45主機-山东青岛",CCTV2
+http://124.129.78.63:9901/tsfile/live/0002_3.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" group-title="45主機-山东青岛",CCTV3
+http://124.129.78.63:9901/tsfile/live/0002_4.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" group-title="45主機-山东青岛",CCTV4
+http://124.129.78.63:9901/tsfile/live/0002_5.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" group-title="45主機-山东青岛",CCTV5
+http://124.129.78.63:9901/tsfile/live/0002_6.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" group-title="45主機-山东青岛",CCTV5+
+http://124.129.78.63:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" group-title="45主機-山东青岛",CCTV6
+http://124.129.78.63:9901/tsfile/live/0002_7.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" group-title="45主機-山东青岛",CCTV7军事农业
+http://124.129.78.63:9901/tsfile/live/0002_8.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" group-title="45主機-山东青岛",CCTV8
+http://124.129.78.63:9901/tsfile/live/0002_9.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" group-title="45主機-山东青岛",CCTV9
+http://124.129.78.63:9901/tsfile/live/0002_10.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" group-title="45主機-山东青岛",CCTV10
+http://124.129.78.63:9901/tsfile/live/0002_11.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" group-title="45主機-山东青岛",CCTV11
+http://124.129.78.63:9901/tsfile/live/0002_12.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" group-title="45主機-山东青岛",CCTV12
+http://124.129.78.63:9901/tsfile/live/0002_13.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" group-title="45主機-山东青岛",CCTV13
+http://124.129.78.63:9901/tsfile/live/0002_14.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" group-title="45主機-山东青岛",CCTV14
+http://124.129.78.63:9901/tsfile/live/0002_15.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" group-title="45主機-山东青岛",CCTV15
+http://124.129.78.63:9901/tsfile/live/0002_16.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-山东青岛",BTV北京卫视
+http://124.129.78.63:9901/tsfile/live/0002_61.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" group-title="45主機-山东青岛",三沙卫视
+http://124.129.78.63:9901/tsfile/live/0002_60.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" group-title="45主機-山东青岛",东南卫视
+http://124.129.78.63:9901/tsfile/live/0002_31.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" group-title="45主機-山东青岛",东南卫视
+http://124.129.78.63:9901/tsfile/live/0002_57.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="45主機-山东青岛",东方卫视
+http://124.129.78.63:9901/tsfile/live/0002_20.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="45主機-山东青岛",东方卫视
+http://124.129.78.63:9901/tsfile/live/0002_59.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" group-title="45主機-山东青岛",兵团卫视
+http://124.129.78.63:9901/tsfile/live/0002_44.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" group-title="45主機-山东青岛",内蒙古卫视
+http://124.129.78.63:9901/tsfile/live/0002_43.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="陕西农林卫视" tvg-name="陕西农林卫视" group-title="45主機-山东青岛",农林卫视
+http://124.129.78.63:9901/tsfile/live/0002_45.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" group-title="45主機-山东青岛",北京卫视
+http://124.129.78.63:9901/tsfile/live/0002_22.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" group-title="45主機-山东青岛",吉林卫视
+http://124.129.78.63:9901/tsfile/live/0002_37.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" group-title="45主機-山东青岛",四川卫视
+http://124.129.78.63:9901/tsfile/live/0002_32.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" group-title="45主機-山东青岛",天津卫视
+http://124.129.78.63:9901/tsfile/live/0002_64.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" group-title="45主機-山东青岛",宁夏卫视
+http://124.129.78.63:9901/tsfile/live/0002_39.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="45主機-山东青岛",安徽卫视
+http://124.129.78.63:9901/tsfile/live/0002_23.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="45主機-山东青岛",安徽卫视
+http://124.129.78.63:9901/tsfile/live/0002_62.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="45主機-山东青岛",山东卫视
+http://124.129.78.63:9901/tsfile/live/0002_17.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="45主機-山东青岛",山东卫视
+http://124.129.78.63:9901/tsfile/live/0002_56.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" group-title="45主機-山东青岛",山西卫视
+http://124.129.78.63:9901/tsfile/live/0002_34.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" group-title="45主機-山东青岛",广东卫视
+http://124.129.78.63:9901/tsfile/live/0002_26.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" group-title="45主機-山东青岛",新疆卫视
+http://124.129.78.63:9901/tsfile/live/0002_42.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="37" tvg-name="旅游卫视" group-title="45主機-山东青岛",旅游卫视
+http://124.129.78.63:9901/tsfile/live/0002_36.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="45主機-山东青岛",江苏卫视
+http://124.129.78.63:9901/tsfile/live/0002_21.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" group-title="45主機-山东青岛",江西卫视
+http://124.129.78.63:9901/tsfile/live/0002_29.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" group-title="45主機-山东青岛",河南卫视
+http://124.129.78.63:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="45主機-山东青岛",浙江卫视
+http://124.129.78.63:9901/tsfile/live/0002_19.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="45主機-山东青岛",浙江卫视
+http://124.129.78.63:9901/tsfile/live/0002_58.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" group-title="45主機-山东青岛",深圳卫视
+http://124.129.78.63:9901/tsfile/live/0002_24.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" group-title="45主機-山东青岛",湖北卫视
+http://124.129.78.63:9901/tsfile/live/0002_25.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" group-title="45主機-山东青岛",湖北卫视
+http://124.129.78.63:9901/tsfile/live/0002_65.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="45主機-山东青岛",湖南卫视
+http://124.129.78.63:9901/tsfile/live/0002_18.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" group-title="45主機-山东青岛",甘肃卫视
+http://124.129.78.63:9901/tsfile/live/0002_38.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" group-title="45主機-山东青岛",西藏卫视
+http://124.129.78.63:9901/tsfile/live/0002_41.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" group-title="45主機-山东青岛",贵州卫视
+http://124.129.78.63:9901/tsfile/live/0002_33.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" group-title="45主機-山东青岛",辽宁卫视
+http://124.129.78.63:9901/tsfile/live/0002_27.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" group-title="45主機-山东青岛",辽宁卫视
+http://124.129.78.63:9901/tsfile/live/0002_67.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" group-title="45主機-山东青岛",重庆卫视
+http://124.129.78.63:9901/tsfile/live/0002_30.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" group-title="45主機-山东青岛",陕西卫视
+http://124.129.78.63:9901/tsfile/live/0002_35.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" group-title="45主機-山东青岛",青海卫视
+http://124.129.78.63:9901/tsfile/live/0002_40.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="45主機-山东青岛",黑龙江卫视
+http://124.129.78.63:9901/tsfile/live/0002_28.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-山东青岛",BTVKAKU少儿卡酷动画
+http://124.129.78.63:9901/tsfile/live/0002_47.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" group-title="45主機-山东青岛",CETV1中国教育1
+http://124.129.78.63:9901/tsfile/live/0002_46.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CETV2" tvg-name="CETV2" group-title="45主機-山东青岛",CETV2
+http://124.129.78.63:9901/tsfile/live/0002_51.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" group-title="45主機-山东青岛",CHC动作电影
+http://124.129.78.63:9901/tsfile/live/0002_68.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-山东青岛",QTV1
+http://124.129.78.63:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-山东青岛",QTV3
+http://124.129.78.63:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-山东青岛",QTV4
+http://124.129.78.63:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-山东青岛",QTV6
+http://124.129.78.63:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="中学生" tvg-name="中学生" group-title="45主機-山东青岛",中学生
+http://124.129.78.63:9901/tsfile/live/0002_66.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="1677" tvg-name="发现之旅" group-title="45主機-山东青岛",发现之旅
+http://124.129.78.63:9901/tsfile/live/0002_63.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="山东农科" tvg-name="山东农科" group-title="45主機-山东青岛",山东农科
+http://124.129.78.63:9901/tsfile/live/0002_55.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="732" tvg-name="山东少儿" group-title="45主機-山东青岛",山东少儿
+http://124.129.78.63:9901/tsfile/live/0002_54.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-山东青岛",山东居家购物
+http://124.129.78.63:9901/tsfile/live/0002_52.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="山东教育" tvg-name="山东教育" group-title="45主機-山东青岛",山东教育
+http://124.129.78.63:9901/tsfile/live/0002_50.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="山东新闻" tvg-name="山东新闻" group-title="45主機-山东青岛",山东新闻
+http://124.129.78.63:9901/tsfile/live/0002_53.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="山东综艺" tvg-name="山东综艺" group-title="45主機-山东青岛",山东综艺
+http://124.129.78.63:9901/tsfile/live/0002_49.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-山东青岛",海看教育
+http://124.129.78.63:9901/tsfile/live/0002_69.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-山东青岛",海看演艺
+http://124.129.78.63:9901/tsfile/live/0002_70.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="45主機-山东青岛",炫动卡通
+http://124.129.78.63:9901/tsfile/live/0002_48.m3u8?key=txiptv&playlive=1&authid=0
